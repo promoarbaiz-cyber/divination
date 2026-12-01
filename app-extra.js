@@ -1,11 +1,49 @@
 // Simulador Divination · extras de la app publicada (GitHub Pages).
-// Añade "Cargar desde aquí": lee un club de Sorare desde la propia app (también en el celular)
-// a través del intermediario de config.js, sin consola ni computadora.
+// 1) "Cargar desde aquí": lee un club de Sorare desde la propia app (también en el celular)
+//    a través del intermediario de config.js, sin consola ni computadora.
+// 2) Actualización diaria de las cuentas agregadas: si los datos de la cuenta abierta tienen
+//    más de un día, la app ofrece actualizarlos (cartas nuevas, estado y calendario).
 (function () {
+  var STALE_HOURS = 20;
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+  function $id(id) { return document.getElementById(id); }
+
   ready(function () {
-    var box = document.getElementById('aadd');
+    var box = $id('aadd');
     if (!box || typeof LOADER !== 'string' || !window.DIV_API) return;
+    var code = LOADER.replace("fetch('https://api.sorare.com/graphql'", 'fetch(window.DIV_API');
+    var running = false;
+
+    // ---------- carga común ----------
+    function removeOverlay() {
+      document.querySelectorAll('body > div').forEach(function (d) {
+        if (d.style && d.style.zIndex === '2147483647' && /carga de cuenta/.test(d.textContent)) d.remove();
+      });
+    }
+    async function runLoad(slug) {
+      if (running) return { err: 'Ya hay una carga en curso.' };
+      running = true; setBusy(true);
+      window.__DIV_SLUG = slug; window.__DIV_OUT = null;
+      try {
+        await (0, eval)(code);
+        if (!window.__DIV_OUT) return { err: 'No se pudo cargar. Revisa el usuario o inténtalo de nuevo en unos minutos.' };
+        $id('lpaste').value = window.__DIV_OUT;
+        removeOverlay();
+        if (typeof importAccount === 'function') await importAccount();
+        return { ok: true };
+      } catch (e) {
+        return { err: 'Algo falló: ' + e };
+      } finally {
+        window.__DIV_SLUG = undefined; running = false; setBusy(false);
+      }
+    }
+    function setBusy(b) {
+      var g = $id('lgo'); if (g) { g.disabled = b; g.textContent = b ? 'Cargando…' : 'Cargar desde aquí'; }
+      var u = $id('aupd'); if (u) { u.disabled = b; u.textContent = b ? 'Actualizando…' : 'Actualizar ahora'; }
+      var r = $id('aref'); if (r) { r.disabled = b; r.textContent = b ? 'Actualizando…' : 'Actualizar esta cuenta'; }
+    }
+
+    // ---------- "Cargar desde aquí" ----------
     var steps = box.querySelector('ol.steps');
     var wrap = document.createElement('div');
     wrap.style.cssText = 'display:grid;gap:8px;margin:10px 0 14px';
@@ -17,53 +55,66 @@
     if (steps) {
       steps.parentNode.insertBefore(wrap, steps);
       var p = document.createElement('p');
-      p.className = 'note';
-      p.style.margin = '6px 0 0';
+      p.className = 'note'; p.style.margin = '6px 0 0';
       p.innerHTML = '<b>Método manual</b> (solo si lo anterior falla, desde una computadora):';
       steps.parentNode.insertBefore(p, steps);
     } else {
       box.appendChild(wrap);
     }
-
-    var btn = document.getElementById('lgo');
-    var inp = document.getElementById('lslug');
-    var msg = document.getElementById('lgomsg');
-    var running = false;
-    var code = LOADER.replace("fetch('https://api.sorare.com/graphql'", 'fetch(window.DIV_API');
-
     function cleanSlug(v) {
       return String(v || '').trim().toLowerCase().replace(/^.*my-club\//, '').replace(/[/?#].*$/, '');
     }
-    function removeOverlay() {
-      document.querySelectorAll('body > div').forEach(function (d) {
-        if (d.style && d.style.zIndex === '2147483647' && /carga de cuenta/.test(d.textContent)) d.remove();
-      });
-    }
-
-    btn.addEventListener('click', async function () {
-      if (running) return;
+    $id('lgo').addEventListener('click', async function () {
+      var inp = $id('lslug'), msg = $id('lgomsg');
       var slug = cleanSlug(inp.value);
       if (!slug) { msg.textContent = 'Escribe primero el usuario de Sorare.'; inp.focus(); return; }
-      running = true; btn.disabled = true; btn.textContent = 'Cargando…'; msg.textContent = '';
-      window.__DIV_SLUG = slug; window.__DIV_OUT = null;
-      try {
-        await (0, eval)(code);
-        if (window.__DIV_OUT) {
-          var ta = document.getElementById('lpaste');
-          ta.value = window.__DIV_OUT;
-          removeOverlay();
-          if (typeof importAccount === 'function') await importAccount();
-          inp.value = '';
-          msg.textContent = '';
-        } else {
-          msg.textContent = 'No se pudo cargar. Revisa el usuario o inténtalo de nuevo en unos minutos.';
-        }
-      } catch (e) {
-        msg.textContent = 'Algo falló: ' + e;
-      } finally {
-        window.__DIV_SLUG = undefined;
-        running = false; btn.disabled = false; btn.textContent = 'Cargar desde aquí';
-      }
+      msg.textContent = '';
+      var r = await runLoad(slug);
+      if (r.ok) inp.value = ''; else msg.textContent = r.err;
     });
+
+    // ---------- actualización de cuentas agregadas ----------
+    var adel = $id('adel');
+    var refBtn = document.createElement('button');
+    refBtn.type = 'button'; refBtn.id = 'aref'; refBtn.hidden = true; refBtn.textContent = 'Actualizar esta cuenta';
+    if (adel && adel.parentNode) adel.parentNode.insertBefore(refBtn, adel);
+
+    var bar = document.createElement('div');
+    bar.id = 'astale'; bar.hidden = true; bar.setAttribute('role', 'status');
+    bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:50;max-width:640px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 12px;border:1px solid var(--gold);border-radius:12px;background:var(--night-2);color:var(--text);box-shadow:0 6px 24px rgba(0,0,0,.45)';
+    bar.innerHTML = '<span id="astxt" style="flex:1 1 200px"></span><button type="button" id="aupd" class="primary" style="flex:0 0 auto;min-height:0">Actualizar ahora</button><button type="button" id="ax" aria-label="Cerrar aviso" style="flex:0 0 auto;background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer">×</button>';
+    document.body.appendChild(bar);
+
+    var dismissed = {};
+    function curAcct() { try { return (typeof ACCT === 'string' && ACCT !== 'own' && ACCTS[ACCT]) ? ACCTS[ACCT] : null; } catch (e) { return null; } }
+    function ageHours(a) { var t = Date.parse(a.iso); return isNaN(t) ? 1e9 : (Date.now() - t) / 36e5; }
+    function ageText(h) { var d = Math.floor(h / 24); return d >= 1 ? 'hace ' + d + (d === 1 ? ' día' : ' días') : 'hace ' + Math.max(1, Math.round(h)) + ' h'; }
+    function refreshUI() {
+      var a = curAcct();
+      refBtn.hidden = !a;
+      var info = $id('ainfo');
+      if (a && info) info.textContent = 'Datos de ' + a.n + ' cartas, ' + ageText(ageHours(a)) + '. Se pueden actualizar una vez al día con «Actualizar esta cuenta».';
+      var stale = a && ageHours(a) >= STALE_HOURS && !dismissed[a.slug];
+      bar.hidden = !stale;
+      if (stale) $id('astxt').textContent = 'Los datos de ' + a.nick + ' son de ' + ageText(ageHours(a)) + '. Actualízalos para ver las cartas nuevas y el estado de hoy (5 a 10 min).';
+    }
+    async function refreshCurrent() {
+      var a = curAcct(); if (!a) return;
+      bar.hidden = true;
+      var r = await runLoad(a.slug);
+      if (!r.ok && typeof toast === 'function') toast(r.err);
+      refreshUI();
+    }
+    refBtn.addEventListener('click', refreshCurrent);
+    $id('aupd').addEventListener('click', refreshCurrent);
+    $id('ax').addEventListener('click', function () { var a = curAcct(); if (a) dismissed[a.slug] = 1; bar.hidden = true; });
+
+    if (typeof window.renderAcctSel === 'function') {
+      var orig = window.renderAcctSel;
+      window.renderAcctSel = function () { var r = orig.apply(this, arguments); try { refreshUI(); } catch (e) {} return r; };
+    }
+    var sel = $id('acct'); if (sel) sel.addEventListener('change', function () { setTimeout(refreshUI, 0); });
+    // las cuentas guardadas se cargan de forma asíncrona al abrir la app
+    var tries = 0; (function poll() { refreshUI(); if (++tries < 20 && !curAcct()) setTimeout(poll, 500); })();
   });
 })();
