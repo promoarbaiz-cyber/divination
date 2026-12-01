@@ -1,0 +1,12 @@
+Simulador Divination - app instalable (PWA)
+
+Cómo publicarla (gratis, 2 minutos):
+1. Entra en https://app.netlify.com/drop (o GitHub Pages, Cloudflare Pages...).
+2. Arrastra la carpeta "divination" completa.
+3. Abre la dirección que te dan en el móvil:
+   - iPhone (Safari): Compartir > "Añadir a pantalla de inicio".
+   - Android (Chrome): menú > "Instalar app".
+
+La app funciona sin conexión y guarda tus tiradas en el propio móvil.
+Los datos de Sorare son los del 1 de diciembre de 2026. Para refrescarlos,
+sustituye index.html por la versión nueva y vuelve a subir la carpeta.
