@@ -41,6 +41,94 @@
   });
 })();
 
+// Plan en el celular: filtro por día, barra flotante para armar la alineación del horario
+// marcado y desplazamiento automático al resultado.
+(function () {
+  function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+  ready(function () {
+    var pane = document.getElementById('pane-plan'), box = document.getElementById('hslots'), hbtn = document.getElementById('hbtn'), hres = document.getElementById('hres');
+    if (!pane || !box || !hbtn || !hres) return;
+    var dayKey = function (ts) { try { return (typeof tsDay === 'function') ? tsDay(ts) : ts.slice(0, 10); } catch (e) { return ts.slice(0, 10); } };
+    var selected = function () { try { return HSEL; } catch (e) { return new Set(); } };
+
+    // --- filtro por día ---
+    var days = document.createElement('div');
+    days.className = 'hdays'; days.setAttribute('role', 'tablist'); days.setAttribute('aria-label', 'Elegir día');
+    box.parentNode.insertBefore(days, box);
+    var curDay = null; // null = todos
+    function applyDay() {
+      var show = true;
+      Array.prototype.forEach.call(box.children, function (el) {
+        if (el.classList.contains('hday')) { show = !curDay || el.textContent.trim().toLowerCase() === curDay.toLowerCase(); el.hidden = !!curDay || !show; }
+        else if (el.classList.contains('hslot')) el.hidden = !show;
+      });
+    }
+    function buildDays() {
+      var list = [], counts = {}, sel = selected();
+      box.querySelectorAll('.hslot').forEach(function (b) {
+        var d = dayKey(b.dataset.ts); if (!(d in counts)) { counts[d] = 0; list.push(d); }
+        if (sel.has(b.dataset.ts)) counts[d]++;
+      });
+      if (curDay && list.indexOf(curDay) < 0) curDay = null;
+      if (curDay === null && list.length && !days.dataset.init) { curDay = list[0]; }
+      days.dataset.init = '1';
+      var html = '<button type="button" role="tab" data-d="" aria-selected="' + (!curDay) + '">Todos</button>';
+      list.forEach(function (d) {
+        var short = d.replace(/^([^\s,]+),?\s*(\d+).*$/, function (m, w, n) { return w.slice(0, 3) + ' ' + n; });
+        html += '<button type="button" role="tab" data-d="' + d.replace(/"/g, '&quot;') + '" aria-selected="' + (d === curDay) + '">' + short.charAt(0).toUpperCase() + short.slice(1) + (counts[d] ? ' <b>' + counts[d] + '</b>' : '') + '</button>';
+      });
+      days.innerHTML = html;
+      applyDay();
+    }
+    days.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      curDay = b.dataset.d || null; buildDays();
+      var a = days.querySelector('[aria-selected="true"]'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
+    });
+
+    // --- barra flotante ---
+    var bar = document.createElement('div');
+    bar.id = 'hbar'; bar.hidden = true; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Horarios marcados');
+    bar.innerHTML = '<span id="hbtxt"></span><button type="button" id="hbgo" class="primary">Armar alineación</button><button type="button" id="hbclr">Quitar</button>';
+    document.body.appendChild(bar);
+    function games() {
+      var n = 0, sel = selected();
+      try { hourSlots().forEach(function (s) { if (sel.has(s.ts)) n += s.games.size; }); } catch (e) {}
+      return n;
+    }
+    function updateBar() {
+      var sel = selected(), on = !pane.hidden && sel.size > 0;
+      bar.hidden = !on;
+      if (on) {
+        var g = games();
+        document.getElementById('hbtxt').innerHTML = '<b>' + sel.size + '</b> horario' + (sel.size > 1 ? 's' : '') + (g ? ' · ' + g + ' partido' + (g > 1 ? 's' : '') : '');
+        var tab = document.querySelector('.tabbar'), off = 12;
+        if (tab) { var r = tab.getBoundingClientRect(); if (r.top > window.innerHeight / 2) off = Math.round(window.innerHeight - r.top) + 8; }
+        var st = document.getElementById('astale'); if (st && !st.hidden) off += st.getBoundingClientRect().height + 8;
+        bar.style.bottom = off + 'px';
+      }
+    }
+    var wantScroll = false;
+    document.getElementById('hbgo').addEventListener('click', function () { wantScroll = true; hbtn.click(); });
+    hbtn.addEventListener('click', function () { wantScroll = true; });
+    document.getElementById('hbclr').addEventListener('click', function () {
+      try { HSEL.clear(); renderHours(); if (typeof hselNote === 'function') hselNote(); } catch (e) {}
+      updateBar();
+    });
+    new MutationObserver(function () {
+      if (!wantScroll || !hres.firstElementChild) return;
+      wantScroll = false;
+      setTimeout(function () { hres.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+    }).observe(hres, { childList: true });
+
+    box.addEventListener('click', function (e) { if (e.target.closest('.hslot')) setTimeout(function () { buildDays(); updateBar(); }, 0); });
+    new MutationObserver(function () { buildDays(); updateBar(); }).observe(box, { childList: true });
+    new MutationObserver(updateBar).observe(pane, { attributes: true, attributeFilter: ['hidden'] });
+    window.addEventListener('resize', updateBar);
+    buildDays(); updateBar();
+  });
+})();
+
 (function () {
   var STALE_HOURS = 20;
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }

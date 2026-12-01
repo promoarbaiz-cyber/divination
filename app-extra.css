@@ -167,3 +167,29 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   :root .portrait{aspect-ratio:4/2.6}
   :root .portrait .ini{font-size:2.2rem}
 }
+
+/* Plan: filtro por día y barra para armar la alineación del horario marcado */
+:root .hdays{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+:root .hdays::-webkit-scrollbar{display:none}
+:root .hdays button{flex:0 0 auto;min-height:34px;padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:var(--night-2);color:var(--text);font:700 .78rem var(--body);white-space:nowrap;cursor:pointer}
+:root .hdays button b{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:99px;background:var(--gold);color:var(--night);font-size:.7rem}
+:root .hdays button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:var(--night)}
+:root .hdays button[aria-selected="true"] b{background:var(--night);color:var(--gold-2)}
+:root #hbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:51;max-width:640px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:8px 10px 8px 14px;border:1px solid var(--gold);border-radius:14px;background:var(--night-2);color:var(--text);box-shadow:0 8px 28px rgba(0,0,0,.5)}
+:root #hbar[hidden]{display:none}
+:root #hbtxt{flex:1 1 auto;font-size:.82rem}
+:root #hbtxt b{color:var(--gold-2)}
+:root #hbgo{min-height:40px;padding:6px 14px}
+:root #hbclr{min-height:40px;padding:6px 10px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:10px}
+@media (max-width:700px), (max-height:500px) and (orientation:landscape){
+  :root #pane-plan > section:first-child .deck-head{order:0}
+  :root #pane-plan > section:first-child .optbar{order:1}
+  :root #pane-plan > section:first-child #hres{order:2}
+  :root #pane-plan > section:first-child #hrank{order:3}
+  :root #pane-plan > section:first-child .hdays{order:4}
+  :root #pane-plan > section:first-child #hslots{order:5}
+  :root #pane-plan{padding-bottom:70px}
+}
+@media (min-width:701px) and (min-height:501px){
+  :root .hdays{flex-wrap:wrap;overflow:visible}
+}
