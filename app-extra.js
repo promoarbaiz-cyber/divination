@@ -96,6 +96,10 @@
       if (a && info) info.textContent = 'Datos de ' + a.n + ' cartas, ' + ageText(ageHours(a)) + '. Se pueden actualizar una vez al día con «Actualizar esta cuenta».';
       var stale = a && ageHours(a) >= STALE_HOURS && !dismissed[a.slug];
       bar.hidden = !stale;
+      // se coloca encima de la barra de pestañas inferior (vista de celular)
+      var tab = document.querySelector('[role=tab]'), nav = tab && tab.closest('nav,[role=tablist]'), off = 12;
+      if (nav) { var r = nav.getBoundingClientRect(), cs = getComputedStyle(nav); if ((cs.position === 'fixed' || cs.position === 'sticky') && r.top > window.innerHeight / 2) off = Math.round(window.innerHeight - r.top) + 10; }
+      bar.style.bottom = off + 'px';
       if (stale) $id('astxt').textContent = 'Los datos de ' + a.nick + ' son de ' + ageText(ageHours(a)) + '. Actualízalos para ver las cartas nuevas y el estado de hoy (5 a 10 min).';
     }
     async function refreshCurrent() {
@@ -115,6 +119,7 @@
     }
     var sel = $id('acct'); if (sel) sel.addEventListener('change', function () { setTimeout(refreshUI, 0); });
     // las cuentas guardadas se cargan de forma asíncrona al abrir la app
+    window.addEventListener('resize', function () { if (!bar.hidden) refreshUI(); });
     var tries = 0; (function poll() { refreshUI(); if (++tries < 20 && !curAcct()) setTimeout(poll, 500); })();
   });
 })();
