@@ -1,0 +1,18 @@
+# Intermediario del Simulador Divination (Cloudflare Worker "divination-sorare").
+# Cloudflare lo publica solo cuando cambia algo dentro de esta carpeta.
+name = "divination-sorare"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+workers_dev = true
+preview_urls = false
+
+# Límite de pedidos por IP en toda la red de Cloudflare: 120 por minuto.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+  [ratelimits.simple]
+  limit = 120
+  period = 60
+
+[observability]
+enabled = true
