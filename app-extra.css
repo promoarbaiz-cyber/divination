@@ -1,0 +1,169 @@
+/* Simulador Divination · estilos de la app publicada (celular primero).
+   Se carga después de los estilos de la página y solo ajusta tamaños y distribución. */
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root body{-webkit-tap-highlight-color:rgba(217,178,95,.18)}
+
+/* fechas de "Plan": primera letra en mayúscula sin poner "P. M." */
+:root .hslot b{display:block;text-transform:none}
+:root .hslot b::first-letter{text-transform:uppercase}
+
+/* botón "Ajustar" que añade app-extra.js a cada carta (solo se ve en celular) */
+:root .tcard .tune{display:none}
+:root .tcard .top{gap:8px}
+
+/* ---------------- CELULAR ---------------- */
+@media (max-width:700px), (max-height:500px) and (orientation:landscape){
+  :root body{font-size:14px}
+  :root .wrap{gap:14px;padding-top:10px}
+  :root .tabpane{gap:14px}
+
+  /* encabezado más compacto */
+  :root header .eyebrow,:root .eyebrow{font-size:.6rem;letter-spacing:.14em}
+  :root h1{font-size:1.45rem;line-height:1.1}
+  :root h2{font-size:1.2rem}
+  :root header .sub,:root .sub{font-size:.76rem;margin-top:3px;line-height:1.35}
+  :root .deck-head{gap:4px}
+  :root .note{font-size:.76rem}
+  :root .minisum{padding:6px 10px;border-radius:10px}
+  :root .minisum span{font-size:.72rem}
+  :root .minisum b{font-size:.88rem}
+  :root .minisum button{padding:4px 10px;min-height:32px}
+
+  /* medidor: medio tamaño y datos en 2 × 2 */
+  :root .oracle{padding:12px 14px;gap:6px;border-radius:16px}
+  :root .gauge{max-width:170px}
+  :root .facts{grid-template-columns:1fr 1fr;gap:8px 12px}
+  :root .fact .v{font-size:1.15rem}
+  :root .label{font-size:.6rem;letter-spacing:.1em}
+  :root .target input{width:92px;font-size:1.15rem;padding:2px 8px}
+  :root .verdict-line{font-size:.8rem;line-height:1.4}
+  :root .optbar{padding:10px 12px;gap:8px 12px;border-radius:12px}
+  :root .optbar button.primary{min-height:44px;font-size:.95rem}
+
+  /* tirada: cada carta pasa a ser una fila compacta */
+  :root .spread{grid-template-columns:1fr;gap:8px}
+  :root .tcard{grid-template-columns:52px minmax(0,1fr) auto;column-gap:12px;row-gap:5px;padding:10px 12px 10px 10px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+  :root .tcard::before{inset:3px;border-radius:11px}
+  :root .tcard .top{grid-column:1/-1;grid-row:1}
+  :root .tcard .slot-id{font-size:.86rem}
+  :root .tcard .portrait{grid-column:1;grid-row:2/span 3;align-self:start;width:52px;aspect-ratio:1;border-radius:12px}
+  :root .portrait .ini{font-size:1.15rem}
+  :root .portrait .posb{display:none}
+  :root .portrait .chg{display:none}
+  :root .tcard .portrait .moon{opacity:.45}
+  :root .tcard .pname{grid-column:2;grid-row:2;align-self:center;font-size:1rem}
+  :root .tcard .chips{grid-column:2/-1;grid-row:3}
+  :root .tcard .pmeta{grid-column:2/-1;grid-row:4;min-height:0;font-size:.72rem;line-height:1.35}
+  :root .tcard .big-e{grid-column:3;grid-row:2;flex-direction:column;align-items:flex-end;gap:0;border:0;padding:0}
+  :root .tcard .big-e .label{font-size:.52rem}
+  :root .tcard .big-e b{font-size:1.35rem;line-height:1.05}
+  :root .tcard .mini-stats{grid-column:1/-1;grid-row:5;display:flex;flex-wrap:wrap;gap:4px 16px;border-top:1px solid rgba(160,120,40,.35);padding-top:6px;font-size:.7rem}
+  :root .tcard .mini-stats>div{display:flex;gap:5px;align-items:baseline}
+  :root .tcard .mini-stats b{display:inline;font-size:.84rem}
+  :root .tcard .ctrls{grid-column:1/-1;grid-row:6;display:none}
+  :root .tcard.open .ctrls{display:grid}
+  :root .tcard .warnmsg{grid-column:1/-1;grid-row:7;min-height:0}
+  :root .tcard .warnmsg:empty{display:none}
+  :root .tcard .tune{display:inline-flex;align-items:center;gap:4px;margin-left:auto;padding:4px 10px;min-height:30px;border:1px solid #c9b98f;border-radius:99px;background:#fbf7ec;color:var(--ink);font:700 .7rem var(--body)}
+  :root .tcard .tune:hover{background:var(--ivory-2);color:var(--ink)}
+  :root .tcard.open .tune{background:var(--ink);color:var(--gold-2);border-color:var(--ink)}
+  :root .tcard .cap{padding:4px 10px;min-height:30px;border-radius:99px;background:rgba(26,24,56,.08);font-size:.7rem}
+  :root .tcard .cap input{width:16px;height:16px;margin:0;accent-color:var(--ink)}
+  :root .tcard:hover{transform:none}
+
+  /* Plan: horarios en 2 columnas más bajas */
+  :root .hslots{grid-template-columns:1fr 1fr;gap:6px}
+  :root .hslot{padding:8px 10px;gap:2px;border-radius:10px}
+  :root .hslot b{font-size:.8rem}
+  :root .hslot small{font-size:.66rem}
+  :root .hslot .hg{font-size:.68rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  :root .hday{font-size:.64rem;margin-top:4px}
+  :root .hsum{padding:10px 12px;gap:8px}
+  :root .hsum .v{font-size:1.15rem}
+  :root .hrow{padding:8px 10px;gap:8px}
+  :root .hrow .pe{font-size:1.05rem}
+
+  /* Guardadas */
+  :root .sgcard{padding:12px;gap:8px}
+  :root .sghead h3{font-size:1.05rem}
+  :root .sgrow{padding:7px 9px;gap:8px}
+
+  /* Mazo: la tabla se convierte en lista de tarjetas, :root sin desplazamiento lateral */
+  :root .filters{gap:6px}
+  :root .tablebox{overflow:visible;background:transparent;border:0}
+  :root #pane-mazo table{min-width:0;display:block;font-size:.8rem}
+  :root #pane-mazo thead{display:none}
+  :root #pane-mazo tbody{display:grid;gap:6px}
+  :root #pane-mazo tr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:var(--night-2);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+  :root #pane-mazo td{display:block;border:0;padding:0;white-space:normal}
+  :root #pane-mazo td:nth-child(1){order:1;flex:1 1 0;min-width:0}
+  :root #pane-mazo td:nth-child(10){order:2;font-size:1.05rem;color:var(--gold-2)}
+  :root #pane-mazo td:nth-child(12){order:3}
+  :root #pane-mazo td:nth-child(12) button{padding:6px 12px;min-height:34px}
+  :root #pane-mazo tr::before{content:"";order:4;flex-basis:100%;height:0}
+  :root #pane-mazo td:nth-child(2){order:5;font-size:.7rem;font-weight:800;letter-spacing:.06em;color:var(--gold)}
+  :root #pane-mazo td:nth-child(3){order:5}
+  :root #pane-mazo td:nth-child(9){order:6;font-size:.74rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(9)::before{content:"juega ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(5){order:7;font-size:.74rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(5)::before{content:"L5 ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(11){order:8;font-size:.74rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(11)::before{content:"≥100 ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(7){order:9;flex-basis:100%;font-size:.72rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(7):empty{display:none}
+  :root #pane-mazo td:nth-child(4),:root #pane-mazo td:nth-child(6){display:none}
+  :root #pane-mazo td.natc{order:10;flex-basis:100%;min-width:0;font-size:.72rem;display:none}
+  :root body.nat-mode #pane-mazo td.natc{display:block}
+  :root #pane-mazo tr:hover td{background:none}
+  :root #pane-mazo .who{gap:10px}
+  :root #pane-mazo .mono-dot{width:32px;height:32px}
+
+  /* Aciertos: tablas con desplazamiento suave si hacen falta */
+  :root .trkbox{padding:12px;overflow-x:auto}
+
+  /* selector de jugador como hoja inferior */
+  :root .scrim{place-items:end center;padding:0}
+  :root .dialog{width:100%;max-height:86vh;border-radius:18px 18px 0 0;border-bottom:0;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px))}
+  :root .prow{padding:9px 10px}
+
+  /* Ajustes */
+  :root .acctbar{padding:12px}
+  :root details{padding:10px 12px}
+  :root .params{grid-template-columns:1fr 1fr}
+
+  /* evita que el iPhone amplíe la pantalla al tocar un campo (texto de 16 px) */
+  :root input,:root select,:root textarea{font-size:16px!important}
+  :root .ctrls select{min-height:38px}
+}
+
+/* pantallas muy angostas (Android pequeños, iPhone SE) */
+@media (max-width:360px){
+  :root .wrap{padding-left:12px;padding-right:12px}
+  :root h1{font-size:1.3rem}
+  :root .gauge{max-width:150px}
+  :root .tabbar button{font-size:.6rem;padding:5px 0}
+  :root .hslots{grid-template-columns:1fr}
+}
+
+/* celular acostado: el medidor y los datos lado a lado */
+@media (max-height:500px) and (orientation:landscape){
+  :root .oracle{grid-template-columns:180px 1fr;text-align:left;justify-items:stretch;align-items:center}
+  :root .gauge{max-width:170px}
+  :root .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  :root .spread{grid-template-columns:repeat(2,minmax(0,1fr))}
+  :root .hslots{grid-template-columns:repeat(3,minmax(0,1fr))}
+  :root .wrap{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  :root .tabbar button{min-height:40px;padding:3px 2px}
+}
+
+/* tableta */
+@media (min-width:701px) and (max-width:1050px){
+  :root .tcard .ctrls select{font-size:.85rem}
+}
+
+/* computadora: ancho de lectura cómodo y tarjetas un poco más bajas */
+@media (min-width:1051px){
+  :root .portrait{aspect-ratio:4/2.6}
+  :root .portrait .ini{font-size:2.2rem}
+}

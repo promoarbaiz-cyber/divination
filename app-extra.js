@@ -4,6 +4,44 @@
 // 2) Actualización diaria de las cuentas agregadas: si los datos de la cuenta abierta tienen
 //    más de un día, la app ofrece actualizarlos (cartas nuevas, estado y calendario).
 (function () {
+  // estilos para celular (por si index.html no los enlaza todavía)
+  if (!document.querySelector('link[href*="app-extra.css"]')) {
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'app-extra.css'; document.head.appendChild(l);
+  }
+})();
+
+// Celular: botón «Ajustar» en cada carta de la tirada (muestra partido, rival, localía y edición)
+// y modo selección para el mazo.
+(function () {
+  function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+  ready(function () {
+    var host = document.getElementById('slots');
+    function addTune() {
+      if (!host) return;
+      host.querySelectorAll('.tcard').forEach(function (card) {
+        var top = card.querySelector('.top');
+        if (!top || top.querySelector('.tune')) return;
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'tune'; b.setAttribute('aria-expanded', 'false');
+        b.textContent = 'Ajustar ▾';
+        b.addEventListener('click', function () {
+          var open = card.classList.toggle('open');
+          b.setAttribute('aria-expanded', open ? 'true' : 'false');
+          b.textContent = open ? 'Listo ▴' : 'Ajustar ▾';
+        });
+        var cap = top.querySelector('.cap');
+        top.insertBefore(b, cap || null);
+      });
+    }
+    addTune();
+    if (host && window.MutationObserver) new MutationObserver(addTune).observe(host, { childList: true });
+    var tm = document.getElementById('tmode');
+    function natMode() { document.body.classList.toggle('nat-mode', !!tm && tm.value === 'Selección'); }
+    if (tm) { tm.addEventListener('change', natMode); natMode(); }
+  });
+})();
+
+(function () {
   var STALE_HOURS = 20;
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
   function $id(id) { return document.getElementById(id); }
