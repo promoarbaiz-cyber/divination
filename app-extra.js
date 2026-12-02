@@ -222,7 +222,11 @@
     function ageHours(a) { var t = Date.parse(a.iso); return isNaN(t) ? 1e9 : (Date.now() - t) / 36e5; }
     function ageText(h) { var d = Math.floor(h / 24); return d >= 1 ? 'hace ' + d + (d === 1 ? ' día' : ' días') : 'hace ' + Math.max(1, Math.round(h)) + ' h'; }
     var TSRE = /\d{4}-\d\d-\d\dT\d\d:\d\dZ/;
-    function noHours(a) { return !!a && !TSRE.test(String(a.fx || '')); }
+    function noHours(a) {
+      if (!a) return false;
+      var f = String(a.text || a.fx || '').split('\n').filter(function (l) { return l.indexOf('F|') === 0; });
+      return f.length > 0 && !f.some(function (l) { return TSRE.test(l); });
+    }
     function refreshUI() {
       var a = curAcct();
       refBtn.hidden = !a;
