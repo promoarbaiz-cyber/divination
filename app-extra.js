@@ -137,7 +137,13 @@
   ready(function () {
     var box = $id('aadd');
     if (!box || typeof LOADER !== 'string' || !window.DIV_API) return;
-    var code = LOADER.replace("fetch('https://api.sorare.com/graphql'", 'fetch(window.DIV_API');
+    // El cargador original guarda la fecha de cada partido pero no la hora: se le añade la hora (UTC)
+    // en el mismo formato que usan los datos diarios, para que Plan pueda agrupar por horario.
+    var code = LOADER
+      .replace("fetch('https://api.sorare.com/graphql'", 'fetch(window.DIV_API')
+      .replace("upcomingGames(first:3)", "upcomingGames(first:5)")
+      .replace("(x.competition&&x.competition.name)||'')}).join(';')",
+               "(x.competition&&x.competition.name)||'')+','+(isNaN(dt)?'':dt.toISOString().slice(0,16)+'Z')}).join(';')");
     var running = false;
 
     // ---------- carga común ----------
@@ -215,19 +221,36 @@
     function curAcct() { try { return (typeof ACCT === 'string' && ACCT !== 'own' && ACCTS[ACCT]) ? ACCTS[ACCT] : null; } catch (e) { return null; } }
     function ageHours(a) { var t = Date.parse(a.iso); return isNaN(t) ? 1e9 : (Date.now() - t) / 36e5; }
     function ageText(h) { var d = Math.floor(h / 24); return d >= 1 ? 'hace ' + d + (d === 1 ? ' día' : ' días') : 'hace ' + Math.max(1, Math.round(h)) + ' h'; }
+    var TSRE = /\d{4}-\d\d-\d\dT\d\d:\d\dZ/;
+    function noHours(a) { return !!a && !TSRE.test(String(a.fx || '')); }
     function refreshUI() {
       var a = curAcct();
       refBtn.hidden = !a;
       var info = $id('ainfo');
       if (a && info) info.textContent = 'Datos de ' + a.n + ' cartas, ' + ageText(ageHours(a)) + '. Se pueden actualizar una vez al día con «Actualizar esta cuenta».';
-      var stale = a && ageHours(a) >= STALE_HOURS && !dismissed[a.slug];
+      var nh = noHours(a);
+      var stale = a && (ageHours(a) >= STALE_HOURS || nh) && !dismissed[a.slug];
       bar.hidden = !stale;
       // se coloca encima de la barra de pestañas inferior (vista de celular)
       var tab = document.querySelector('[role=tab]'), nav = tab && tab.closest('nav,[role=tablist]'), off = 12;
       if (nav) { var r = nav.getBoundingClientRect(), cs = getComputedStyle(nav); if ((cs.position === 'fixed' || cs.position === 'sticky') && r.top > window.innerHeight / 2) off = Math.round(window.innerHeight - r.top) + 10; }
       bar.style.bottom = off + 'px';
-      if (stale) $id('astxt').textContent = 'Los datos de ' + a.nick + ' son de ' + ageText(ageHours(a)) + '. Actualízalos para ver las cartas nuevas y el estado de hoy (5 a 10 min).';
+      if (stale) $id('astxt').textContent = nh
+        ? 'A ' + a.nick + ' le faltan las horas de los partidos (para elegir por horario en Plan). Actualiza el club una vez (5 a 10 min).'
+        : 'Los datos de ' + a.nick + ' son de ' + ageText(ageHours(a)) + '. Actualízalos para ver las cartas nuevas y el estado de hoy (5 a 10 min).';
+      planHint(a, nh);
     }
+    function planHint(a, nh) {
+      var hs = $id('hslots'); if (!hs) return;
+      var p = hs.querySelector('p.note');
+      if (a && nh && p && !hs.querySelector('.hslot') && !p.dataset.fix) {
+        p.dataset.fix = '1';
+        p.innerHTML = 'Este club se cargó sin las horas de los partidos. <button type="button" class="primary" id="hfix" style="margin-left:6px">Actualizar el club</button> y luego vuelve a esta pestaña (5 a 10 min).';
+        $id('hfix').addEventListener('click', refreshCurrent);
+      }
+    }
+    var hsBox = $id('hslots');
+    if (hsBox) new MutationObserver(function () { var a = curAcct(); planHint(a, noHours(a)); }).observe(hsBox, { childList: true });
     async function refreshCurrent() {
       var a = curAcct(); if (!a) return;
       bar.hidden = true;
