@@ -1768,25 +1768,34 @@ function buildParams(){$('#params').innerHTML=Object.keys(P).map(k=>`<label for=
 
 // ---------- Optimizador ----------
 function lineupStats(items){let m=0,v=0;items.forEach(r=>{m+=r.e;v+=r.v});return{m,v}}
+// Prioridad a la fiabilidad: se elige la alineación con más puntos "casi seguros" (los que se alcanzan en 8 de cada 10 escenarios), así pesan la probabilidad de jugar y la regularidad. La alternativa más arriesgada solo se muestra como nota.
+const REL_K=0.84;
+function relv(r){return r.e-REL_K*Math.sqrt(Math.max(0,r.v))}
 function optimize(mode,target,opts={}){
   const N=opts.n||10,NX=opts.nx||16;
-  const fxFor=opts.fxFor||(()=>0);const cand=pos=>CARDS.filter(c=>pos.includes(c.pos)&&c.st!=='Retirado').map(c=>{const fx=fxFor(c);if(fx<0)return null;const o={mode,fx,ed:'Auto',dif:'Auto',lv:'Auto',ju:'Auto'};return{c,fx,r:proj(c,o),rc:proj(c,{...o,cap:true})}}).filter(x=>x&&x.r.e>=0).sort((a,b)=>b.r.e-a.r.e);
+  const fxFor=opts.fxFor||(()=>0);const cand=pos=>CARDS.filter(c=>pos.includes(c.pos)&&c.st!=='Retirado').map(c=>{const fx=fxFor(c);if(fx<0)return null;const o={mode,fx,ed:'Auto',dif:'Auto',lv:'Auto',ju:'Auto'};return{c,fx,r:proj(c,o),rc:proj(c,{...o,cap:true})}}).filter(x=>x&&x.r.e>=0).sort((a,b)=>relv(b.r)-relv(a.r));
   const pos0=(l,k)=>{const p=l.filter(x=>x.r.e>0);return (p.length>=k?p:l).slice(0,Math.max(k,p.length))};const G=pos0(cand(['POR']),1).slice(0,N),D=pos0(cand(['DEF']),1).slice(0,N),M=pos0(cand(['MED']),1).slice(0,N),F=pos0(cand(['DEL']),1).slice(0,N),X=pos0(cand(['DEF','MED','DEL']),4).slice(0,NX);
   if(opts.fill){const E=p=>{const c={key:'__vacio_'+p,name:'Sin carta en estos partidos',pos:p==='EXTRA'?'MED':p,club:'',st:'Sin datos',apps:0,l5:0,l15:0,l40:0,sc:[],ed:'Estándar',fxs:[],odds:null,sproj:null,empty:true};const z={e:0,v:0,m:0,pp:0,x:{}};return{c,fx:-1,r:z,rc:z,empty:true}};
     if(!G.length)G.push(E('POR'));if(!D.length)D.push(E('DEF'));if(!M.length)M.push(E('MED'));if(!F.length)F.push(E('DEL'));X.push(E('EXTRA'));
     if(![...G,...D,...M,...F,...X].some(x=>!x.empty))return null}
   else if(!G.length||!D.length||!M.length||!F.length||X.length<4)return null;
-  let best=null,tried=0;
+  let best=null,risky=null,tried=0;
   const score=(m,v)=>target>0?(v>0?1-ncdf(target,m,Math.sqrt(v)):(m>=target?1:0)):m/1000;
+  const rel=(m,v)=>m-REL_K*Math.sqrt(Math.max(0,v));
   for(const g of G)for(const d of D)for(const md of M)for(const f of F){
     const base=[g,d,md,f];const bm=g.r.e+d.r.e+md.r.e+f.r.e,bv=g.r.v+d.r.v+md.r.v+f.r.v;
     for(const x of X){ if(x.c.key===d.c.key||x.c.key===md.c.key||x.c.key===f.c.key)continue;
       const all=[g,d,md,f,x];const m0=bm+x.r.e,v0=bv+x.r.v;
       for(let ci=0;ci<5;ci++){const a=all[ci];const m=m0-a.r.e+a.rc.e,v=v0-a.r.v+a.rc.v;tried++;
-        const sc=score(m,v);if(!best||sc>best.sc+1e-12||(Math.abs(sc-best.sc)<=1e-12&&m>best.m))best={sc,m,v,all,ci};}
+        const sc=score(m,v),rk=rel(m,v);
+        if(!best||rk>best.rk+1e-9||(Math.abs(rk-best.rk)<=1e-9&&sc>best.sc))best={sc,rk,m,v,all,ci};
+        if(!risky||sc>risky.sc+1e-12||(Math.abs(sc-risky.sc)<=1e-12&&m>risky.m))risky={sc,rk,m,v,all,ci};}
     }}
-  best.tried=tried;return best;
+  best.tried=tried;best.rel=best.rk;
+  if(target>0&&risky&&risky.sc>best.sc+0.03){const ks=new Set(best.all.map(x=>x.c.key));risky.diff=risky.all.filter(x=>!ks.has(x.c.key)&&!x.empty).map(x=>x.c.name);best.risky=risky}
+  return best;
 }
+function riskyTxt(b){if(!b.risky||!b.risky.diff.length)return '';return ` Nota: una alineación más arriesgada (con ${b.risky.diff.join(', ')}) llegaría a ${pctP(b.risky.sc)} de superar el objetivo frente a ${pctP(b.sc)}, pero depende de jugadores irregulares o que quizá no jueguen. Si aun así la prefieres, cámbialos a mano.`}
 function applyBest(best,mode){
   best.all.forEach((it,i)=>{state.slots[i]={k:it.c.key,ed:'Auto',cap:i===best.ci,dif:'Auto',lv:'Auto',ju:'Auto',mode,fx:it.fx||0};['ed','ju','dif','lv','mode'].forEach(f=>$(`#${f}-${i}`).value=state.slots[i][f]);$('#cap-'+i).checked=i===best.ci});
   calc();
@@ -1797,7 +1806,7 @@ function runOptimizer(){
   setTimeout(()=>{const best=optimize(mode,t,useH?{fxFor:fxInSlots,n:12,nx:18,fill:true}:{});btn.disabled=false;btn.textContent='Armar mejor tirada';
     if(!best){$('#omsg').textContent=useH?`En los horarios que marcaste en Plan no juegan suficientes cartas tuyas para cubrir los 5 puestos. Marca otro horario más.`:'No hay suficientes jugadores disponibles para armar una tirada en ese modo.';return}
     applyBest(best,mode);
-    $('#omsg').textContent=(useH?`Solo con los partidos de ${hselTxt()} · `:'')+`Probé ${best.tried.toLocaleString('es-CR')} combinaciones. Mejor tirada: ${fmt(best.m)} puntos esperados${t?` y ${pctP(best.sc)} de superar ${t}`:''}, con ${best.all[best.ci].c.name} de capitán.`;},20);
+    $('#omsg').textContent=(useH?`Solo con los partidos de ${hselTxt()} · `:'')+`Probé ${best.tried.toLocaleString('es-CR')} combinaciones. Mejor tirada: ${fmt(best.m)} puntos esperados${t?` y ${pctP(best.sc)} de superar ${t}`:''}, con ${best.all[best.ci].c.name} de capitán. Prioriza jugadores fiables: en 8 de cada 10 escenarios sumas al menos ${fmt(Math.max(0,best.rel))}.`+riskyTxt(best);},20);
 }
 
 
@@ -1941,15 +1950,16 @@ function runHours(){const t=+$('#target').value||0;$('#htgt').textContent=t;cons
     const sd=Math.sqrt(best.v),lo=Math.max(0,best.m-1.2816*sd),hi=best.m+1.2816*sd;
     const used=new Set(best.all.map(x=>x.c.key));
     const alt=pos=>pool.filter(c=>pos.includes(c.pos)&&!used.has(c.key)).map(c=>({c,r:proj(c,{...HO,fx:fxInSlots(c)})})).filter(x=>x.r.e>0).sort((a,b)=>b.r.e-a.r.e)[0];
-    const risk=r=>r.empty?'':r.x.h&&r.x.h.tag?r.x.h.tag:r.x.rot?'Riesgo de rotación (otro partido a 3 días o menos)':r.pp<.5?'Puede no jugar':r.pp<.75?'Titularidad dudosa':'';
+    const risk=r=>r.empty?'':r.x.h&&r.x.h.tag?r.x.h.tag:r.x.rot?'Riesgo de rotación (otro partido a 3 días o menos)':r.pp<.5?'Puede no jugar':r.pp<.75?'Titularidad dudosa':(r.m>0&&r.s/r.m>.5)?'Puntúa muy irregular':'';
     const notes=[];
     const gap=t-best.m;
     notes.push(best.sc>=.6?`Buena serie: ${fmt(best.m)} puntos esperados contra ${t}. Superas el objetivo en la mayoría de los escenarios.`:best.sc>=.4?`Serie ajustada: ${fmt(best.m)} esperados contra ${t}. Pasa si dos o tres jugadores rinden a su nivel normal.`:`Serie difícil: ${fmt(best.m)} esperados; faltan unos ${fmt(Math.max(0,gap))} puntos sobre lo normal para llegar a ${t}. Si puedes, junta otro horario para tener más opciones o espera una jornada mejor antes de gastar una vida.`);
     const dud=rows.filter(x=>risk(x.r));if(dud.length)notes.push('Revisa las alineaciones confirmadas (≈1 hora antes) de: '+dud.map(x=>`${x.it.c.name} (${risk(x.r).toLowerCase()})`).join(', ')+'.');
     const emp=rows.filter(x=>x.it.empty);if(emp.length)notes.unshift('En estos partidos no tienes carta para: '+emp.map(x=>SLOTS[x.i].id==='EXTRA'?'el extra':POSN[SLOTS[x.i].pos[0]].toLowerCase()).join(', ')+(emp.length>1?'. Esos puestos quedan vacíos':'. Ese puesto queda vacío')+' (0 puntos); el resto es la mejor combinación posible con lo que sí juega.');
     const weak=rows.filter(x=>!x.it.empty&&x.r.pp<.5);if(weak.length)notes.unshift('Atención: en estos horarios no tienes '+weak.map(x=>SLOTS[x.i].id==='EXTRA'?'un extra':'un '+POSN[x.it.c.pos].toLowerCase()).join(' ni ')+' con titularidad probable ('+weak.map(x=>`${x.it.c.name}: juega ${pct(x.r.pp)}`).join(', ')+'). Esa posición puede quedar en cero: junta otro horario donde tengas uno.');
-    const cap=rows[best.ci];notes.push(`Capitán: ${cap.it.c.name}. Con el +${Math.round(P.cap*100)}% es quien más aporta a la probabilidad de llegar al objetivo.`);
-    if(t>best.m)notes.push('Como el objetivo está por encima de lo esperado, la alineación prioriza jugadores capaces de puntuaciones altas (más variación) en lugar de los más seguros.');
+    const cap=rows[best.ci];notes.push(`Capitán: ${cap.it.c.name}. Con el +${Math.round(P.cap*100)}% es quien más puntos seguros suma a la alineación.`);
+    notes.push(`Alineación fiable: prioriza a quien más seguro juega y más regular puntúa. En 8 de cada 10 escenarios suma al menos ${fmt(Math.max(0,best.rel))} puntos.`);
+    {const rt=riskyTxt(best);if(rt)notes.push(rt.trim().replace(/^Nota: u/,'U'))}
     const subs=['POR','DEF','MED','DEL'].map(p=>{const a=alt([p]);return a?`${POSN[p]}: ${a.c.name} (${fmt(a.r.e,1)})`:''}).filter(Boolean);
     $('#hres').innerHTML=`<div class="hsum"><div><div class="label">Prob. de superar ${t}</div><div class="v ${best.sc>=.6?'good':best.sc>=.4?'warn':'bad'}">${pctP(best.sc)}</div></div><div><div class="label">Puntos esperados</div><div class="v">${fmt(best.m)}</div></div><div><div class="label">Rango probable (80%)</div><div class="v">${fmt(lo)}–${fmt(hi)}</div></div><div><div class="label">Cartas disponibles</div><div class="v">${pool.length}</div></div></div>
     <div class="hlist">${rows.map(({it,i,r})=>{const g=r.x.g;if(it.empty)return `<div class="hrow" style="opacity:.7"><span class="pos">${SLOTS[i].id}</span><span><span class="nm">Puesto vacío</span><small>No tienes carta para este puesto en los partidos marcados</small></span><span class="pe">0<small>esperados</small></span></div>`;return `<div class="hrow"><span class="pos">${SLOTS[i].id}</span><span><span class="nm">${esc(it.c.name)}${i===best.ci?' (C)':''}</span><small>${esc(it.c.club)} · ${g?esc((g.lv==='Local'?'vs ':'@ ')+g.opp)+' · '+esc(tsHour(g.ts)):''}${g&&g.comp?' · '+esc(g.comp):''}</small><small>${esc(it.c.st)} · juega ${pct(r.pp)} · L5 ${it.c.l5} · L15 ${it.c.l15}${it.c.ed!=='Estándar'?' · '+esc(it.c.ed):''}</small>${risk(r)?`<span class="rk">${esc(risk(r))}</span>`:''}</span><span class="pe">${fmt(r.e,1)}<small>esperados</small></span></div>`}).join('')}</div>
