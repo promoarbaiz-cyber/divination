@@ -1911,7 +1911,8 @@ function hourSlots(){const now=Date.now()-10*60e3;const S={};
     const s=S[g.ts]=S[g.ts]||{ts:g.ts,t,games:new Map(),n:0};const pair=g.lv==='Local'?c.club+' – '+g.opp:g.opp+' – '+c.club;if(!s.games.has(pair))s.games.set(pair,g.comp)}));
   const lim=Date.now()+21*864e5;return Object.values(S).filter(s=>s.t<lim).sort((a,b)=>a.t-b.t)}
 const tsDay=ts=>{try{return new Date(ts).toLocaleDateString('es-CR',{weekday:'long',day:'numeric',month:'long'})}catch(e){return ts.slice(0,10)}};
-function fxInSlots(c){return c.fxs.findIndex(g=>g.ts&&HSEL.has(g.ts))}
+// Si el club del jugador juega en varios de los horarios marcados, se usa el partido donde más puntos se esperan (rival, localía, rotación y salud de ese partido), no simplemente el primero.
+function fxInSlots(c){let bi=-1,be=-1;c.fxs.forEach((g,i)=>{if(!g.ts||!HSEL.has(g.ts))return;const e=proj(c,{...HO,fx:i}).e;if(e>be){be=e;bi=i}});return bi}
 function hselTxt(){return [...HSEL].sort().map(tsFmt).join(' / ')}
 function hselNote(){const n=$('#hnote');if(!n)return;if(HSEL.size){n.hidden=false;n.innerHTML=`Horarios marcados en Plan: <b>${esc(hselTxt())}</b> · "Armar mejor tirada" (con partido de club) solo usará esos partidos. <button type="button" id="hclear">Quitar horarios</button>`;$('#hclear').onclick=()=>{HSEL.clear();renderHours();hselNote()}}else{n.hidden=true;n.innerHTML=''}}
 function renderHours(){const box=$('#hslots');if(!box)return;$('#htgt').textContent=+$('#target').value||0;const sl=hourSlots();
