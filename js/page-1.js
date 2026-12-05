@@ -1574,21 +1574,28 @@ function predResolve(){if(typeof BYKEY==='undefined')return false;const today=ne
     if(c&&c.lastDate&&Math.abs(dayDiff(c.lastDate,p.g))<=1){const raw=c.sc.length?c.sc[0]:0;p.act=Math.round(raw*(p.mult||1)*10)/10;p.st=raw>0?'jugó':'no jugó';changed=true;return}
     if(dayDiff(today,p.g)>=2){if(c&&c.lastDate&&dayDiff(c.lastDate,p.g)>1){p.st='sin dato';p.act=null}else{p.st='no jugó';p.act=0}changed=true}})});
   if(changed)savedWrite(savedList());return changed}
+function precStats(ps){const res=ps.filter(p=>p&&(p.st==='jugó'||p.st==='no jugó'));const pl=res.filter(p=>p.st==='jugó');
+  const ifPlay=p=>p.pp>0?p.e/p.pp:p.e;
+  const mae=pl.length?pl.reduce((s,p)=>s+Math.abs(p.act-ifPlay(p)),0)/pl.length:0,bias=pl.length?pl.reduce((s,p)=>s+(p.act-ifPlay(p)),0)/pl.length:0;
+  const buckets=[[0,.4,'Menos de 40%'],[.4,.7,'40–70%'],[.7,1.01,'Más de 70%']].map(([a,b,l])=>{const g=res.filter(p=>p.pp>=a&&p.pp<b);return{l,n:g.length,pred:g.length?g.reduce((s,p)=>s+p.pp,0)/g.length:0,real:g.length?g.filter(p=>p.st==='jugó').length/g.length:0}}).filter(b=>b.n);
+  return{n:res.length,np:pl.length,mae,bias,buckets,pend:ps.filter(p=>p&&!p.st).length,sd:ps.filter(p=>p&&p.st==='sin dato').length}}
+function precHtml(s){
+  return `<div class="facts"><div class="fact"><div class="label">Predicciones comparadas</div><div class="v">${s.n}</div></div><div class="fact"><div class="label">Error medio (si juega)</div><div class="v">${s.np?fmt(s.mae,1)+' pts':'–'}</div></div><div class="fact"><div class="label">Sesgo</div><div class="v">${s.np?(s.bias>=0?'+':'')+fmt(s.bias,1)+' pts':'–'}</div></div></div>`+
+  (s.buckets.length?`<div class="tablebox" style="margin-top:10px"><table style="min-width:360px"><thead><tr><th>Prob. de jugar estimada</th><th style="text-align:right">Casos</th><th style="text-align:right">Estimado</th><th style="text-align:right">Jugaron</th></tr></thead><tbody>${s.buckets.map(b=>`<tr><td>${b.l}</td><td class="n">${b.n}</td><td class="n">${pct(b.pred)}</td><td class="n">${pct(b.real)}</td></tr>`).join('')}</tbody></table></div>`:'')}
 function renderMine(){const host=document.getElementById('trkMine');if(!host)return;
   try{predResolve()}catch(e){}
   const l=savedList().slice().sort((a,b)=>String(b.at||'').localeCompare(String(a.at||''))).slice(0,5);
-  if(!l.length){host.innerHTML='<p class="note">Aún no tienes tiradas guardadas. Arma una en Tirada y pulsa "Guardar tirada": aquí verás cómo le fue.</p>';return}
-  host.innerHTML=l.map(x=>{const when=x.at?new Date(x.at).toLocaleString('es-CR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';const t=+x.target||0;
-    if(!x.pred)return `<article class="sgcard"><div class="sghead"><h3>${esc(x.name)}</h3><small>Guardada el ${esc(when)}</small></div><p class="note">Se guardó antes de que la app anotara las predicciones, así que no se puede comparar. Las tiradas que guardes desde ahora sí se miden.</p></article>`;
-    const ps=x.pred.slots;const done=ps.filter(p=>p&&p.st&&p.st!=='sin dato');const pend=ps.filter(p=>p&&!p.st).length;
-    const real=done.reduce((s,p)=>s+(p.act||0),0);const all=pend===0;
-    const rows=ps.map((p,i)=>{if(!p)return `<div class="sgrow"><span class="pos">${SLOTS[i]?SLOTS[i].id:''}</span><div><span class="nm">Puesto vacío</span></div><div class="pe">–</div></div>`;
-      let when2='';try{when2=p.ts&&!/T00:00Z$/.test(p.ts)?new Date(p.ts).toLocaleString('es-CR',{weekday:'short',day:'numeric',month:'numeric',hour:'numeric',minute:'2-digit'}):fd(p.g)}catch(e){when2=fd(p.g)}
-      const res=!p.st?`<small>Pendiente: se juega ${esc(when2)}</small>`:p.st==='sin dato'?`<small class="rk">Sin dato: Sorare ya muestra un partido posterior</small>`:p.st==='no jugó'?`<small class="rk">No jugó: 0 puntos</small>`:`<small class="live">Jugó: ${fmt(p.act,1)} pts (${p.act>=p.e?'+':''}${fmt(p.act-p.e,1)} vs lo esperado)</small>`;
-      return `<div class="sgrow"><span class="pos">${SLOTS[i]?SLOTS[i].id:''}</span><div><span class="nm">${esc(p.n)}${p.cap?' (C)':''}</span><small>${esc(p.opp)}${p.comp?' · '+esc(p.comp):''} · ${esc(when2)} · juega ${pct(p.pp)}</small>${res}</div><div class="pe">${p.st&&p.st!=='sin dato'?fmt(p.act,1):'–'}<small>de ${fmt(p.e,1)} esp.</small></div></div>`}).join('');
-    const verdict=all&&t?(real>=t?`<b class="good">Superó el objetivo</b> (${fmt(real)} de ${t})`:`<b class="bad">No llegó</b> (${fmt(real)} de ${t})`):`${pend} jugador${pend===1?'':'es'} por jugar`;
-    return `<article class="sgcard"><div class="sghead"><h3>${esc(x.name)}</h3><small>Guardada el ${esc(when)}</small></div>
-      <div class="sgsum"><span>Esperados <b>${fmt(x.pred.tot)}</b></span><span>Reales <b>${done.length?fmt(real):'–'}</b></span><span>Objetivo <b>${t||'–'}</b></span><span>${verdict}</span></div><div class="sgrows">${rows}</div></article>`}).join('')}
+  if(!l.length){host.innerHTML='<p class="note">Aún no tienes tiradas guardadas. Arma una en Tirada y pulsa "Guardar tirada": aquí verás qué tan bien predijo el modelo a sus jugadores.</p>';return}
+  const allP=[];
+  const cards=l.map(x=>{const when=x.at?new Date(x.at).toLocaleString('es-CR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+    if(!x.pred)return `<article class="sgcard"><div class="sghead"><h3>${esc(x.name)}</h3><small>Guardada el ${esc(when)}</small></div><p class="note">Se guardó antes de que la app anotara las predicciones, así que no se puede medir. Las tiradas que guardes desde ahora sí se miden.</p></article>`;
+    const ps=x.pred.slots;allP.push(...ps.filter(Boolean));const s=precStats(ps);
+    const real=ps.filter(p=>p&&(p.st==='jugó'||p.st==='no jugó')).reduce((a,p)=>a+(p.act||0),0);const t=+x.target||0;
+    const st=s.pend?`${s.pend} jugador${s.pend===1?'':'es'} aún por jugar`:(t?(real>=t?`<b class="good">Superó el objetivo</b> (${fmt(real)} de ${t})`:`<b class="bad">No llegó al objetivo</b> (${fmt(real)} de ${t})`):'');
+    const det=ps.filter(Boolean).map(p=>`${esc(p.n)}: ${p.st==='jugó'?fmt(p.act,1)+' de '+fmt(p.pp>0?p.e/p.pp:p.e,1):p.st==='no jugó'?'no jugó':p.st==='sin dato'?'sin dato':'pendiente'}`).join(' · ');
+    return `<article class="sgcard"><div class="sghead"><h3>${esc(x.name)}</h3><small>Guardada el ${esc(when)}</small></div>${s.n?precHtml(s):'<p class="note">Todavía no se ha jugado ningún partido de esta tirada.</p>'}<p class="note">${st}${st?'<br>':''}<small>Real de lo previsto si juega: ${det}</small></p></article>`});
+  const tot=precStats(allP);
+  host.innerHTML=(tot.n&&l.filter(x=>x.pred).length>1?`<article class="sgcard cur"><div class="sghead"><h3>Total de tus últimas tiradas</h3><small>${l.length} tirada${l.length>1?'s':''}</small></div>${precHtml(tot)}<p class="note">${tot.np?(Math.abs(tot.bias)>=5?(tot.bias>0?'En tus tiradas el modelo se queda corto: tus jugadores puntúan más de lo previsto.':'En tus tiradas el modelo es optimista: tus jugadores puntúan menos de lo previsto.'):'En tus tiradas el modelo no se desvía de forma sistemática.'):''}</p></article>`:'')+cards.join('')}
 function toast(msg){const t=$('#toast');t.textContent=msg;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>t.hidden=true,Math.max(1800,msg.length*55))}
 // ---------- Planificador del tablero ----------
 const WD=['dom','lun','mar','mié','jue','vie','sáb'];
