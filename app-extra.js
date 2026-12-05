@@ -157,7 +157,9 @@
       running = true; setBusy(true);
       window.__DIV_SLUG = slug; window.__DIV_OUT = null;
       try {
-        await (0, eval)(code);
+        // Sin eval: el código del cargador viene en js/loader.js (lo genera tools/build_app.py). La política de seguridad
+        // de la app no permite eval; el respaldo solo funciona en versiones viejas de index.html.
+        if (typeof window.__DIV_RUN === 'function') await window.__DIV_RUN(); else await (0, eval)(code);
         if (!window.__DIV_OUT) return { err: 'No se pudo cargar. Revisa el usuario o inténtalo de nuevo en unos minutos.' };
         $id('lpaste').value = window.__DIV_OUT;
         removeOverlay();
