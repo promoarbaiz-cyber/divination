@@ -96,8 +96,8 @@ td small{color:var(--muted)}
 .mono-dot{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-size:.8rem;flex:none}
 .pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.7rem;font-weight:700;background:rgba(255,255,255,.08);color:var(--text)}
 .pill.good{color:var(--good);background:rgba(95,211,154,.12)}.pill.bad{color:var(--bad);background:rgba(255,122,138,.12)}.pill.warn{color:var(--warn);background:rgba(242,184,75,.12)}
-button{font:700 .78rem var(--body);border:1px solid var(--gold);color:var(--gold-2);background:transparent;border-radius:8px;padding:4px 10px;cursor:pointer}
-button:hover{background:var(--gold);color:var(--night)}
+button{font:700 .78rem var(--body);border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.04);border-radius:8px;padding:4px 10px;cursor:pointer}
+button:hover{border-color:var(--gold);color:var(--gold-2);background:rgba(217,178,95,.08)}
 button:focus-visible,input:focus-visible,select:focus-visible,.portrait:focus-visible{outline:2px solid var(--gold-2);outline-offset:2px}
 details{background:var(--night-2);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
 summary{cursor:pointer;font-weight:700;color:var(--gold-2)}
@@ -133,6 +133,47 @@ summary{cursor:pointer;font-weight:700;color:var(--gold-2)}
 .acctbar textarea{flex:1 1 240px;width:100%;box-sizing:border-box;min-width:0;font:12px/1.4 var(--mono);padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--night);color:var(--text);resize:vertical}
 .acctbar button:not(.primary){font:inherit;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--night);color:var(--text);cursor:pointer}
 .lmsg-err{color:#ff9aa6}
+/* forma, mini gráfico, dificultad, ficha y bienvenida */
+.pills{display:inline-flex;gap:3px;vertical-align:middle}
+.pills i{display:inline-grid;place-items:center;min-width:22px;height:18px;padding:0 3px;border-radius:5px;font:700 .64rem var(--mono);font-style:normal;color:#0d1030}
+.pills i.nd{background:#3a3f6e;color:#a6a9d1}
+.spark{display:flex;align-items:flex-end;gap:4px;height:46px;padding:2px 0;border-top:1px solid rgba(160,120,40,.4)}
+.spark .b{flex:1;display:grid;align-content:end;justify-items:center;gap:1px;height:100%;min-width:0}
+.spark .b span{width:100%;border-radius:4px 4px 2px 2px;min-height:3px}
+.spark .b em{font:700 .6rem var(--mono);font-style:normal;color:var(--ink)}
+.spark .lbl{font-size:.6rem;color:var(--ink-soft);writing-mode:vertical-rl;transform:rotate(180deg);align-self:center}
+.fname{all:unset;cursor:pointer;font:inherit;color:inherit;text-decoration:underline dotted rgba(0,0,0,.35);text-underline-offset:3px;overflow-wrap:anywhere}
+.fname:focus-visible{outline:2px solid var(--gold-2);outline-offset:2px}
+td .fname{text-decoration-color:rgba(255,255,255,.35)}
+.fdr td,.fdr th{padding:4px;border-bottom:1px solid var(--line)}
+.fdr td.c{min-width:78px}
+.fdr th{text-transform:none;letter-spacing:0;color:var(--text);font-size:.8rem;font-weight:700;position:sticky;left:0;z-index:1;background:var(--night-2)}
+.fdr .cell{display:grid;gap:1px;justify-items:center;border-radius:8px;padding:5px 4px;font:700 .72rem var(--body);line-height:1.15;text-align:center}
+.fdr .cell small{font:600 .6rem var(--body);opacity:.85}
+.fdrkey{display:flex;gap:4px;align-items:center;flex-wrap:wrap;font-size:.72rem;color:var(--muted)}
+.fdrkey b{display:inline-grid;place-items:center;width:24px;height:20px;border-radius:5px;font:700 .7rem var(--mono)}
+.ficha{width:min(560px,100%);max-height:min(88vh,820px);overflow-y:auto;background:var(--night-2);border:1px solid var(--gold);border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.ficha .fh{position:relative;padding:18px 16px 14px;color:#fff;border-radius:15px 15px 0 0}
+.ficha .fh h2{font-size:clamp(1.6rem,6vw,2.3rem);color:#fff;line-height:1.05;margin:4px 0 8px;overflow-wrap:anywhere}
+.ficha .fh .x{position:absolute;top:10px;right:10px;background:rgba(13,16,48,.6);color:#fff;border-color:rgba(255,255,255,.3)}
+.ficha .fchips{display:flex;flex-wrap:wrap;gap:6px}
+.ficha .fchips span{background:rgba(13,16,48,.55);border-radius:99px;padding:3px 9px;font-size:.74rem;font-weight:700}
+.ficha .fb{padding:14px 16px 18px;display:grid;gap:14px}
+.ficha .badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.ficha .badges b{display:inline-grid;place-items:center;min-width:46px;height:40px;border-radius:12px;font:700 1.15rem var(--mono);color:#0d1030;margin:4px auto 0}
+.ficha .bars{display:flex;align-items:flex-end;gap:8px;height:130px;padding:0 2px}
+.ficha .bars .b{flex:1;display:grid;align-content:end;justify-items:center;gap:3px;height:100%}
+.ficha .bars .b span{width:100%;border-radius:6px 6px 3px 3px;min-height:4px}
+.ficha .bars .b em{font:700 .78rem var(--mono);font-style:normal}
+.ficha .bars .b small{font-size:.62rem;color:var(--muted)}
+.ficha .nxt{display:grid;gap:6px}
+.ficha .nxt div{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--night);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:.82rem}
+.ficha .nxt .d{display:inline-grid;place-items:center;width:28px;height:24px;border-radius:6px;font:700 .72rem var(--mono)}
+.welcome{width:min(460px,100%);background:var(--night-2);border:1px solid var(--gold);border-radius:18px;padding:22px 20px;display:grid;gap:12px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.welcome h2{font-size:1.7rem}
+.welcome ul{text-align:left;margin:0;padding-left:20px;display:grid;gap:4px;font-size:.9rem}
+.welcome a.go{display:block;background:transparent;border:1px solid var(--gold);color:var(--gold-2);border-radius:10px;padding:10px;font-weight:800;text-decoration:none}
+.welcome a.go:hover{background:rgba(217,178,95,.1)}
 .trkall{margin-top:4px}
 .sgcard .facts{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
 .refer{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;background:linear-gradient(90deg,rgba(217,178,95,.16),rgba(217,178,95,.05));border:1px solid var(--gold);border-radius:12px;padding:10px 12px;font-size:.86rem;color:var(--text);max-width:820px}
@@ -273,6 +314,12 @@ html,body{min-height:100%;background-color:var(--night)}
     <div id="hrank"></div>
   </section>
 
+  <section style="display:grid;gap:12px" aria-labelledby="fdrt">
+    <div class="deck-head"><h2 id="fdrt">Calendario por dificultad</h2><p class="note">Próximos 5 partidos de los clubes de tus cartas, del rival más fácil (verde) al más difícil (rojo), según su puesto en la liga. L = local, V = visita. Toca un club para ver sus cartas en el Mazo.</p></div>
+    <div class="optbar"><span class="fdrkey">Fácil <b style="background:#0f7a3d;color:#fff">1</b><b style="background:#2fd37a;color:#0d1030">2</b><b style="background:#d6d6de;color:#0d1030">3</b><b style="background:#ff4f7b;color:#fff">4</b><b style="background:#7a1132;color:#fff">5</b> Difícil · <b style="background:#3a3f6e;color:#fff">?</b> copa o rival de otra liga</span><label class="mini2" for="fdrlg">Liga<select id="fdrlg"><option value="">Todas</option><option value="LL">LaLiga</option><option value="PL">Premier League</option><option value="BL">Bundesliga</option><option value="L1">Ligue 1</option></select></label></div>
+    <div class="tablebox"><table class="fdr" style="min-width:560px"><tbody id="fdrb"></tbody></table></div>
+  </section>
+
   <section style="display:grid;gap:12px">
     <div class="deck-head"><h2>Planificador del tablero</h2><p class="note">Calcula la mejor tirada posible en cada jornada próxima y te dice dónde conviene gastar una vida.</p></div>
     <div class="optbar"><label class="mini2" for="lives">Vidas restantes<select id="lives"><option>4</option><option>3</option><option>2</option><option>1</option></select></label><button type="button" id="pbtn" class="primary">Planificar</button><p class="note">Usa el objetivo del escalón de la pestaña Tirada (<b id="plantgt">260</b> puntos).</p></div>
@@ -331,6 +378,15 @@ html,body{min-height:100%;background-color:var(--night)}
   </details>
   </div>
 </div>
+<div class="scrim" id="fichabox" hidden><div class="ficha" role="dialog" aria-modal="true" aria-labelledby="fname" id="ficha"></div></div>
+<div class="scrim" id="welcome" hidden><div class="welcome" role="dialog" aria-modal="true" aria-labelledby="wtitle">
+  <div class="eyebrow">Set Divination · Sorare</div><h2 id="wtitle">Simulador Divination</h2>
+  <p class="sub" style="margin:0 auto">Una ayuda gratuita para armar tus tiradas de Divination en Sorare.</p>
+  <ul><li>Calcula cuántos puntos puede sumar cada jugador según su rival y si va a jugar.</li><li>Arma la alineación más segura para los horarios que elijas.</li><li>Muestra el calendario, la forma de cada jugador y sus lesiones.</li></ul>
+  <button type="button" class="primary" id="wgo">Ver el simulador</button>
+  <a class="go" href="https://sorare.com/football/invite/arcade/63HMTUN/divination?utm_medium=social&amp;utm_term=football" target="_blank" rel="noopener noreferrer">Soy nuevo: registrarme gratis en Sorare</a>
+  <button type="button" id="wload">Ya juego: cargar mi club</button>
+</div></div>
 <div class="scrim" id="picker" hidden>
   <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="ptitle">
     <header><h2 id="ptitle" style="font-size:1.25rem">Elige jugador</h2><button type="button" id="pclose">Cerrar</button></header>
@@ -339,7 +395,7 @@ html,body{min-height:100%;background-color:var(--night)}
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script src="js/page-1.js?v=5b702a3678"></script>
+<script src="js/page-1.js?v=dded8513dd"></script>
 <script src="js/page-2.js?v=4d40d0a42c"></script>
 
 <script src="js/loader.js?v=f673e4c02c"></script><script src="js/sw-register.js"></script><script src="app-extra.js"></script></body></html>
