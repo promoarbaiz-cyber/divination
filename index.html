@@ -1608,11 +1608,11 @@ const PLAB={coll:'Bonus de colección (0 a 0.05)',rot:'Penalización por rotaci�
 const UEFA=new Set(NAT.uefa);
 const OWN_CARDS=buildCards(STATIC.concat(EXTRA),DYN,FX);setCards(OWN_CARDS);const OWN_BYKEY=BYKEY;
 const SLOTS=[
- {id:'POR',pos:['POR'],def:{k:'James Trafford (Leeds United FC)',dif:'Medio',lv:'Local',ju:'Duda',mode:'Selección'}},
- {id:'DEF',pos:['DEF'],def:{k:'Micky van de Ven (Tottenham Hotspur FC)',dif:'Fácil',lv:'Auto',ju:'Auto',mode:'Selección'}},
- {id:'MED',pos:['MED'],def:{k:'Sandro Tonali (Tottenham Hotspur FC)',dif:'Difícil',lv:'Auto',ju:'Auto',mode:'Selección'}},
- {id:'DEL',pos:['DEL'],def:{k:'Viktor Gyökeres (Arsenal FC)',dif:'Fácil',lv:'Auto',ju:'Auto',mode:'Selección',cap:true}},
- {id:'EXTRA',pos:['DEF','MED','DEL'],def:{k:'Alejandro Grimaldo (Atlético de Madrid)',dif:'Fácil',lv:'Auto',ju:'Auto',mode:'Selección'}}];
+ {id:'POR',pos:['POR'],def:{k:'James Trafford (Leeds United FC)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club'}},
+ {id:'DEF',pos:['DEF'],def:{k:'Micky van de Ven (Tottenham Hotspur FC)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club'}},
+ {id:'MED',pos:['MED'],def:{k:'Sandro Tonali (Tottenham Hotspur FC)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club'}},
+ {id:'DEL',pos:['DEL'],def:{k:'Viktor Gyökeres (Arsenal FC)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club',cap:true}},
+ {id:'EXTRA',pos:['DEF','MED','DEL'],def:{k:'Alejandro Grimaldo (Atlético de Madrid)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club'}}];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const fmt=(x,d=0)=>Number(x).toFixed(d);
@@ -1686,7 +1686,7 @@ function hue(str){let h=0;for(const ch of str)h=(h*31+ch.codePointAt(0))%360;ret
 const clubBg=c=>`linear-gradient(160deg,hsl(${hue(c.club||'x')} 48% 40%),hsl(${(hue(c.club||'x')+40)%360} 52% 26%))`;
 const initials=n=>n.replace(/[^\p{L}\s.-]/gu,'').split(/[\s.-]+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
 function fixSlots(s){const used=new Set();s.slots.forEach((st,i)=>{if(BYKEY[st.k]&&!used.has(st.k)){used.add(st.k);return}const best=CARDS.filter(c=>SLOTS[i].pos.includes(c.pos)&&!used.has(c.key)&&c.st!=='Retirado').map(c=>({c,e:proj(c,{mode:st.mode||'Club'}).e})).sort((a,b)=>b.e-a.e)[0];st.k=best?best.c.key:'';st.fx=0;if(st.k)used.add(st.k)});return s}
-function load(){return fixSlots(load0())}
+function load(){const s=load0();try{if(!CARDS.some(c=>nextGame(c,'Selección')))s.slots.forEach(st=>{if(st.mode==='Selección'){st.mode='Club';st.fx=0}})}catch(e){}return fixSlots(s)}
 function load0(){try{const s=JSON.parse(localStorage.getItem(SKEY)||'null');if(s&&s.slots&&s.slots.length===5)return s}catch(e){}if(ACCT!=='own')return{target:260,tmode:'Club',slots:SLOTS.map(s=>({k:'',ed:'Auto',cap:s.id==='DEL',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club'}))};return{target:260,tmode:'Club',slots:SLOTS.map(s=>({k:s.def.k,ed:'Auto',cap:!!s.def.cap,dif:s.def.dif,lv:s.def.lv,ju:s.def.ju,mode:s.def.mode}))}}
 function save(){try{localStorage.setItem(SKEY,JSON.stringify(state))}catch(e){}}
 function opts(list,sel){return list.map(v=>`<option${v===sel?' selected':''}>${v}</option>`).join('')}
@@ -1731,13 +1731,13 @@ function nextTxt1(g){let when;
 function renderPicker(){
   const i=pickSlot;if(i<0)return;const s=SLOTS[i],st=state.slots[i],q=$('#psearch').value.trim().toLowerCase();
   // Si hay horarios marcados en Plan (y el puesto es de partido de club), solo se listan los jugadores que juegan en esos horarios.
-  const useH=st.mode==='Club'&&HSEL.size>0&&!PALL;
+  const useH=HSEL.size>0&&!PALL;
   let list=CARDS.filter(c=>s.pos.includes(c.pos)&&c.st!=='Retirado'&&(!q||(c.key+' '+(c.nat||'')).toLowerCase().includes(q)));
-  list=list.map(c=>{const fx=useH?fxInSlots(c):-1;if(useH&&fx<0)return null;return{c,fx,r:proj(c,useH?{mode:'Club',ed:'Auto',fx}:{mode:st.mode,ed:'Auto'})}}).filter(Boolean).sort((a,b)=>b.r.e-a.r.e).slice(0,120);
-  const head=st.mode==='Club'&&HSEL.size>0?`<p class="note pfilt">${useH?`Solo jugadores de los horarios marcados en Plan (${esc(hselTxt())}).`:'Mostrando todos los jugadores.'} <button type="button" id="pall">${useH?'Ver todos':'Solo horarios marcados'}</button></p>`:'';
+  list=list.map(c=>{const fx=useH?fxInSlots(c):-1;if(useH&&fx<0)return null;return{c,fx,r:proj(c,useH?{mode:'Club',ed:'Auto',fx}:{mode:st.mode,ed:'Auto'})}}).filter(Boolean).sort((a,b)=>b.r.e-a.r.e);
+  const head=HSEL.size>0?`<p class="note pfilt">${useH?`Solo jugadores de los horarios marcados en Plan (${esc(hselTxt())}).`:'Mostrando todos los jugadores.'} <button type="button" id="pall">${useH?'Ver todos':'Solo horarios marcados'}</button></p>`:'';
   $('#plist').innerHTML=head+(list.length?list.map(({c,r,fx})=>`<button type="button" class="prow${c.key===st.k?' sel':''}" data-k="${esc(c.key)}"><span class="mono-dot" style="background:${clubBg(c)}">${esc(initials(c.name))}</span><span><span class="nm">${esc(c.name)}</span><small>${c.pos} · ${esc(c.club)} · ${esc(c.st)} · L5 ${c.l5}${c.ed!=='Estándar'?' · '+esc(c.ed):''}${st.mode==='Selección'&&c.nat?' · '+esc(c.nat)+' ('+esc(c.call.toLowerCase())+')':''}</small><small class="nx">${esc(useH&&c.fxs[fx]?'Partido marcado: '+nextTxt1(c.fxs[fx]):nextTxt(c,st.mode))}</small></span><span class="pe">${r.e>0||!r.x.note?fmt(r.e,1):'–'}<small>${r.e>0||!r.x.note?'pts esperados':esc(r.x.note)}</small></span></button>`).join(''):`<p class="note">${useH?'En los horarios marcados no juega ninguna carta tuya para este puesto. Toca "Ver todos" o marca otro horario en Plan.':'No hay jugadores que coincidan.'}</p>`);
   const pa=$('#pall');if(pa)pa.onclick=()=>{PALL=!PALL;renderPicker()};
-  document.querySelectorAll('#plist .prow').forEach(b=>b.onclick=()=>{st.k=b.dataset.k;const c=BYKEY[st.k];st.fx=(useH&&c)?Math.max(0,fxInSlots(c)):0;closePicker();calc()});
+  document.querySelectorAll('#plist .prow').forEach(b=>b.onclick=()=>{st.k=b.dataset.k;const c=BYKEY[st.k];if(useH&&c){st.mode='Club';st.fx=Math.max(0,fxInSlots(c));const ms=$('#mode-'+i);if(ms)ms.value='Club'}else st.fx=0;closePicker();calc()});
 }
 function calc(){
   let tot=0,vr=0,no100=1;const keys=state.slots.map(s=>s.k);
@@ -1770,8 +1770,8 @@ function renderTable(){
   let rows=CARDS.filter(c=>(!q||(c.key+' '+c.nat).toLowerCase().includes(q))&&(!fp||c.pos===fp)&&(!fl||c.lg===fl)&&(fs==='ok'?['Titular','Regular','Súper suplente','Suplente'].includes(c.st):fs==='conv'?(c.uefa&&['Convocado','Preliminar'].includes(c.call)):(!fs||c.st===fs)));
   rows=rows.map(c=>({c,r:proj(c,{mode:tm})}));
   rows.sort((a,b)=>{const va=sortK in a.r?a.r[sortK]:a.c[sortK],vb=sortK in b.r?b.r[sortK]:b.c[sortK];return (va>vb?1:va<vb?-1:0)*sortD});
-  $('#tbody').innerHTML=rows.slice(0,150).map(({c,r})=>`<tr><td><div class="who"><span class="mono-dot" style="background:${clubBg(c)}">${esc(initials(c.name))}</span><div>${esc(c.name)}${c.ed!=='Estándar'?' <span class="pill warn">'+esc(c.ed)+'</span>':''}<br><small>${esc(c.club)}</small></div></div></td><td>${c.pos}</td><td><span class="pill ${['Lesionado','Sancionado'].includes(c.st)?'bad':c.st==='Titular'?'good':c.st==='No juega'?'warn':''}">${c.st}</span>${r.x.h&&r.x.h.tag?`<small style="display:block;white-space:normal;max-width:30ch;color:var(--warn)">${esc(r.x.h.tag)}</small>`:''}</td><td class="n">${c.apps}</td><td class="n">${c.l5}</td><td class="n">${c.l15}</td><td>${c.opp?esc(gtxt({dt:c.dt,lv:c.lv,opp:c.opp})):''}${rotation(c,0)?' <span class="pill warn">rotación</span>':''}</td><td class="natc">${natCell(c)}</td><td class="n">${pct(r.pp)}</td><td class="n"><b>${fmt(r.e,1)}</b></td><td class="n">${pct(r.p100)}</td><td><button type="button" data-k="${esc(c.key)}">Usar</button></td></tr>`).join('');
-  $('#count').textContent=`${rows.length} cartas${rows.length>150?' (se muestran 150)':''} · esperado con ${tm==='Club'?'partido de club':'partido de selección'} · convocatorias al ${NAT.asof}`;
+  $('#tbody').innerHTML=rows.map(({c,r})=>`<tr><td><div class="who"><span class="mono-dot" style="background:${clubBg(c)}">${esc(initials(c.name))}</span><div>${esc(c.name)}${c.ed!=='Estándar'?' <span class="pill warn">'+esc(c.ed)+'</span>':''}<br><small>${esc(c.club)}</small></div></div></td><td>${c.pos}</td><td><span class="pill ${['Lesionado','Sancionado'].includes(c.st)?'bad':c.st==='Titular'?'good':c.st==='No juega'?'warn':''}">${c.st}</span>${r.x.h&&r.x.h.tag?`<small style="display:block;white-space:normal;max-width:30ch;color:var(--warn)">${esc(r.x.h.tag)}</small>`:''}</td><td class="n">${c.apps}</td><td class="n">${c.l5}</td><td class="n">${c.l15}</td><td>${c.opp?esc(gtxt({dt:c.dt,lv:c.lv,opp:c.opp})):''}${rotation(c,0)?' <span class="pill warn">rotación</span>':''}</td><td class="natc">${natCell(c)}</td><td class="n">${pct(r.pp)}</td><td class="n"><b>${fmt(r.e,1)}</b></td><td class="n">${pct(r.p100)}</td><td><button type="button" data-k="${esc(c.key)}">Usar</button></td></tr>`).join('');
+  $('#count').textContent=`${rows.length} cartas · esperado con ${tm==='Club'?'partido de club':'partido de selección'} · convocatorias al ${NAT.asof}`;
   document.querySelectorAll('#tbody button').forEach(b=>b.onclick=()=>useCard(b.dataset.k));
 }
 function useCard(k){const c=BYKEY[k];let i=SLOTS.findIndex(s=>s.pos.length===1&&s.pos[0]===c.pos);if(i<0)i=4;
