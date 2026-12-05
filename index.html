@@ -305,7 +305,7 @@ html,body{min-height:100%;background-color:var(--night)}
       <ol class="steps">
         <li>En una computadora, abre <b>sorare.com</b> en Chrome, Edge o Firefox. No hace falta iniciar sesión: solo se leen datos públicos.</li>
         <li>Abre la consola del navegador: tecla <b>F12</b> y pestaña <b>Consola</b> (en Mac, <b>Cmd + Opción + J</b>).</li>
-        <li>Copia el código de abajo, pégalo en la consola y pulsa Enter. Si Chrome no deja pegar, escribe <code>allow pasting</code>, pulsa Enter y vuelve a pegar.</li>
+        <li>Copia el código de abajo, pégalo en la consola y pulsa Enter. <b>Seguridad:</b> pega solo este código, copiado de esta app; nunca pegues en la consola código que te pase otra persona, y no hace falta iniciar sesión en Sorare. Si Chrome no deja pegar, escribe <code>allow pasting</code>, pulsa Enter y vuelve a pegar.</li>
         <li>Escribe el nombre de usuario del club (lo que aparece en <code>sorare.com/football/my-club/<b>nombre</b></code>). Tarda unos 5 a 10 minutos.</li>
         <li>Cuando termine, pulsa <b>Copiar texto</b> y pégalo en el recuadro de abajo.</li>
       </ol>
@@ -1614,7 +1614,9 @@ const SLOTS=[
  {id:'DEL',pos:['DEL'],def:{k:'Viktor Gyökeres (Arsenal FC)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club',cap:true}},
  {id:'EXTRA',pos:['DEF','MED','DEL'],def:{k:'Alejandro Grimaldo (Atlético de Madrid)',dif:'Auto',lv:'Auto',ju:'Auto',mode:'Club'}}];
 const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/`/g,'&#96;');
+// Seguridad: la app publicada no debe mostrarse dentro de páginas ajenas (evita que otra web la "disfrace" o capture clics).
+try{if(/github\.io$/.test(location.hostname)&&window.top!==window.self){document.documentElement.innerHTML='<body style="background:#0d1030;color:#e9e7f7;font:16px system-ui;padding:24px"><p>Por seguridad, el Simulador Divination solo funciona abierto directamente.</p><p><a style="color:#f0d48f" target="_top" rel="noopener" href="'+location.href.replace(/"/g,'')+'">Abrir la app</a></p></body>';throw new Error('enmarcada')}}catch(e){if(e&&e.message==='enmarcada')throw e}
 const fmt=(x,d=0)=>Number(x).toFixed(d);
 const pct=x=>Math.round(x*100)+'%';
 const pctP=x=>x>0.995?'>99%':x<0.005&&x>0?'<1%':Math.round(x*100)+'%';
@@ -1919,7 +1921,7 @@ function runPlanner(){
     const top=ok.reduce((a,b)=>b.best.sc>a.best.sc?b:a);
     const pAll=1-ok.slice().sort((a,b)=>b.best.sc-a.best.sc).slice(0,lives).reduce((acc,p)=>acc*(1-p.best.sc),1);
     $('#plan').innerHTML=`<div class="tablebox"><table style="min-width:640px"><thead><tr><th>Jornada</th><th>Fechas</th><th style="text-align:right">Jugadores</th><th style="text-align:right">Puntos esp.</th><th style="text-align:right">Prob. de superar ${t}</th><th></th></tr></thead><tbody>${PLAN.map((p,i)=>`<tr${p===top?' class="besttr"':''}><td>${p.w.kind}${p===top?' <span class="pill good">mejor</span>':''}</td><td>${dlabel(p.w.start)} – ${dlabel(p.w.end)}</td><td class="n">${p.avail}</td><td class="n">${p.best?fmt(p.best.m):'–'}</td><td class="n"><b class="${p.best?(p.best.sc>=.6?'good':p.best.sc>=.4?'warn':'bad'):''}">${p.best?pctP(p.best.sc):'–'}</b></td><td>${p.best?`<button type="button" data-i="${i}">Usar tirada</button>`:''}</td></tr>`).join('')}</tbody></table></div>
-    <p class="note" style="margin-top:8px">Juega en <b>${top.w.kind.toLowerCase()} ${dlabel(top.w.start)}–${dlabel(top.w.end)}</b>: ${pctP(top.best.sc)} de superar el escalón con ${top.best.all[top.best.ci].c.name} de capitán. ${top.best.sc<0.5?'Es menos de 50%: considera esperar a una jornada mejor antes de gastar una vida. ':''}Con ${lives} vida${lives>1?'s':''}, jugando las ${Math.min(lives,ok.length)} mejores jornadas, la probabilidad de pasar este escalón es ${pctP(pAll)}. Las jornadas entre semana incluyen partidos de Champions, Europa League y Conference: confirma en la app que cuentan para tu tablero.</p>`;
+    <p class="note" style="margin-top:8px">Juega en <b>${top.w.kind.toLowerCase()} ${dlabel(top.w.start)}–${dlabel(top.w.end)}</b>: ${pctP(top.best.sc)} de superar el escalón con ${esc(top.best.all[top.best.ci].c.name)} de capitán. ${top.best.sc<0.5?'Es menos de 50%: considera esperar a una jornada mejor antes de gastar una vida. ':''}Con ${lives} vida${lives>1?'s':''}, jugando las ${Math.min(lives,ok.length)} mejores jornadas, la probabilidad de pasar este escalón es ${pctP(pAll)}. Las jornadas entre semana incluyen partidos de Champions, Europa League y Conference: confirma en la app que cuentan para tu tablero.</p>`;
     document.querySelectorAll('#plan button[data-i]').forEach(b=>b.onclick=()=>{const p=PLAN[+b.dataset.i];applyBest(p.best,p.w.mode);try{$('#slots').scrollIntoView({behavior:'smooth'})}catch(e){}});
   },20);
 }
@@ -1983,23 +1985,28 @@ function runHours(){const t=+$('#target').value||0;$('#htgt').textContent=t;cons
   },20)}
 // ---------- Varias cuentas ----------
 const POSOK=new Set(['POR','DEF','MED','DEL']),STOK=new Set(Object.keys(EST)),EDOK=new Set(Object.keys(EDC));
+// Seguridad: el texto pegado puede venir de otra persona. Se limita su tamaño y se quitan de los campos de texto
+// los caracteres que podrían usarse para inyectar código (< > " ` \ y controles).
+const SAFE=s=>String(s==null?'':s).replace(/[<>"`\\\u0000-\u001f\u007f]/g,'').trim().slice(0,90);
 function parseImport(text){
-  const lines=String(text||'').replace(/\r/g,'').split('\n').map(l=>l.trim()).filter(Boolean);
+  text=String(text||'');if(text.length>3e6)return{err:'El texto es demasiado grande. Pega solo el texto de una cuenta.'};
+  const lines=text.replace(/\r/g,'').split('\n').map(l=>l.trim()).filter(Boolean);
   if(!lines.length)return{err:'El recuadro está vacío. Pega el texto que te dio el cargador.'};
   const i0=lines.findIndex(l=>l.startsWith('DIVX1|'));
   if(i0<0)return{err:'Ese texto no viene del cargador: debe empezar con "DIVX1". Vuelve a copiarlo con el botón "Copiar texto".'};
-  const h=lines[i0].split('|');const slug=(h[1]||'').trim().toLowerCase(),nick=(h[2]||'').trim()||slug,iso=(h[3]||'').trim();
+  const h=lines[i0].split('|');const slug=(h[1]||'').trim().toLowerCase(),nick=SAFE(h[2])||slug,iso=(h[3]||'').trim();
   if(!/^[a-z0-9][a-z0-9-]{0,80}$/.test(slug))return{err:'El nombre de usuario del texto no es válido.'};
   if(isNaN(Date.parse(iso)))return{err:'El texto está incompleto (falta la fecha). Vuelve a copiarlo entero.'};
   const st=[],dyn=[],fx=[],seen=new Set();let bad=0;
   for(const l of lines.slice(i0+1)){const f=l.split('|');
-    if(f[0]==='C'){if(f.length<16||!POSOK.has(f[2])||!f[1]){bad++;continue}
+    if(st.length>=5000)break;
+    if(f[0]==='C'){for(const j of [1,3,4,5])f[j]=SAFE(f[j]);if(f.length<16||!POSOK.has(f[2])||!f[1]){bad++;continue}
       const key=f[1]+' ('+(f[3]||'sin club')+')';if(seen.has(key))continue;seen.add(key);
       const s=STOK.has(f[6])?f[6]:'Sin datos';const num=x=>{const n=parseFloat(x);return isFinite(n)?Math.max(0,Math.round(n)):0};
       const sc=String(f[11]||'').split(' ').filter(Boolean).map(num).slice(0,5).join(' ');
       const ed=EDOK.has(f[12])?f[12]:'S';const op=x=>x===''||x==null||!isFinite(+x)?'':String(Math.round(+x));
       st.push([f[1],f[2],f[3],f[4],f[5]]);dyn.push([s,num(f[7]),num(f[8]),num(f[9]),num(f[10]),sc,f[3],ed,op(f[13]),op(f[14]),/^\d{4}-\d\d-\d\d$/.test(f[15]||'')?f[15]:''].join('|'))}
-    else if(f[0]==='F'&&f[1])fx.push(f[1]+'|'+(f[2]||''));
+    else if(f[0]==='F'&&f[1]&&fx.length<2000)fx.push(SAFE(f[1])+'|'+String(f[2]||'').split(';').slice(0,8).map(g=>g.split(',').map(SAFE).join(',')).join(';'));
     else if(l.startsWith('DIVX1|'))return{err:'Pegaste el texto de dos cuentas a la vez. Agrega una cuenta por vez.'};
   }
   if(!st.length)return{err:bad?'No pude leer ninguna carta: el texto parece cortado. Vuelve a copiarlo entero.':'Esa cuenta no tiene cartas de fútbol del Set.'};
