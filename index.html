@@ -116,6 +116,7 @@ summary{cursor:pointer;font-weight:700;color:var(--gold-2)}
 .prow .nm{font-weight:700}
 .prow small{color:var(--muted);display:block}
 .prow small.nx{color:var(--gold-2)}
+.pfilt{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 4px}
 .prow .pe{font-family:var(--mono);font-size:1.05rem;color:var(--gold-2);text-align:right}
 .prow .pe small{font-family:var(--body);font-size:.66rem}
 .toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--gold-2);color:var(--night);padding:8px 14px;border-radius:10px;font-size:.85rem;font-weight:700;z-index:40}
@@ -1718,7 +1719,8 @@ function buildSlots(){
 }
 let pickSlot=-1,lastFocus=null;
 setInterval(()=>{try{if(pickSlot>=0)renderPicker()}catch(e){}},60000);
-function openPicker(i){pickSlot=i;lastFocus=document.activeElement;$('#ptitle').textContent=`Elige ${SLOTS[i].id==='EXTRA'?'jugador de campo (extra)':POSN[SLOTS[i].pos[0]].toLowerCase()}`;$('#psearch').value='';$('#picker').hidden=false;renderPicker();setTimeout(()=>$('#psearch').focus(),0)}
+let PALL=false;
+function openPicker(i){pickSlot=i;PALL=false;lastFocus=document.activeElement;$('#ptitle').textContent=`Elige ${SLOTS[i].id==='EXTRA'?'jugador de campo (extra)':POSN[SLOTS[i].pos[0]].toLowerCase()}`;$('#psearch').value='';$('#picker').hidden=false;renderPicker();setTimeout(()=>$('#psearch').focus(),0)}
 function closePicker(){$('#picker').hidden=true;pickSlot=-1;if(lastFocus)try{lastFocus.focus()}catch(e){}}
 // Próximo partido del jugador (se calcula con la hora actual: cuando un partido pasa, aparece el siguiente).
 function nextGame(c,mode){const L=mode==='Selección'?(c.natfx||[]):(c.fxs||[]);const now=Date.now()-2*36e5;return L.find(g=>g&&gameMs(g)>=now)||null}
@@ -1728,10 +1730,14 @@ function nextTxt1(g){let when;
   return `${when} · ${g.lv==='Local'?'vs':g.lv==='Visita'?'@':'vs'} ${g.opp}${g.comp?' · '+g.comp:''}`}
 function renderPicker(){
   const i=pickSlot;if(i<0)return;const s=SLOTS[i],st=state.slots[i],q=$('#psearch').value.trim().toLowerCase();
+  // Si hay horarios marcados en Plan (y el puesto es de partido de club), solo se listan los jugadores que juegan en esos horarios.
+  const useH=st.mode==='Club'&&HSEL.size>0&&!PALL;
   let list=CARDS.filter(c=>s.pos.includes(c.pos)&&c.st!=='Retirado'&&(!q||(c.key+' '+(c.nat||'')).toLowerCase().includes(q)));
-  list=list.map(c=>({c,r:proj(c,{mode:st.mode,ed:'Auto'})})).sort((a,b)=>b.r.e-a.r.e).slice(0,120);
-  $('#plist').innerHTML=list.length?list.map(({c,r})=>`<button type="button" class="prow${c.key===st.k?' sel':''}" data-k="${esc(c.key)}"><span class="mono-dot" style="background:${clubBg(c)}">${esc(initials(c.name))}</span><span><span class="nm">${esc(c.name)}</span><small>${c.pos} · ${esc(c.club)} · ${esc(c.st)} · L5 ${c.l5}${c.ed!=='Estándar'?' · '+esc(c.ed):''}${st.mode==='Selección'&&c.nat?' · '+esc(c.nat)+' ('+esc(c.call.toLowerCase())+')':''}</small><small class="nx">${esc(nextTxt(c,st.mode))}</small></span><span class="pe">${r.e>0||!r.x.note?fmt(r.e,1):'–'}<small>${r.e>0||!r.x.note?'pts esperados':esc(r.x.note)}</small></span></button>`).join(''):'<p class="note">No hay jugadores que coincidan.</p>';
-  document.querySelectorAll('#plist .prow').forEach(b=>b.onclick=()=>{st.k=b.dataset.k;st.fx=0;closePicker();calc()});
+  list=list.map(c=>{const fx=useH?fxInSlots(c):-1;if(useH&&fx<0)return null;return{c,fx,r:proj(c,useH?{mode:'Club',ed:'Auto',fx}:{mode:st.mode,ed:'Auto'})}}).filter(Boolean).sort((a,b)=>b.r.e-a.r.e).slice(0,120);
+  const head=st.mode==='Club'&&HSEL.size>0?`<p class="note pfilt">${useH?`Solo jugadores de los horarios marcados en Plan (${esc(hselTxt())}).`:'Mostrando todos los jugadores.'} <button type="button" id="pall">${useH?'Ver todos':'Solo horarios marcados'}</button></p>`:'';
+  $('#plist').innerHTML=head+(list.length?list.map(({c,r,fx})=>`<button type="button" class="prow${c.key===st.k?' sel':''}" data-k="${esc(c.key)}"><span class="mono-dot" style="background:${clubBg(c)}">${esc(initials(c.name))}</span><span><span class="nm">${esc(c.name)}</span><small>${c.pos} · ${esc(c.club)} · ${esc(c.st)} · L5 ${c.l5}${c.ed!=='Estándar'?' · '+esc(c.ed):''}${st.mode==='Selección'&&c.nat?' · '+esc(c.nat)+' ('+esc(c.call.toLowerCase())+')':''}</small><small class="nx">${esc(useH&&c.fxs[fx]?'Partido marcado: '+nextTxt1(c.fxs[fx]):nextTxt(c,st.mode))}</small></span><span class="pe">${r.e>0||!r.x.note?fmt(r.e,1):'–'}<small>${r.e>0||!r.x.note?'pts esperados':esc(r.x.note)}</small></span></button>`).join(''):`<p class="note">${useH?'En los horarios marcados no juega ninguna carta tuya para este puesto. Toca "Ver todos" o marca otro horario en Plan.':'No hay jugadores que coincidan.'}</p>`);
+  const pa=$('#pall');if(pa)pa.onclick=()=>{PALL=!PALL;renderPicker()};
+  document.querySelectorAll('#plist .prow').forEach(b=>b.onclick=()=>{st.k=b.dataset.k;const c=BYKEY[st.k];st.fx=(useH&&c)?Math.max(0,fxInSlots(c)):0;closePicker();calc()});
 }
 function calc(){
   let tot=0,vr=0,no100=1;const keys=state.slots.map(s=>s.k);
