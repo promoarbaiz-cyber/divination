@@ -1527,7 +1527,7 @@ function loadSaved(x){
     try{document.getElementById('slots').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}
     toast(changed?`Tirada "${x.name}" cargada. ${changed} carta(s) ya no estaban en tu mazo y se reemplazaron.`:`Tirada "${x.name}" cargada`);
   }catch(e){console.error(e);toast(`No pude cargar "${x.name}": ${e.message||e}`)}}
-function renderSaved(){try{renderSavedTab()}catch(e){}const l=savedList();$('#saved').innerHTML=l.length?l.map((x,i)=>`<span class="savechip"><button type="button" class="ld" data-i="${i}">${esc(x.name)}</button><button type="button" class="rm" data-i="${i}" aria-label="Borrar ${esc(x.name)}">×</button></span>`).join(''):'<span class="note">Aún no tienes tiradas guardadas.</span>';
+function renderSaved(){try{renderSavedTab()}catch(e){}try{renderMine()}catch(e){}const l=savedList();$('#saved').innerHTML=l.length?l.map((x,i)=>`<span class="savechip"><button type="button" class="ld" data-i="${i}">${esc(x.name)}</button><button type="button" class="rm" data-i="${i}" aria-label="Borrar ${esc(x.name)}">×</button></span>`).join(''):'<span class="note">Aún no tienes tiradas guardadas.</span>';
   document.querySelectorAll('#saved .ld').forEach(b=>b.onclick=()=>{const x=savedList()[+b.dataset.i];if(x)loadSaved(x)});
   document.querySelectorAll('#saved .rm').forEach(b=>b.onclick=()=>{const l=savedList().slice();const x=l.splice(+b.dataset.i,1)[0];savedWrite(l);renderSaved();toast(`Tirada "${x.name}" borrada`)});}
 
@@ -1561,7 +1561,34 @@ function renderSavedTab(){
   const n=document.getElementById('sgnote');if(n)n.textContent=`${l.length} tirada(s) guardada(s)${SAVEDDB?' en tu cuenta':' en este navegador'}. Puntos esperados con los datos de Sorare de ${new Date(CUR_UPD).toLocaleString('es-CR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}.`;
 }
 let DELARM='';function confirmDel(n){if(DELARM===n){DELARM='';return true}DELARM=n;toast(`Pulsa Borrar otra vez para borrar "${n}"`);setTimeout(()=>{if(DELARM===n)DELARM=''},4000);return false}
-function saveCurrent(){const name=($('#sname').value||'').trim()||('Tirada '+(savedList().length+1));const l=savedList().filter(x=>x.name!==name);l.unshift({name,at:new Date().toISOString(),target:+$('#target').value||0,slots:JSON.parse(JSON.stringify(state.slots))});savedWrite(l.slice(0,30));$('#sname').value='';renderSaved();toast(`Tirada "${name}" guardada`)}
+function saveCurrent(){const name=($('#sname').value||'').trim()||('Tirada '+(savedList().length+1));const l=savedList().filter(x=>x.name!==name);l.unshift({name,at:new Date().toISOString(),target:+$('#target').value||0,slots:JSON.parse(JSON.stringify(state.slots)),pred:predSnap(state.slots)});savedWrite(l.slice(0,30));$('#sname').value='';renderSaved();toast(`Tirada "${name}" guardada`)}
+// ---------- Aciertos de tus tiradas ----------
+// Al guardar se anota, por jugador, el partido y los puntos esperados en ese momento; luego se completa con el puntaje real.
+function predSnap(slots){const out=[];let tot=0;
+  slots.forEach((s,i)=>{const c=BYKEY[s.k];if(!c){out.push(null);return}const r=proj(c,s);const g=r.x.g;tot+=r.e;
+    out.push({k:c.key,n:c.name,cap:!!s.cap,e:Math.round(r.e*10)/10,pp:Math.round(r.pp*100)/100,mult:Math.round(r.mult*100)/100,
+      g:g&&g.dt?isoOf(g.dt):'',ts:g&&g.ts||'',opp:g?(g.lv==='Local'?'vs ':g.lv==='Visita'?'@ ':'vs ')+g.opp:'',comp:g&&g.comp||'',act:null,st:''})});
+  return{tot:Math.round(tot*10)/10,slots:out}}
+function predResolve(){if(typeof BYKEY==='undefined')return false;const today=new Date(CUR_UPD).toISOString().slice(0,10);let changed=false;
+  savedList().forEach(x=>{if(!x.pred)return;x.pred.slots.forEach(p=>{if(!p||p.st||!p.g)return;const c=BYKEY[p.k];
+    if(c&&c.lastDate&&Math.abs(dayDiff(c.lastDate,p.g))<=1){const raw=c.sc.length?c.sc[0]:0;p.act=Math.round(raw*(p.mult||1)*10)/10;p.st=raw>0?'jugó':'no jugó';changed=true;return}
+    if(dayDiff(today,p.g)>=2){if(c&&c.lastDate&&dayDiff(c.lastDate,p.g)>1){p.st='sin dato';p.act=null}else{p.st='no jugó';p.act=0}changed=true}})});
+  if(changed)savedWrite(savedList());return changed}
+function renderMine(){const host=document.getElementById('trkMine');if(!host)return;
+  try{predResolve()}catch(e){}
+  const l=savedList().slice().sort((a,b)=>String(b.at||'').localeCompare(String(a.at||''))).slice(0,5);
+  if(!l.length){host.innerHTML='<p class="note">Aún no tienes tiradas guardadas. Arma una en Tirada y pulsa "Guardar tirada": aquí verás cómo le fue.</p>';return}
+  host.innerHTML=l.map(x=>{const when=x.at?new Date(x.at).toLocaleString('es-CR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';const t=+x.target||0;
+    if(!x.pred)return `<article class="sgcard"><div class="sghead"><h3>${esc(x.name)}</h3><small>Guardada el ${esc(when)}</small></div><p class="note">Se guardó antes de que la app anotara las predicciones, así que no se puede comparar. Las tiradas que guardes desde ahora sí se miden.</p></article>`;
+    const ps=x.pred.slots;const done=ps.filter(p=>p&&p.st&&p.st!=='sin dato');const pend=ps.filter(p=>p&&!p.st).length;
+    const real=done.reduce((s,p)=>s+(p.act||0),0);const all=pend===0;
+    const rows=ps.map((p,i)=>{if(!p)return `<div class="sgrow"><span class="pos">${SLOTS[i]?SLOTS[i].id:''}</span><div><span class="nm">Puesto vacío</span></div><div class="pe">–</div></div>`;
+      let when2='';try{when2=p.ts&&!/T00:00Z$/.test(p.ts)?new Date(p.ts).toLocaleString('es-CR',{weekday:'short',day:'numeric',month:'numeric',hour:'numeric',minute:'2-digit'}):fd(p.g)}catch(e){when2=fd(p.g)}
+      const res=!p.st?`<small>Pendiente: se juega ${esc(when2)}</small>`:p.st==='sin dato'?`<small class="rk">Sin dato: Sorare ya muestra un partido posterior</small>`:p.st==='no jugó'?`<small class="rk">No jugó: 0 puntos</small>`:`<small class="live">Jugó: ${fmt(p.act,1)} pts (${p.act>=p.e?'+':''}${fmt(p.act-p.e,1)} vs lo esperado)</small>`;
+      return `<div class="sgrow"><span class="pos">${SLOTS[i]?SLOTS[i].id:''}</span><div><span class="nm">${esc(p.n)}${p.cap?' (C)':''}</span><small>${esc(p.opp)}${p.comp?' · '+esc(p.comp):''} · ${esc(when2)} · juega ${pct(p.pp)}</small>${res}</div><div class="pe">${p.st&&p.st!=='sin dato'?fmt(p.act,1):'–'}<small>de ${fmt(p.e,1)} esp.</small></div></div>`}).join('');
+    const verdict=all&&t?(real>=t?`<b class="good">Superó el objetivo</b> (${fmt(real)} de ${t})`:`<b class="bad">No llegó</b> (${fmt(real)} de ${t})`):`${pend} jugador${pend===1?'':'es'} por jugar`;
+    return `<article class="sgcard"><div class="sghead"><h3>${esc(x.name)}</h3><small>Guardada el ${esc(when)}</small></div>
+      <div class="sgsum"><span>Esperados <b>${fmt(x.pred.tot)}</b></span><span>Reales <b>${done.length?fmt(real):'–'}</b></span><span>Objetivo <b>${t||'–'}</b></span><span>${verdict}</span></div><div class="sgrows">${rows}</div></article>`}).join('')}
 function toast(msg){const t=$('#toast');t.textContent=msg;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>t.hidden=true,Math.max(1800,msg.length*55))}
 // ---------- Planificador del tablero ----------
 const WD=['dom','lun','mar','mié','jue','vie','sáb'];
@@ -1783,6 +1810,7 @@ async function trackInit(store){
   TRK.results=items;renderTrack();
 }
 function renderTrack(){
+  try{renderMine()}catch(e){}
   const it=Object.values(TRK.results);const host=$('#trk');if(!host)return;
   if(ACCT!=='own'){host.innerHTML='<p class="note">La medición de aciertos se hace con la cuenta principal, que se actualiza cada día. Las cuentas agregadas son una foto del momento en que se cargaron.</p>';return}
   const where=TRK.store?(TRK.store.kind==='db'?'en tu cuenta':'solo en este navegador'):'';
@@ -1819,3 +1847,4 @@ calc();
 renderTrack();trackStart();acctInit();
 $('#hbtn').addEventListener('click',runHours);$('#hrbtn').addEventListener('click',runRank);renderHours();
 try{document.getElementById('tab-plan').addEventListener('click',renderHours)}catch(e){}
+try{document.getElementById('tab-aciertos').addEventListener('click',()=>{try{renderMine()}catch(e){}})}catch(e){}

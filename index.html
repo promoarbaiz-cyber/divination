@@ -294,7 +294,9 @@ html,body{min-height:100%;background-color:var(--night)}
   <div class="tabpane" id="pane-aciertos" role="tabpanel" aria-labelledby="tab-aciertos" hidden>
 
   <section style="display:grid;gap:12px">
-    <div class="deck-head"><h2>Aciertos del modelo</h2><p class="note">Compara lo que predijo el simulador con lo que puntuaron tus jugadores.</p></div>
+    <div class="deck-head"><h2>Tus últimas tiradas</h2><p class="note">Tus 5 tiradas guardadas más recientes: lo que el simulador esperaba de cada jugador cuando la guardaste y lo que de verdad puntuó. Cada tirada nueva que guardas desplaza a la más antigua de esta lista (en Guardadas siguen todas).</p></div>
+    <div id="trkMine" class="sglist"></div>
+    <div class="deck-head"><h2>Precisión general del modelo</h2><p class="note">Cada día el simulador anota su predicción para todas tus cartas que tienen partido y, cuando el partido se juega, la compara con el puntaje real de Sorare. No depende de tus tiradas: mide si el modelo en general acierta.</p></div>
     <div id="trk" class="trkbox"></div>
   </section>
   </div>
@@ -336,7 +338,7 @@ html,body{min-height:100%;background-color:var(--night)}
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script src="js/page-1.js?v=199c714c60"></script>
+<script src="js/page-1.js?v=6854e4b97e"></script>
 <script src="js/page-2.js?v=4d40d0a42c"></script>
 
 <script src="js/loader.js?v=f673e4c02c"></script><script src="js/sw-register.js"></script><script src="app-extra.js"></script></body></html>
