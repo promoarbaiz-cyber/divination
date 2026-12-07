@@ -92,27 +92,32 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   /* Mazo: la tabla se convierte en lista de tarjetas, :root sin desplazamiento lateral */
   :root .filters{gap:6px}
   :root .tablebox{overflow:visible;background:transparent;border:0}
+  :root #pane-plan .tablebox,:root #pane-aciertos .tablebox{overflow-x:auto;background:var(--night-2);border:1px solid var(--line)}
   :root #pane-mazo table{min-width:0;display:block;font-size:.8rem}
   :root #pane-mazo thead{display:none}
   :root #pane-mazo tbody{display:grid;gap:6px}
   :root #pane-mazo tr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:var(--night-2);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
   :root #pane-mazo td{display:block;border:0;padding:0;white-space:normal}
   :root #pane-mazo td:nth-child(1){order:1;flex:1 1 0;min-width:0}
-  :root #pane-mazo td:nth-child(10){order:2;font-size:1.05rem;color:var(--gold-2)}
-  :root #pane-mazo td:nth-child(12){order:3}
-  :root #pane-mazo td:nth-child(12) button{padding:6px 12px;min-height:34px}
+  /* columnas: 1 Jugador · 2 Pos · 3 Estado · 4 Forma · 5 Nivel · 6 Part./10 · 7 L5 · 8 L15 · 9 Próximo · 10 Selección · 11 Juega · 12 Esperado · 13 ≥100 · 14 Usar */
+  :root #pane-mazo td:nth-child(12){order:2;font-size:1.05rem;color:var(--gold-2)}
+  :root #pane-mazo td:nth-child(14){order:3}
+  :root #pane-mazo td:nth-child(14) button{padding:6px 12px;min-height:34px}
   :root #pane-mazo tr::before{content:"";order:4;flex-basis:100%;height:0}
   :root #pane-mazo td:nth-child(2){order:5;font-size:.7rem;font-weight:800;letter-spacing:.06em;color:var(--gold)}
   :root #pane-mazo td:nth-child(3){order:5}
-  :root #pane-mazo td:nth-child(9){order:6;font-size:.74rem;color:var(--muted)}
-  :root #pane-mazo td:nth-child(9)::before{content:"juega ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(4){order:6}
+  :root #pane-mazo td:nth-child(11){order:7;font-size:.74rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(11)::before{content:"juega ";font-family:var(--body)}
   :root #pane-mazo td:nth-child(5){order:7;font-size:.74rem;color:var(--muted)}
-  :root #pane-mazo td:nth-child(5)::before{content:"L5 ";font-family:var(--body)}
-  :root #pane-mazo td:nth-child(11){order:8;font-size:.74rem;color:var(--muted)}
-  :root #pane-mazo td:nth-child(11)::before{content:"≥100 ";font-family:var(--body)}
-  :root #pane-mazo td:nth-child(7){order:9;flex-basis:100%;font-size:.72rem;color:var(--muted)}
-  :root #pane-mazo td:nth-child(7):empty{display:none}
-  :root #pane-mazo td:nth-child(4),:root #pane-mazo td:nth-child(6){display:none}
+  :root #pane-mazo td:nth-child(5)::before{content:"nivel ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(7){order:8;font-size:.74rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(7)::before{content:"L5 ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(13){order:8;font-size:.74rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(13)::before{content:"≥100 ";font-family:var(--body)}
+  :root #pane-mazo td:nth-child(9){order:9;flex-basis:100%;font-size:.72rem;color:var(--muted)}
+  :root #pane-mazo td:nth-child(9):empty{display:none}
+  :root #pane-mazo td:nth-child(6),:root #pane-mazo td:nth-child(8){display:none}
   :root #pane-mazo td.natc{order:10;flex-basis:100%;min-width:0;font-size:.72rem;display:none}
   :root body.nat-mode #pane-mazo td.natc{display:block}
   :root #pane-mazo tr:hover td{background:none}
