@@ -141,7 +141,8 @@ summary{cursor:pointer;font-weight:700;color:var(--gold-2)}
 .qbar span{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-2))}
 .pills i{display:inline-grid;place-items:center;min-width:22px;height:18px;padding:0 3px;border-radius:5px;font:700 .64rem var(--mono);font-style:normal;color:#0d1030}
 .pills i.nd{background:#3a3f6e;color:#a6a9d1}
-.spark{display:flex;align-items:flex-end;gap:4px;height:46px;padding:2px 0;border-top:1px solid rgba(160,120,40,.4)}
+.spark{display:flex;align-items:flex-end;gap:4px;height:46px;padding:2px 0;border-top:1px solid rgba(160,120,40,.4);grid-column:1/-1;width:100%;box-sizing:border-box;min-width:0}
+.spark:empty{display:none}
 .spark .b{flex:1;display:grid;align-content:end;justify-items:center;gap:1px;height:100%;min-width:0}
 .spark .b span{width:100%;border-radius:4px 4px 2px 2px;min-height:3px}
 .spark .b em{font:700 .6rem var(--mono);font-style:normal;color:var(--ink)}
