@@ -1,1223 +1,1247 @@
 
 const STATIC=[["Abdelhamid Aït Boudlal","DEF","Stade Rennais F.C.","L1","Marruecos"],["David Herold","DEF","Borussia Mönchengladbach","BL",""],["Michael Kayode","DEF","Brentford FC","PL","Italia"],["Jamal Musiala","MED","FC Bayern München","BL",""],["Moussa Diaby","DEL","Bayer 04 Leverkusen","BL",""],["Shafiq Nandja","DEF","Hamburger SV","BL",""],["Uchenna Ogundu","DEL","FC Augsburg","BL",""],["Amil Siljevic","POR","Eintracht Frankfurt","BL","Bosnia y Herzegovina"],["Andrej Kramarić","DEL","TSG Hoffenheim","BL","Croacia"],["Lorenz Assignon","DEF","VfB Stuttgart","BL",""],["Mats Rots","DEF","TSG Hoffenheim","BL","Países Bajos"],["Manuel Ugarte","MED","Manchester United FC","PL",""],["Marcos Fernández","DEL","RCD Espanyol de Barcelona","LL",""],["Martim Neto","MED","Elche CF","LL",""],["Ali Houary","DEL","Elche CF","LL",""],["Maguette Gueye","MED","Real Racing Club de Santander","LL",""],["Adrian Gantenbein","DEF","FC Schalke 04","BL",""],["Himad Abdelli","MED","Olympique de Marseille","L1","Argelia"],["Robin Hranáč","DEF","TSG Hoffenheim","BL",""],["Boyomo","DEF","CA Osasuna","LL",""],["Cárdenas","POR","Rayo Vallecano","LL",""],["Maroan Sannadi","DEL","Athletic Club","LL",""],["Sadiq","DEL","Valencia CF","LL","Nigeria"],["Luca Reggiani","DEF","Borussia Dortmund","BL",""],["Luca Waldschmidt","DEL","1. FC Köln","BL",""],["Mert Kömür","MED","FC Augsburg","BL","Alemania"],["Moussa N'Diaye","DEF","SV Werder Bremen","BL",""],["Sebastian Sebulonsen","DEF","1. FC Köln","BL",""],["Lewis Dunk","DEF","Brighton & Hove Albion FC","PL",""],["Ola Aina","DEF","Nottingham Forest FC","PL","Nigeria"],["Pierre-Emile Højbjerg","MED","Olympique de Marseille","L1","Dinamarca"],["Stanley Nsoki","DEF","1. FC Union Berlin","BL",""],["Lukas Kübler","DEF","Sport-Club Freiburg","BL",""],["Rocco Reitz","MED","RB Leipzig","BL",""],["Tom Zimmerschied","MED","SV 07 Elversberg","BL",""],["Josip Juranovic","DEF","1. FC Union Berlin","BL",""],["Marvin Pieringer","DEL","SC Paderborn 07","BL",""],["Nediljko Labrović","POR","FC Augsburg","BL",""],["Senne Lynen","MED","SV Werder Bremen","BL",""],["Tom Baack","MED","SC Paderborn 07","BL",""],["Héctor Fort","DEF","Real Sociedad","LL",""],["Jon Aramburu","DEF","Real Sociedad","LL","Venezuela"],["Luiz Felipe","DEF","Rayo Vallecano","LL",""],["Sergio Camello","DEL","Rayo Vallecano","LL","España"],["Aihen","DEF","Real Sociedad","LL",""],["Tyrhys Dolan","DEL","RCD Espanyol de Barcelona","LL",""],["Paco Cortés","DEL","Levante UD","LL",""],["Yuri","DEF","Athletic Club","LL",""],["Roberto Fernández","DEL","RCD Espanyol de Barcelona","LL","España"],["Dubasin","DEL","CA Osasuna","LL",""],["Lucas Stassin","DEL","Sevilla FC","LL","Bélgica"],["Alemão","DEL","Rayo Vallecano","LL",""],["Pablo Barrios","MED","Atlético de Madrid","LL","España"],["Yeremay Hernández","DEL","Real Club Deportivo de La Coruña","LL",""],["Miro Muheim","DEF","Hamburger SV","BL",""],["Ionuț Radu","POR","RC Celta","LL",""],["Jens Cajuste","MED","Málaga CF","LL",""],["Obed Vargas","MED","Atlético de Madrid","LL","México"],["Tajon Buchanan","DEL","Villarreal CF","LL","Canadá"],["Diego Conde","POR","Real Betis","LL",""],["Iago Aspas","DEL","RC Celta","LL",""],["Williams","DEL","Athletic Club","LL",""],["Enzo Le Fée","MED","Sunderland AFC","PL",""],["James Justin","DEF","Leeds United FC","PL",""],["Kaoru Mitoma","DEL","Brighton & Hove Albion FC","PL",""],["Matteo Ruggeri","DEF","Aston Villa FC","PL",""],["Chema Andrés","MED","Brighton & Hove Albion FC","PL",""],["Steven-Andreas Benda","POR","Nottingham Forest FC","PL",""],["Sven Botman","DEF","Newcastle United FC","PL",""],["Walter Benítez","POR","Crystal Palace FC","PL",""],["Calvin Bassey","DEF","Fulham FC","PL","Nigeria"],["Jaidon Anthony","DEL","Brentford FC","PL",""],["Mathias Jensen","MED","Brentford FC","PL","Dinamarca"],["Maxence Lacroix","DEF","Chelsea FC","PL",""],["Noah Okafor","DEL","Leeds United FC","PL",""],["Ben Doak","DEL","AFC Bournemouth","PL","Escocia"],["Diogo Dalot","DEF","Manchester United FC","PL","Portugal"],["Ethan Pinnock","DEF","Coventry City FC","PL",""],["Habib Diarra","MED","Sunderland AFC","PL",""],["Ilia Gruev","MED","Leeds United FC","PL","Bulgaria"],["Anthony Rouault","DEF","Stade Rennais F.C.","L1",""],["Marcos Llorente","DEF","Atlético de Madrid","LL",""],["Samuel Nibombé","DEF","AS Monaco","L1",""],["Stephan Zagadou","DEF","Le Havre AC","L1",""],["Costinha","DEF","Brighton & Hove Albion FC","PL",""],["David Affengruber","DEF","Fulham FC","PL","Austria"],["Gabriel Magalhães","DEF","Arsenal FC","PL","Brasil"],["Xaver Schlager","MED","Nottingham Forest FC","PL","Austria"],["Aaron Hickey","DEF","Brentford FC","PL","Escocia"],["Charalampos Kostoulas","DEL","Brighton & Hove Albion FC","PL","Grecia"],["Evanilson","DEL","AFC Bournemouth","PL",""],["Julio Enciso","MED","Ipswich Town FC","PL","Paraguay"],["Yasin Ayari","MED","Brighton & Hove Albion FC","PL","Suecia"],["Alvin Petit Dol","DEF","AJ Auxerre","L1",""],["Anis Mehmeti","MED","Ipswich Town FC","PL",""],["Jaouen Hadjam","DEF","Brighton & Hove Albion FC","PL","Argelia"],["Joseph Rodon","DEF","Leeds United FC","PL","Gales"],["TORRÓ","MED","CA Osasuna","LL",""],["Caoimhin Kelleher","POR","Brentford FC","PL","Irlanda"],["Jocelin Bi","DEL","Sunderland AFC","PL","Côte d’Ivoire"],["Kevin Müller","POR","FC Schalke 04","BL",""],["Kristoffer Ajer","DEF","Brentford FC","PL","Noruega"],["Jaydee Canvot","DEF","Crystal Palace FC","PL","Francia"],["Orel Mangala","MED","Getafe CF","LL",""],["Samson Baidoo","DEF","RC Lens","L1",""],["Daniel Jebbison","DEL","AFC Bournemouth","PL","Canadá"],["Harrison Reed","MED","Fulham FC","PL",""],["Jair","DEF","Nottingham Forest FC","PL","Brasil"],["Jean-Mattéo Bahoya","DEL","Leeds United FC","PL","Francia"],["Leon Goretzka","MED","Aston Villa FC","PL",""],["Callum Hudson-Odoi","DEL","Nottingham Forest FC","PL",""],["Christopher Rigg","MED","Sunderland AFC","PL","Inglaterra"],["James McAtee","MED","Nottingham Forest FC","PL",""],["Viktor Gyökeres","DEL","Arsenal FC","PL","Suecia"],["Abdülkadir Ömür","MED","Hull City AFC","PL",""],["Loum Tchaouna","DEL","Coventry City FC","PL",""],["Moisés Caicedo","MED","Chelsea FC","PL","Ecuador"],["Mykhailo Mudryk","DEL","Tottenham Hotspur FC","PL",""],["Thomas Meunier","DEF","Sunderland AFC","PL",""],["Patrick Zabi","MED","Paris FC","L1","Côte d’Ivoire"],["Samuele Inácio","DEL","Borussia Dortmund","BL","Italia"],["Altay Bayındır","POR","RC Celta","LL",""],["Carles Aleñà","MED","D. Alavés","LL",""],["Dani Olmo","MED","FC Barcelona","LL",""],["Pablo Fornals","MED","Real Betis","LL",""],["Gavi","MED","FC Barcelona","LL",""],["João Cardoso","MED","Atlético de Madrid","LL",""],["Reque","MED","Levante UD","LL",""],["Yanis Musuayi","DEL","Levante UD","LL",""],["Chidera Ejuke","DEL","Sevilla FC","LL",""],["Álex Pastor","DEF","Málaga CF","LL",""],["Álvaro Carreras","DEF","Real Madrid","LL",""],["Eric García","DEF","FC Barcelona","LL",""],["S. HERRERA","POR","CA Osasuna","LL",""],["Álvaro Mantilla","DEF","Real Racing Club de Santander","LL",""],["Kévin Danois","MED","AJ Auxerre","L1","Francia"],["Gabriel Suazo","DEF","Sevilla FC","LL","Chile"],["Morten Hjulmand","MED","Atlético de Madrid","LL","Dinamarca"],["Rockson Yeboah","DEF","CA Osasuna","LL",""],["Rodrigo","MED","FC Barcelona","LL",""],["Anan Khalaili","MED","Crystal Palace FC","PL","Israel"],["Elliot Stroud","MED","Hull City AFC","PL","Suecia"],["Sorba Thomas","DEL","Hull City AFC","PL","Gales"],["Íñigo Sainz-Maza","MED","Real Racing Club de Santander","LL",""],["Arnaut Danjuma","DEL","Valencia CF","LL",""],["Guridi","MED","Sevilla FC","LL",""],["Nicolás Valentini","DEF","D. Alavés","LL",""],["Arouna Sangante","DEF","Sevilla FC","LL",""],["Mouctar Diakhaby","DEF","Valencia CF","LL","Guinea"],["Arana","DEL","Real Racing Club de Santander","LL",""],["Iker Córdoba","DEF","Valencia CF","LL",""],["Javi Guerra","MED","Valencia CF","LL",""],["Nathan De Cat","MED","TSG Hoffenheim","BL",""],["Nicolai Remberg","MED","Hamburger SV","BL",""],["Niklas Lomb","POR","Bayer 04 Leverkusen","BL",""],["Rômulo","DEL","RB Leipzig","BL",""],["Vincenzo Grifo","MED","Sport-Club Freiburg","BL",""],["Arijon Ibrahimović","DEL","FC Augsburg","BL","Alemania"],["Christian Kofane","DEL","Bayer 04 Leverkusen","BL",""],["Natnael Abraha","DEF","TSG Hoffenheim","BL","Alemania"],["Wouter Burger","MED","TSG Hoffenheim","BL",""],["Hiroki Ito","DEF","FC Bayern München","BL","Japón"],["Oliver Baumann","POR","TSG Hoffenheim","BL",""],["Ramy Bensebaini","DEF","Borussia Dortmund","BL","Argelia"],["Robin Fellhauer","MED","FC Augsburg","BL",""],["Tim Skarke","MED","1. FC Union Berlin","BL",""],["Aljoscha Kemlein","MED","1. FC Union Berlin","BL",""],["Fábio Vieira","MED","Hamburger SV","BL",""],["Josha Vagnoman","DEF","VfB Stuttgart","BL",""],["Raif Adam","MED","SV 07 Elversberg","BL",""],["Ridle Baku","DEF","RB Leipzig","BL","Alemania"],["Ansgar Knauff","DEL","Eintracht Frankfurt","BL",""],["Daniel Svensson","DEF","Borussia Dortmund","BL","Suecia"],["Dominik Kohr","DEF","1. FSV Mainz 05","BL",""],["Leopold Querfeld","DEF","1. FC Union Berlin","BL",""],["Nicolas Kühn","DEL","Borussia Mönchengladbach","BL",""],["Franck Honorat","MED","Borussia Mönchengladbach","BL",""],["Karl Hein","POR","SV Werder Bremen","BL","Estonia"],["Keke Topp","DEL","SV Werder Bremen","BL",""],["Ragnar Ache","DEL","1. FC Köln","BL","Alemania"],["Alejandro Rodríguez","DEL","Olympique Lyonnais","L1",""],["Hákon Valdimarsson","POR","Brentford FC","PL","Islandia"],["Ibrahim Maza","MED","Bayer 04 Leverkusen","BL","Argelia"],["Ayoube Amaimouni-Echghouyab","DEL","Eintracht Frankfurt","BL",""],["Bamo Meïté","DEF","Olympique de Marseille","L1",""],["James Hill","DEF","AFC Bournemouth","PL","Inglaterra"],["Dejan Ljubicic","MED","FC Schalke 04","BL",""],["Leopold Zingerle","POR","RB Leipzig","BL",""],["Silvan Widmer","DEF","1. FSV Mainz 05","BL",""],["Albert Grønbæk","MED","Hamburger SV","BL","Dinamarca"],["Iaia Danfa","DEL","Borussia Mönchengladbach","BL",""],["Loïc Badé","DEF","Bayer 04 Leverkusen","BL",""],["Yukhym Konoplia","DEF","Borussia Mönchengladbach","BL",""],["Ørjan Nyland","POR","RB Leipzig","BL","Noruega"],["Andrés García","DEL","Getafe CF","LL",""],["Jules Koundé","DEF","FC Barcelona","LL",""],["Noé","MED","Real Club Deportivo de La Coruña","LL",""],["Alexis Mac Allister","MED","Liverpool FC","PL","Argentina"],["Benjamin Leroy","POR","FC Lorient","L1",""],["Víctor Muñoz","DEL","Liverpool FC","PL","España"],["Yann Gboho","DEL","Coventry City FC","PL",""],["Yaya Diémé","DEL","RC Strasbourg Alsace","L1","Senegal"],["Diego Villares","MED","Real Club Deportivo de La Coruña","LL",""],["Benjamin Brantlind","MED","RC Strasbourg Alsace","L1","Suecia"],["Eli Junior Kroupi","DEL","AFC Bournemouth","PL",""],["Matteo Prati","MED","Real Racing Club de Santander","LL",""],["Taiwo Awoniyi","DEL","Coventry City FC","PL","Nigeria"],["Kochorashvili","MED","Sevilla FC","LL","Georgia"],["Marc Casadó","MED","Real Club Deportivo de La Coruña","LL",""],["Zubeldia","DEF","Real Sociedad","LL",""],["Callum Wilson","DEL","Brentford FC","PL",""],["Haris Belkebla","MED","Angers SCO","L1",""],["Romain Del Castillo","DEL","CA Osasuna","LL",""],["Tarik Muharemović","DEF","Leeds United FC","PL","Bosnia y Herzegovina"],["Benjamin Winterburn","MED","AFC Bournemouth Sub-21","",""],["Christian Nørgaard","MED","Everton FC","PL",""],["Ibrahim Osman","DEL","Brighton & Hove Albion FC","PL","Ghana"],["Mathys Niflore","POR","Toulouse FC","L1","Francia"],["Barrenetxea","DEL","Real Sociedad","LL",""],["Ronald Araújo","DEF","Liverpool FC","PL","Uruguay"],["Yoane Wissa","DEL","Newcastle United FC","PL","República Democrática del Congo"],["Allan","DEL","Manchester City FC","PL","Brasil"],["Joachim Andersen","DEF","Fulham FC","PL","Dinamarca"],["Joe Gomez","DEF","Liverpool FC","PL",""],["Anton Stach","MED","Leeds United FC","PL","Alemania"],["Bazoumana Touré","DEL","Newcastle United FC","PL","Côte d’Ivoire"],["Ben Chilwell","DEF","Crystal Palace FC","PL",""],["Ethan Ampadu","MED","Leeds United FC","PL","Gales"],["Will Hughes","MED","Crystal Palace FC","PL",""],["Axel Witsel","MED","OGC Nice","L1",""],["Darwin Soylu","MED","SV Werder Bremen","BL",""],["Gaëtan Perrin","DEL","LOSC Lille","L1",""],["Pablo Marín","MED","Real Sociedad","LL",""],["Axel Disasi","DEF","Crystal Palace FC","PL",""],["Ilyas Ansah","DEL","Hull City AFC","PL",""],["Jules Ahoka","MED","Sunderland AFC","PL","República Democrática del Congo"],["Lucas Gourna-Douath","MED","Hull City AFC","PL",""],["Taylor Harwood-Bellis","DEF","Aston Villa FC","PL",""],["Antoni-Djibu Milambo","MED","Brentford FC","PL",""],["Dango Ouattara","DEL","Brentford FC","PL","Burkina Faso"],["Mateo Joseph","DEL","Sin club","",""],["Tyrone Mings","DEF","Aston Villa FC","PL",""],["Valentín Barco","MED","Chelsea FC","PL","Argentina"],["Chuba Akpom","DEL","Ipswich Town FC","PL",""],["Ewen Jaouen","POR","Newcastle United FC","PL",""],["Leny Yoro","DEF","Manchester United FC","PL","Francia"],["Lewie Coyle","DEF","Hull City AFC","PL",""],["Marcus Tavernier","MED","AFC Bournemouth","PL",""],["Juanlu Sánchez","DEF","AFC Bournemouth","PL",""],["Micky van de Ven","DEF","Tottenham Hotspur FC","PL","Países Bajos"],["Noussair Mazraoui","DEF","Manchester United FC","PL","Marruecos"],["Sandro Tonali","MED","Tottenham Hotspur FC","PL","Italia"],["Edin Džeko","DEL","FC Schalke 04","BL",""],["Alessandro Longoni","POR","Paris Saint-Germain","L1","Italia"],["Hillel Konaté","POR","ESTAC Troyes","L1","Burkina Faso"],["Joseph Nonge","MED","Stade Brestois 29","L1","Bélgica"],["Noah Edjouma","DEL","Stade Brestois 29","L1",""],["Otávio","DEF","Paris FC","L1",""],["Aboubakar Nagida","DEF","Stade Rennais F.C.","L1","Camerún"],["Ali Abdi","DEF","OGC Nice","L1",""],["Louis Mezerette","POR","AJ Auxerre","L1",""],["Oumar Pona","POR","Angers SCO","L1","Mali"],["Rafik Messali","DEF","Toulouse FC","L1",""],["Djibril Sidibé","DEF","Le Mans FC","L1",""],["Mezian Mesloub","MED","RC Lens","L1","Portugal"],["Usman Simbakoli","DEL","Angers SCO","L1",""],["Augustin Delbecque","POR","Le Mans FC","L1",""],["Benjamin André","MED","LOSC Lille","L1",""],["Tochukwu Nnadi","MED","Olympique de Marseille","L1","Nigeria"],["Yasser Larouci","DEF","Le Mans FC","L1",""],["Karl Darlow","POR","Manchester United FC","PL","Gales"],["Santiago Castañeda","MED","SC Paderborn 07","BL","Estados Unidos"],["Julien Friedrich","DEL","1. FC Union Berlin","BL",""],["Martin James","POR","1. FC Köln","BL","Francia"],["Marvin Schwäbe","POR","1. FC Köln","BL",""],["Montrell Culbreath","MED","Bayer 04 Leverkusen","BL",""],["Nicholas Mickelson","DEF","SV 07 Elversberg","BL","Tailandia"],["Jano ter Horst","MED","SC Paderborn 07","BL",""],["Mark Gillespie","POR","Newcastle United FC","PL",""],["Sota Kawasaki","MED","1. FSV Mainz 05","BL",""],["Youssef Lekhedim","DEF","D. Alavés","LL",""],["Zachary Athekame","DEF","Olympique Lyonnais","L1","Suiza"],["AITOR FDEZ.","POR","CA Osasuna","LL",""],["Nathaniel Adjei","DEF","FC Lorient","L1",""],["Robert Andrich","MED","Bayer 04 Leverkusen","BL",""],["Augusto Batalla","POR","Rayo Vallecano","LL",""],["Matia Barzić","DEF","Elche CF","LL",""],["Adama Traoré","DEL","Real Club Deportivo de La Coruña","LL",""],["Javi Hernández","MED","RCD Espanyol de Barcelona","LL","España"],["Yago Santiago","DEL","Elche CF","LL",""],["C. Benavìdez","MED","D. Alavés","LL",""],["Francho Serrano","MED","Getafe CF","LL",""],["I.Romero","DEL","Levante UD","LL",""],["Arnau Comas","DEF","FC Barcelona Sub-19","",""],["Kike Salas","DEF","Sevilla FC","LL",""],["Navarro","DEL","Athletic Club","LL",""],["Axel Tape","DEF","Levante UD","LL","Francia"],["Dávid Hancko","DEF","Atlético de Madrid","LL","Eslovaquia"],["Álvaro Djaló","DEL","Athletic Club","LL","Guinea-Bisáu"],["Bingourou Kamara","POR","FC Lorient","L1",""],["Dilane Bakwa","DEL","LOSC Lille","L1",""],["Ngal'ayel Mukau","MED","LOSC Lille","L1","República Democrática del Congo"],["Nicolas Kocik","POR","Le Mans FC","L1",""],["Obed Nkambadio","POR","Paris FC","L1",""],["Folarin Balogun","DEL","AS Monaco","L1","Estados Unidos"],["Lucas Hernández","DEF","Paris Saint-Germain","L1",""],["Omar Sissoko","DEL","Paris FC","L1",""],["Vincent Marchetti","MED","Paris FC","L1",""],["Yacouba Koné","DEL","ESTAC Troyes","L1",""],["Brendan Chardonnet","DEF","Stade Brestois 29","L1",""],["Everton Pereira da Silva","MED","OGC Nice","L1","Francia"],["Jelle Van Neck","POR","Olympique de Marseille","L1",""],["Mathieu Patouillet","POR","Stade Brestois 29","L1","Francia"],["Adrien Thomasson","MED","Stade Rennais F.C.","L1",""],["Clinton Mata","DEF","Olympique Lyonnais","L1",""],["Keito Nakamura","DEL","Olympique Lyonnais","L1","Japón"],["Noé Poillion","POR","Stade Brestois 29","L1",""],["Jonathan Gradit","DEF","RC Lens","L1",""],["Mark McKenzie","DEF","Toulouse FC","L1","Estados Unidos"],["Yvon Mvogo","POR","FC Lorient","L1","Suiza"],["Arnaud Bodart","POR","Le Havre AC","L1",""],["Ilyas Azizi","DEL","Toulouse FC","L1","Francia"],["Srđan Kuzmić","DEF","FC Lorient","L1","Eslovenia"],["Aliou Dieng","MED","Valencia CF","LL","Mali"],["Areso","DEF","Athletic Club","LL",""],["Éder Militão","DEF","Real Madrid","LL",""],["Antonio Nusa","DEL","RB Leipzig","BL","Noruega"],["Calvin Brackelmann","DEF","FC Augsburg","BL",""],["Eliesse Ben Seghir","DEL","Bayer 04 Leverkusen","BL",""],["Felix Agu","DEF","SV Werder Bremen","BL",""],["Salim Musah","DEL","SV Werder Bremen","BL","Alemania"],["Cameron Archer","DEL","AJ Auxerre","L1",""],["Edwin Quarshie","MED","Le Mans FC","L1","República Centroafricana"],["Soriba Diaoune","DEL","LOSC Lille","L1","Francia"],["Timothé Nkada","DEL","ESTAC Troyes","L1",""],["Enzo Vágner","DEL","Le Mans FC","L1",""],["Mahdi Camara","MED","Stade Rennais F.C.","L1",""],["Mohamed Abdelmonem","DEF","OGC Nice","L1","Egipto"],["Nidal Čelik","DEF","RC Lens","L1","Bosnia y Herzegovina"],["Lassine Diarra","POR","Olympique Lyonnais","L1","Mali"],["Noham Kamara","DEF","Olympique Lyonnais","L1","Francia"],["Rasmus Nicolaisen","DEF","Toulouse FC","L1","Dinamarca"],["Thorgan Hazard","MED","RC Lens","L1",""],["Tiago Santos","DEF","LOSC Lille","L1",""],["Koki Machida","DEF","TSG Hoffenheim","BL","Japón"],["Maximilian Kinzig","POR","1. FSV Mainz 05","BL",""],["Noel Futkeu","DEL","SV 07 Elversberg","BL",""],["Abner","DEF","Olympique Lyonnais","L1",""],["César Tárrega","DEF","Valencia CF","LL",""],["Dermot Mee","POR","Manchester United FC","PL","Irlanda del Norte"],["Fabian Bredlow","POR","VfB Stuttgart","BL",""],["Junior-Morau Kadile","DEL","RC Lens","L1","República Democrática del Congo"],["Abdukodir Khusanov","DEF","Manchester City FC","PL",""],["Bernd Leno","POR","Fulham FC","PL",""],["Patrik Schick","DEL","Bayer 04 Leverkusen","BL",""],["S. Ajayi","DEF","Hull City AFC","PL","Nigeria"],["Lukas Klostermann","DEF","RB Leipzig","BL",""],["Lukas Nmecha","DEL","Leeds United FC","PL",""],["Ron Schallenberg","MED","FC Schalke 04","BL",""],["Adam Smith","DEF","AFC Bournemouth","PL",""],["Linton Maina","DEL","1. FC Köln","BL",""],["Maximilian Beier","DEL","Borussia Dortmund","BL",""],["Roman Murcy","MED","ESTAC Troyes","L1",""],["Alejandro Iturbe","POR","Elche CF","LL",""],["Dimitri Foulquier","DEF","Valencia CF","LL",""],["Florian Lejeune","DEF","Rayo Vallecano","LL",""],["Jeremy Toljan","DEF","Levante UD","LL",""],["Rico","DEF","CA Osasuna","LL",""],["Carlos Romero","DEF","Villarreal CF","LL",""],["Junior Firpo","DEF","Real Betis","LL","República Dominicana"],["Nahuel Tenaglia","DEF","D. Alavés","LL",""],["Nico Serrano","DEL","Athletic Club","LL",""],["Arthur Avom","MED","FC Lorient","L1","Camerún"],["Ismaïl Bouneb","MED","Le Havre AC","L1",""],["Issa Soumaré","DEL","Stade Rennais F.C.","L1","Senegal"],["Maik Nawrocki","DEF","RC Lens","L1",""],["Noah Mbamba","MED","FC Lorient","L1","República Democrática del Congo"],["Assane Diousse","MED","AJ Auxerre","L1",""],["Gautier Lloris","DEF","Stade Brestois 29","L1",""],["Lucas Maronnier","DEF","ESTAC Troyes","L1",""],["M. Godo","DEL","RC Strasbourg Alsace","L1","Côte d’Ivoire"],["Adam Daghim","DEL","TSG Hoffenheim","BL","Dinamarca"],["Eric Martel","MED","1. FSV Mainz 05","BL",""],["Jens Castrop","MED","Borussia Mönchengladbach","BL",""],["Malik Pimpong","DEL","Eintracht Frankfurt","BL","Dinamarca"],["Matthias Köbbing","POR","1. FC Köln","BL",""],["Bil Nsongo","DEL","Real Club Deportivo de La Coruña","LL","Camerún"],["Robert Ure","DEL","Sevilla FC","LL","Escocia"],["Raúl","DEL","CA Osasuna","LL",""],["Selu Diallo","MED","D. Alavés","LL",""],["Ángel Pérez","DEL","D. Alavés","LL",""],["Matías Dituro","POR","Elche CF","LL",""],["Sergi Cardona","DEF","Villarreal CF","LL",""],["Bilal El Khannous","MED","VfB Stuttgart","BL","Marruecos"],["Nathaniel Brown","DEF","FC Bayern München","BL","Alemania"],["Wojciech Szczęsny","POR","FC Barcelona","LL",""],["Edan Diop","MED","AS Monaco","L1",""],["Joshua Zirkzee","DEL","Manchester United FC","PL",""],["Lucas Høgsberg","DEF","RC Strasbourg Alsace","L1","Dinamarca"],["Alex Freeman","DEF","Villarreal CF","LL","Estados Unidos"],["Gonçalo Oliveira","DEF","Stade Rennais F.C.","L1","Portugal"],["Lucas Buades","DEF","Le Mans FC","L1",""],["Martin Terrier","DEL","Bayer 04 Leverkusen","BL",""],["Aurèle Amenda","DEF","Coventry City FC","PL",""],["Daniel Bentley","POR","Coventry City FC","PL",""],["Kai Havertz","DEL","Arsenal FC","PL","Alemania"],["Buba Sangaré","DEF","Elche CF","LL",""],["Davinchi","DEF","Getafe CF","LL",""],["Laurin Curda","MED","SC Paderborn 07","BL",""],["Lorenzo Amatucci","MED","Real Club Deportivo de La Coruña","LL","Italia"],["Ludovic Ajorque","DEL","Stade Brestois 29","L1",""],["Isak Jensen","DEL","FC Lorient","L1",""],["Linus Güther","DEL","1. FC Union Berlin","BL","Alemania"],["Malick Thiaw","DEF","Newcastle United FC","PL","Alemania"],["Ruiz de Galarreta","MED","Athletic Club","LL",""],["Lennard Maloney","MED","1. FSV Mainz 05","BL",""],["Nathan Ngoumou","DEL","OGC Nice","L1",""],["Ramon Terrats","MED","Getafe CF","LL",""],["Lucien Agoumé","MED","Sevilla FC","LL",""],["Mathew Ryan","POR","Levante UD","LL",""],["Pau Navarro","DEF","Villarreal CF","LL","España"],["Gabriel Moscardo","MED","RCD Espanyol de Barcelona","LL",""],["Jesse Bisiwu","DEL","FC Barcelona","LL","Bélgica"],["Sorloth","DEL","Atlético de Madrid","LL","Noruega"],["Alejandro Grimaldo","DEF","Atlético de Madrid","LL","España"],["Copete","DEF","Valencia CF","LL",""],["Edouard Eyong","DEL","Levante UD","LL",""],["Jeanuël Belocian","DEF","Real Racing Club de Santander","LL","Francia"],["Gonzalo Villar","MED","Elche CF","LL",""],["Omar El Hilali","DEF","RCD Espanyol de Barcelona","LL",""],["Andrija Maksimović","MED","RB Leipzig","BL",""],["Florian Le Joncour","DEF","SV 07 Elversberg","BL",""],["Janik Haberer","MED","1. FC Union Berlin","BL",""],["Jonathan Burkardt","DEL","Eintracht Frankfurt","BL",""],["Yussuf Poulsen","DEL","Hamburger SV","BL",""],["Derry Scherhant","DEL","Sport-Club Freiburg","BL","Alemania"],["Fabio Chiarodia","DEF","Borussia Mönchengladbach","BL","Italia"],["Frank Lehmann","POR","SV 07 Elversberg","BL",""],["Luca Pfeiffer","DEL","SV 07 Elversberg","BL",""],["Oliver Meier","MED","SC Paderborn 07","BL",""],["Fernando Calero","DEF","Málaga CF","LL",""],["Filip Jörgensen","POR","RC Strasbourg Alsace","L1","Dinamarca"],["Jack Taylor","MED","Ipswich Town FC","PL",""],["Sebastiaan Bornauw","DEF","Hamburger SV","BL",""],["Leon Avdullahu","MED","TSG Hoffenheim","BL","Kosovo"],["Nyamekye Awortwie-Grant","DEF","SC Paderborn 07","BL",""],["Oliver Burke","DEL","1. FC Union Berlin","BL",""],["Satoshi Tanaka","MED","FC Schalke 04","BL",""],["Abdoul Koné","DEF","RB Leipzig","BL",""],["Isaak Touré","DEF","FC Lorient","L1",""],["Ismaël Doukouré","DEF","RC Strasbourg Alsace","L1",""],["Jeffrey Gouweleeuw","DEF","FC Augsburg","BL",""],["Myles Lewis-Skelly","DEF","Arsenal FC","PL","Inglaterra"],["Fábio Carvalho","MED","Brentford FC","PL",""],["Jarell Quansah","DEF","Bayer 04 Leverkusen","BL","Inglaterra"],["Aitor Paredes","DEF","Athletic Club","LL",""],["Djylian N´Guessan","DEL","Stade Brestois 29","L1","Francia"],["Mateus Fernandes","MED","Tottenham Hotspur FC","PL","Portugal"],["Andrés Martín","DEL","Real Racing Club de Santander","LL",""],["Cristian Rivero","POR","Valencia CF","LL",""],["Dani Vivian","DEF","Athletic Club","LL",""],["HERRANDO","DEF","CA Osasuna","LL",""],["Yehor Yarmolyuk","MED","Brentford FC","PL","Ucrania"],["Diego Coppola","DEF","Paris FC","L1",""],["Ludovic Blas","MED","Stade Rennais F.C.","L1","Martinica"],["Kastriot Imeri","MED","1. FC Union Berlin","BL",""],["Dan Burn","DEF","Newcastle United FC","PL","Inglaterra"],["Harry Maguire","DEF","Manchester United FC","PL",""],["Noahkai Banks","DEF","FC Augsburg","BL",""],["Williot Swedberg","DEL","RC Celta","LL","Suecia"],["Zubimendi","MED","Arsenal FC","PL","España"],["Jorge Salinas","DEF","Real Racing Club de Santander","LL",""],["Pathé Ciss","MED","Rayo Vallecano","LL",""],["Salvi Esquivel","POR","Atlético de Madrid","LL","España"],["Tete Morente","DEL","Elche CF","LL",""],["Canales","MED","Real Racing Club de Santander","LL",""],["Juan Cruz","DEL","Málaga CF","LL",""],["O.Rey","MED","Levante UD","LL",""],["Alejandro Rego","MED","Athletic Club","LL",""],["Chupe","DEL","Málaga CF","LL",""],["Frenkie de Jong","MED","FC Barcelona","LL","Países Bajos"],["Manu Bueno","MED","Sevilla FC","LL",""],["Marc Roca","MED","Real Betis","LL","España"],["Carlos López","POR","Málaga CF","LL",""],["David Larrubia","DEL","Málaga CF","LL",""],["Koke","MED","Atlético de Madrid","LL",""],["Gonçalo Guedes","DEL","Real Sociedad","LL",""],["Valentín Gómez","DEF","Real Betis","LL",""],["João Almeida","DEF","Le Mans FC","L1",""],["Sebastián Boselli","DEF","Getafe CF","LL","Uruguay"],["Ilaix Moriba","MED","RC Celta","LL","Guinea"],["Javi Rueda","DEF","RC Celta","LL",""],["Marcos Alonso","DEF","RC Celta","LL",""],["Rayane Belaid","MED","Rayo Vallecano","LL","España"],["Raúl Moro","DEL","CA Osasuna","LL",""],["Riki","MED","Real Club Deportivo de La Coruña","LL",""],["Dani Lorenzo","MED","Málaga CF","LL",""],["Gerard Moreno","DEL","Villarreal CF","LL",""],["Rubén Sánchez","DEF","Elche CF","LL",""],["Beñat Prados","MED","Athletic Club","LL",""],["Hamza Abdelkarim","DEL","FC Barcelona","LL","Egipto"],["Hugo Novoa","DEF","D. Alavés","LL",""],["Aitor Mañas","DEL","D. Alavés","LL",""],["Borja Iglesias","DEL","RC Celta","LL",""],["Ilias Akhomach","DEL","Villarreal CF","LL",""],["Julen Lobete","DEL","Málaga CF","LL",""],["Ryunosuke Sato","DEL","Valencia CF","LL","Japón"],["Carlos Maciá","MED","Villarreal CF","LL","España"],["Fer Niño","DEL","Elche CF","LL",""],["Logan Costa","DEF","Villarreal CF","LL","Cabo Verde"],["Miguel Rodríguez","DEL","D. Alavés","LL",""],["Íñigo Arguibide","DEF","CA Osasuna","LL",""],["Cala","MED","RCD Espanyol de Barcelona","LL",""],["Djené Dakonam","DEF","Getafe CF","LL","Togo"],["Nemanja Gudelj","MED","Getafe CF","LL",""],["Iván Villar","POR","RC Celta","LL",""],["J. Mojica","DEF","Getafe CF","LL",""],["Marc Bartra","DEF","Real Betis","LL",""],["Rafel Bauzà","MED","RCD Espanyol de Barcelona","LL",""],["Rodrygo","DEL","Real Madrid","LL","Brasil"],["Luíz Júnior","POR","Villarreal CF","LL",""],["Mikel Rodríguez","MED","D. Alavés","LL",""],["Yeray","DEF","Athletic Club","LL",""],["Adam El Mokhtari","DEL","Elche CF","LL",""],["Mario Soriano","MED","Real Club Deportivo de La Coruña","LL",""],["Natan","DEF","Real Betis","LL",""],["Rafita","DEF","Málaga CF","LL",""],["A.Nuñez","DEF","RC Celta","LL",""],["Aarón Ochoa","MED","Málaga CF","LL",""],["Bambo Diaby","DEF","Elche CF","LL",""],["Javier Galán","DEF","RC Celta","LL",""],["Juan Iglesias","DEF","Sevilla FC","LL",""],["Enzo Bardeli","MED","Levante UD","LL",""],["Iván Balliu","DEF","Rayo Vallecano","LL",""],["Marc Aguado","MED","Elche CF","LL",""],["Marc Pubill","DEF","Atlético de Madrid","LL","España"],["Aymeric Laporte","DEF","Athletic Club","LL","España"],["Carlos Dotor","MED","Málaga CF","LL",""],["Juan Berrocal","DEF","Málaga CF","LL",""],["Nacho Pérez","DEF","Levante UD","LL","España"],["Pablo Durán","DEL","RC Celta","LL",""],["Cucho Hernández","DEL","Real Betis","LL",""],["Dani Ceballos","MED","Real Betis","LL",""],["Guevara","MED","D. Alavés","LL",""],["Leo Román","POR","Real Club Deportivo de La Coruña","LL",""],["Iván Martín","MED","Real Racing Club de Santander","LL",""],["Jon Martín","DEF","Real Sociedad","LL","España"],["Sebastián Cáceres","DEF","RC Celta","LL","Uruguay"],["Ville Koski","DEF","D. Alavés","LL","Finlandia"],["Iker Losada","DEL","Real Betis","LL",""],["Oihan Sancet","MED","Athletic Club","LL",""],["Ángel Recio","DEF","Málaga CF","LL",""],["Facundo Bernal","MED","Real Betis","LL","Uruguay"],["Rodrigo Mendoza","MED","Atlético de Madrid","LL","España"],["Unai Núñez","DEF","RCD Espanyol de Barcelona","LL",""],["Borja Mayoral","DEL","Getafe CF","LL",""],["Fran García","DEF","Real Betis","LL",""],["Lucas Cepeda","DEL","Elche CF","LL","Chile"],["Unai Marrero","POR","Real Sociedad","LL",""],["Luka Sučić","MED","Real Sociedad","LL","Croacia"],["Olasagasti","MED","Levante UD","LL",""],["P. Campos","POR","Levante UD","LL",""],["Randy Nteka","MED","Rayo Vallecano","LL","Angola"],["Juan Foyth","DEF","Villarreal CF","LL",""],["Pedro Diaz","MED","Rayo Vallecano","LL",""],["Unai Eguíluz","DEF","Athletic Club","LL",""],["Antonio Blanco","MED","D. Alavés","LL",""],["Carlos Espí","DEL","Real Madrid","LL","España"],["Hugo Duro","DEL","Valencia CF","LL",""],["Álex Remiro","POR","Real Sociedad","LL",""],["Ayoze Pérez","DEL","Villarreal CF","LL",""],["Pere Milla","DEL","RCD Espanyol de Barcelona","LL",""],["Zakaria Eddahchouri","DEL","Real Club Deportivo de La Coruña","LL",""],["Ferran Jutglà","DEL","RC Celta","LL",""],["Gayà","DEF","Valencia CF","LL",""],["Jonathan David","DEL","Atlético de Madrid","LL","Canadá"],["Orri Óskarsson","DEL","Real Sociedad","LL","Islandia"],["Quilindschy Hartman","DEF","RCD Espanyol de Barcelona","LL",""],["Gorka Guruzeta","DEL","Athletic Club","LL",""],["Ibáñez","MED","D. Alavés","LL",""],["Roger Hinojo","DEF","RCD Espanyol de Barcelona","LL",""],["Pedro Felipe","DEF","Real Racing Club de Santander","LL",""],["Péter Gulácsi","POR","Villarreal CF","LL",""],["Beñat Gerenabarrena","MED","Athletic Club","LL",""],["Brahim","DEL","Real Madrid","LL","Marruecos"],["Carlos Soler","MED","Real Sociedad","LL",""],["Odysseas","POR","Sevilla FC","LL","Grecia"],["Rodrigo Riquelme","DEL","Real Betis","LL",""],["Iker Luque","DEL","Real Racing Club de Santander","LL",""],["Jiří Letáček","POR","Getafe CF","LL",""],["Josan Ferrández","DEL","Elche CF","LL",""],["Mujaid Sadick","DEF","Rayo Vallecano","LL",""],["Pablo García","DEL","Real Racing Club de Santander","LL","España"],["A. Abqar","DEF","Getafe CF","LL",""],["Gabriel Jesus","DEL","FC Barcelona","LL",""],["Haitam Abaida","DEL","Málaga CF","LL",""],["Pelayo Fernández","DEF","Rayo Vallecano","LL",""],["Troy Parrott","DEL","Real Betis","LL","Irlanda"],["Facundo Buonanotte","MED","Elche CF","LL",""],["Juanmi","DEL","Getafe CF","LL",""],["Odriozola","DEF","Real Sociedad","LL",""],["P. Martínez","MED","Málaga CF","LL",""],["Iker Muñoz","MED","CA Osasuna","LL",""],["Julio Díaz","DEF","Sevilla FC","LL","España"],["Mario Martín","MED","Getafe CF","LL",""],["Miguel Román","MED","RC Celta","LL",""],["Nicolas Pépé","DEL","Villarreal CF","LL","Côte d’Ivoire"],["Pablo Ramón","DEF","Real Racing Club de Santander","LL",""],["Budimir","DEL","CA Osasuna","LL","Croacia"],["Facundo Garcés","DEF","D. Alavés","LL",""],["Álex Primo","POR","Levante UD","LL",""],["Fraser Forster","POR","AFC Bournemouth","PL",""],["Jean Valou","DEF","Getafe CF","LL","Côte d’Ivoire"],["Oscar Højlund","MED","Eintracht Frankfurt","BL","Dinamarca"],["Pierre-Ismaëlo Ganiou","DEF","RC Lens","L1",""],["Tanguy Nianzou","DEF","LOSC Lille","L1",""],["Diego Murillo","DEF","Málaga CF","LL",""],["Giacomo Quagliata","DEF","Real Club Deportivo de La Coruña","LL",""],["Simon Eriksson","POR","Real Racing Club de Santander","LL",""],["Yassir Zabiri","DEL","Real Racing Club de Santander","LL","Marruecos"],["Facundo González","DEF","Real Racing Club de Santander","LL",""],["Ferland Mendy","DEF","Real Madrid","LL",""],["Hugo Álvarez","DEL","RC Celta","LL",""],["Manu H.","DEF","Real Racing Club de Santander","LL",""],["Jeffrey de Lange","POR","Olympique de Marseille","L1",""],["Sivera","POR","D. Alavés","LL",""],["Stole Dimitrievski","POR","Valencia CF","LL","Macedonia del Norte"],["Kyllian Antonio","DEF","RC Lens","L1","Francia"],["Michaël Cuisance","MED","RC Lens","L1",""],["Yehvann Diouf","POR","OGC Nice","L1","Senegal"],["Carl Starfelt","DEF","RC Celta","LL","Suecia"],["Jones El Abdellaoui","DEL","RC Celta","LL",""],["Philipp Köhn","POR","AS Monaco","L1",""],["Robin Gosens","DEF","FC Schalke 04","BL",""],["Víctor García","DEF","Levante UD","LL",""],["Eduardo Camavinga","MED","Real Madrid","LL","Francia"],["Martín Satriano","DEL","Getafe CF","LL","Uruguay"],["Tristan Zobel","DEF","SC Paderborn 07","BL",""],["Youssouf Fofana","MED","Sevilla FC","LL",""],["Denis Suárez","MED","D. Alavés","LL",""],["Denzel Dumfries","DEF","Real Madrid","LL","Países Bajos"],["Luka Lochoshvili","DEF","1. FC Köln","BL","Georgia"],["Vanderson","DEF","AS Monaco","L1","Brasil"],["Yankuba Minteh","DEL","Brighton & Hove Albion FC","PL","Gambia"],["Gabin Bernardeau","MED","FC Lorient","L1",""],["Hugo Sotelo","MED","Levante UD","LL",""],["Jack Rudoni","MED","Coventry City FC","PL",""],["James Trafford","POR","Leeds United FC","PL","Inglaterra"],["Alejandro Balde","DEF","FC Barcelona","LL",""],["Alfonso Herrero","POR","Málaga CF","LL",""],["Anthony Gordon","DEL","FC Barcelona","LL","Inglaterra"],["Emil Audero","POR","Rayo Vallecano","LL","Indonesia"],["Julen Agirrezabala","POR","Real Racing Club de Santander","LL",""],["Karim Adeyemi","DEL","FC Barcelona","LL",""],["Marc Bernal","MED","FC Barcelona","LL","España"],["Unai López","MED","Rayo Vallecano","LL",""],["Xavi Espart","DEF","FC Barcelona","LL",""]];
 /*NAT-START*/const NAT={"fx":{"Croacia":[{"dt":"12/11","lv":"Visita","opp":"Inglaterra","comp":"Nations League"},{"dt":"15/11","lv":"Local","opp":"Chequia","comp":"Nations League"}],"Países Bajos":[{"dt":"13/11","lv":"Local","opp":"Grecia","comp":"Nations League"},{"dt":"16/11","lv":"Visita","opp":"Alemania","comp":"Nations League"}],"Bosnia y Herzegovina":[{"dt":"14/11","lv":"Visita","opp":"Suecia","comp":"Nations League"},{"dt":"17/11","lv":"Local","opp":"Rumanía","comp":"Nations League"}],"Escocia":[{"dt":"13/11","lv":"Local","opp":"Macedonia del Norte","comp":"Nations League"},{"dt":"16/11","lv":"Visita","opp":"Suiza","comp":"Nations League"}],"Portugal":[{"dt":"14/11","lv":"Local","opp":"Dinamarca","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Gales","comp":"Nations League"}],"Austria":[{"dt":"14/11","lv":"Local","opp":"Irlanda","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Israel","comp":"Nations League"}],"Bulgaria":[{"dt":"13/11","lv":"Local","opp":"Islandia","comp":"Nations League"},{"dt":"16/11","lv":"Visita","opp":"Estonia","comp":"Nations League"}],"Suecia":[{"dt":"14/11","lv":"Local","opp":"Bosnia y Herzegovina","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Polonia","comp":"Nations League"}],"Grecia":[{"dt":"13/11","lv":"Visita","opp":"Países Bajos","comp":"Nations League"},{"dt":"16/11","lv":"Local","opp":"Serbia","comp":"Nations League"}],"Irlanda":[{"dt":"14/11","lv":"Visita","opp":"Austria","comp":"Nations League"},{"dt":"17/11","lv":"Local","opp":"Kosovo","comp":"Nations League"}],"Gales":[{"dt":"14/11","lv":"Visita","opp":"Noruega","comp":"Nations League"},{"dt":"17/11","lv":"Local","opp":"Portugal","comp":"Nations League"}],"Francia":[{"dt":"12/11","lv":"Visita","opp":"Italia","comp":"Nations League"},{"dt":"15/11","lv":"Local","opp":"Turquía","comp":"Nations League"}],"Noruega":[{"dt":"14/11","lv":"Local","opp":"Gales","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Dinamarca","comp":"Nations League"}],"Inglaterra":[{"dt":"12/11","lv":"Local","opp":"Croacia","comp":"Nations League"},{"dt":"15/11","lv":"Visita","opp":"España","comp":"Nations League"}],"Israel":[{"dt":"14/11","lv":"Visita","opp":"Kosovo","comp":"Nations League"},{"dt":"17/11","lv":"Local","opp":"Austria","comp":"Nations League"}],"Islandia":[{"dt":"13/11","lv":"Visita","opp":"Bulgaria","comp":"Nations League"},{"dt":"16/11","lv":"Local","opp":"Luxemburgo","comp":"Nations League"}],"Estonia":[{"dt":"13/11","lv":"Visita","opp":"Luxemburgo","comp":"Nations League"},{"dt":"16/11","lv":"Local","opp":"Bulgaria","comp":"Nations League"}],"Finlandia":[{"dt":"12/11","lv":"Visita","opp":"Albania","comp":"Nations League"},{"dt":"15/11","lv":"Local","opp":"San Marino","comp":"Nations League"}],"Macedonia del Norte":[{"dt":"13/11","lv":"Visita","opp":"Escocia","comp":"Nations League"},{"dt":"16/11","lv":"Local","opp":"Eslovenia","comp":"Nations League"}],"Georgia":[{"dt":"14/11","lv":"Local","opp":"Hungría","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Ucrania","comp":"Nations League"}],"Suiza":[{"dt":"13/11","lv":"Visita","opp":"Eslovenia","comp":"Nations League"},{"dt":"16/11","lv":"Local","opp":"Escocia","comp":"Nations League"}],"Eslovaquia":[{"dt":"13/11","lv":"Local","opp":"Islas Feroe","comp":"Nations League"},{"dt":"16/11","lv":"Visita","opp":"Kazajistán","comp":"Nations League"}],"Eslovenia":[{"dt":"13/11","lv":"Local","opp":"Suiza","comp":"Nations League"},{"dt":"16/11","lv":"Visita","opp":"Macedonia del Norte","comp":"Nations League"}],"Irlanda del Norte":[{"dt":"14/11","lv":"Local","opp":"Ucrania","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Hungría","comp":"Nations League"}],"Kosovo":[{"dt":"14/11","lv":"Local","opp":"Israel","comp":"Nations League"},{"dt":"17/11","lv":"Visita","opp":"Irlanda","comp":"Nations League"}],"Ucrania":[{"dt":"14/11","lv":"Visita","opp":"Irlanda del Norte","comp":"Nations League"},{"dt":"17/11","lv":"Local","opp":"Georgia","comp":"Nations League"}],"España":[{"dt":"12/11","lv":"Visita","opp":"Chequia","comp":"Nations League"},{"dt":"15/11","lv":"Local","opp":"Inglaterra","comp":"Nations League"}],"Alemania":[{"dt":"13/11","lv":"Visita","opp":"Serbia","comp":"Nations League"},{"dt":"16/11","lv":"Local","opp":"Países Bajos","comp":"Nations League"}],"Italia":[{"dt":"12/11","lv":"Local","opp":"Francia","comp":"Nations League"},{"dt":"15/11","lv":"Visita","opp":"Bélgica","comp":"Nations League"}],"Dinamarca":[{"dt":"14/11","lv":"Visita","opp":"Portugal","comp":"Nations League"},{"dt":"17/11","lv":"Local","opp":"Noruega","comp":"Nations League"}],"Bélgica":[{"dt":"15/11","lv":"Local","opp":"Italia","comp":"Nations League"}],"Japón":[{"dt":"14/11","lv":"Neutral","opp":"Brasil","comp":"Amistoso, Singapur"}],"Brasil":[{"dt":"14/11","lv":"Neutral","opp":"Japón","comp":"Amistoso, Singapur"},{"dt":"17/11","lv":"Neutral","opp":"Singapur","comp":"Amistoso, Singapur"}],"Argentina":[{"dt":"13/11","lv":"Local","opp":"Uruguay","comp":"Amistoso"},{"dt":"17/11","lv":"Local","opp":"Costa Rica","comp":"Amistoso"}]},"uefa":["Italia","Bosnia y Herzegovina","Croacia","Países Bajos","Alemania","Dinamarca","Escocia","Portugal","Austria","Grecia","Suecia","Irlanda","Gales","Francia","Noruega","Inglaterra","Israel","Islandia","Estonia","Finlandia","Macedonia del Norte","Georgia","Suiza","Eslovaquia","Eslovenia","Irlanda del Norte","Kosovo","Ucrania","España","Bélgica","Bulgaria","Polonia","Serbia","Hungría","Rumanía","República Checa","Turquía"],"call":{"Gabriel Magalhães (Arsenal FC)":"Convocado","Vanderson (AS Monaco)":"Convocado","Jair (Nottingham Forest FC)":"Convocado","Allan (Manchester City FC)":"Convocado","Alexis Mac Allister (Liverpool FC)":"Convocado","Valentín Barco (Chelsea FC)":"Convocado","James Trafford (Leeds United FC)":"Convocado","Anthony Gordon (FC Barcelona)":"Convocado","Myles Lewis-Skelly (Arsenal FC)":"Convocado","Jarell Quansah (Bayer 04 Leverkusen)":"Convocado","Marc Pubill (Atlético de Madrid)":"Convocado","Alejandro Grimaldo (Atlético de Madrid)":"Convocado","Pablo Barrios (Atlético de Madrid)":"Convocado","Marc Roca (Real Betis)":"Convocado","Zubimendi (Arsenal FC)":"Convocado","Aymeric Laporte (Athletic Club)":"Convocado","Roberto Fernández (RCD Espanyol de Barcelona)":"Convocado","Micky van de Ven (Tottenham Hotspur FC)":"Convocado","Frenkie de Jong (FC Barcelona)":"Convocado","Denzel Dumfries (Real Madrid)":"Convocado","Viktor Gyökeres (Arsenal FC)":"Convocado","Yasin Ayari (Brighton & Hove Albion FC)":"Convocado","Daniel Svensson (Borussia Dortmund)":"Convocado","Elliot Stroud (Hull City AFC)":"Convocado","Sandro Tonali (Tottenham Hotspur FC)":"Convocado","Michael Kayode (Brentford FC)":"Convocado","Andrej Kramarić (TSG Hoffenheim)":"Preliminar","Luka Sučić (Real Sociedad)":"Preliminar","Budimir (CA Osasuna)":"Preliminar","Dominik Livaković (FC Barcelona)":"Preliminar","James Hill (AFC Bournemouth)":"No convocado","Sergio Camello (Rayo Vallecano)":"No convocado","Javi Hernández (RCD Espanyol de Barcelona)":"No convocado","Jon Martín (Real Sociedad)":"No convocado","Mats Rots (TSG Hoffenheim)":"No convocado","Williot Swedberg (RC Celta)":"No convocado","Carl Starfelt (RC Celta)":"No convocado","Mathias Jensen (Brentford FC)":"No convocado","Rodrygo (Real Madrid)":"No convocado","Carlos Espí (Real Madrid)":"No convocado","Víctor Muñoz (Liverpool FC)":"No convocado","Lorenzo Amatucci (Real Club Deportivo de La Coruña)":"No convocado"},"asof":"11/11/2026"};/*NAT-END*/
-/*EXTRA-START*/const EXTRA=[["Ángel Fortuño","POR","RCD Espanyol de Barcelona","LL",""],["Aïssa Mandi","DEF","Levante UD","LL",""],["Archie Gray","MED","Tottenham Hotspur FC","PL","Inglaterra"],["Abu Francis","MED","Toulouse FC","L1",""],["Teddy Boulhendi","POR","OGC Nice","L1",""],["Christos Mouzakitis","MED","Hull City AFC","PL",""],["Dominik Livaković","POR","FC Barcelona","LL","Croacia"],["Ezequiel Ponce","DEL","Elche CF","LL",""],["Mikel Jauregizar","MED","Athletic Club","LL",""],["Alexander Schwolow","POR","1. FSV Mainz 05","BL",""],["Víctor Chust","DEF","Elche CF","LL",""],["Emanuel Emegha","DEL","Chelsea FC","PL",""],["Joane Gadou","DEF","Borussia Dortmund","BL","Francia"],["Junior Adamu","DEL","FC Schalke 04","BL","Austria"],["Kenan Karaman","DEL","FC Schalke 04","BL",""],["Kevin Stöger","MED","Borussia Mönchengladbach","BL",""],["Pascal Gross","MED","Brighton & Hove Albion FC","PL",""],["Patrick Dorgu","DEL","Manchester United FC","PL",""],["Richarlison","DEL","Tottenham Hotspur FC","PL",""],["Rouven Tarnutzer","MED","Sport-Club Freiburg","BL",""],["Timothee Pembele","DEF","Le Havre AC","L1",""],["Faik Sakar","DEL","FC Augsburg","BL",""],["Filippo Mané","DEF","Borussia Dortmund","BL","Italia"],["Hamari Traoré","DEF","Paris FC","L1","Mali"],["Lucas Chevalier","POR","Paris Saint-Germain","L1",""],["Mikey Moore","DEL","1. FC Köln","BL","Inglaterra"],["Niclas Füllkrug","DEL","SV Werder Bremen","BL","Alemania"],["Ruben Müller","DEF","SC Paderborn 07","BL",""],["Sven Michel","DEL","SC Paderborn 07","BL",""],["Bryan Okoh","DEF","AJ Auxerre","L1",""],["Cédric Itten","DEL","SV Werder Bremen","BL","Suiza"],["Emiliano Buendía","DEL","Aston Villa FC","PL",""],["Justin Bourgault","DEF","Stade Brestois 29","L1",""],["Luke Shaw","DEF","Manchester United FC","PL",""],["Mamadou Diop","POR","AJ Auxerre","L1","Mauritania"],["Max Aarons","DEF","AFC Bournemouth","PL",""],["Peio Canales","MED","Athletic Club","LL","España"],["Roméo Lavia","MED","Chelsea FC","PL","Bélgica"],["Tani Oluwaseyi","DEL","Villarreal CF","LL","Canadá"],["Nordi Mukiele","DEF","Sunderland AFC","PL",""],["Pedro Neto","DEL","Chelsea FC","PL","Portugal"],["Santi Comesaña","MED","Villarreal CF","LL",""],["Abel Bretones","DEF","CA Osasuna","LL",""],["Christian Mawissa Elebi","DEF","AS Monaco","L1",""],["Estêvão","DEL","Chelsea FC","PL","Brasil"],["Gnangoro","MED","Rayo Vallecano","LL",""],["Jesús Vázquez","DEF","Valencia CF","LL",""],["Jordan Pickford","POR","Everton FC","PL","Inglaterra"],["Michael Zetterer","POR","Leeds United FC","PL",""],["Nathan Saliba","MED","Villarreal CF","LL","Canadá"],["Vitalii Mykolenko","DEF","Everton FC","PL","Ucrania"],["Antoine Mille","MED","ESTAC Troyes","L1",""],["Arsen Zakharyan","MED","Real Sociedad","LL",""],["Bright Ede","DEF","Real Club Deportivo de La Coruña","LL","Polonia"],["Einar Galilea","DEF","Málaga CF","LL",""],["Harvey Elliott","MED","Valencia CF","LL",""],["Malick Yalcouyé","MED","Brighton & Hove Albion FC","PL","Côte d’Ivoire"],["Morgan Sanson","MED","OGC Nice","L1",""],["Nelson Deossa","MED","Real Betis","LL","Colombia"],["Rubén García","DEL","CA Osasuna","LL",""],["Ruben Vargas","DEL","Sevilla FC","LL","Suiza"],["Amadou Haïdara","MED","RC Lens","L1","Mali"],["Andy Robertson","DEF","Tottenham Hotspur FC","PL","Escocia"],["Christ Makosso","DEF","AJ Auxerre","L1","Congo"],["Julien Duranville","DEL","Olympique Lyonnais","L1","Bélgica"],["Kandet Diawara","DEL","ESTAC Troyes","L1",""],["Nayef Aguerd","DEF","Olympique de Marseille","L1","Marruecos"],["Pierre Lees-Melou","MED","Paris FC","L1",""],["Théo Eyoum","DEF","Le Mans FC","L1",""],["Thomas Jørgensen","MED","Toulouse FC","L1","Dinamarca"],["Timothy Weah","MED","Olympique de Marseille","L1",""],["Ajibola Alese","DEF","Sunderland Under 21","",""],["Alex Iwobi","DEL","Fulham FC","PL","Nigeria"],["Bobby Thomas","DEF","Coventry City FC","PL",""],["Danny Welbeck","DEL","Chelsea FC","PL",""],["Esteban Lepaul","DEL","Stade Rennais F.C.","L1",""],["Fábio Baldé","DEL","RC Strasbourg Alsace","L1","Portugal"],["Geovany Quenda","DEL","Chelsea FC","PL","Portugal"],["Raúl Asencio","DEF","Real Madrid","LL",""],["Sebastian Nanasi","DEL","RC Strasbourg Alsace","L1","Suecia"],["Timothy Iroegbunam","MED","Hull City AFC","PL",""],["Federico Chiesa","DEL","Liverpool FC","PL",""],["Hákon Haraldsson","MED","LOSC Lille","L1","Islandia"],["Jack Grealish","DEL","Everton FC","PL",""],["João Gomes","MED","Aston Villa FC","PL","Brasil"],["Jorge Cuenca","DEF","Fulham FC","PL",""],["Joško Gvardiol","DEF","Manchester City FC","PL","Croacia"],["Lucas Vázquez","DEF","Bayer 04 Leverkusen","BL",""],["Mohamed Belloumi","DEL","Hull City AFC","PL",""],["Tino Livramento","DEF","Newcastle United FC","PL",""],["Victor Torp","MED","Coventry City FC","PL",""],["Antonee Robinson","DEF","Fulham FC","PL","Estados Unidos"],["Chadi Riad","DEF","Crystal Palace FC","PL",""],["Ellis Simms","DEL","Coventry City FC","PL",""],["Florentino Luís","MED","Ipswich Town FC","PL",""],["Kasey McAteer","MED","Ipswich Town FC","PL",""],["Mikkel Damsgaard","MED","Brentford FC","PL","Dinamarca"],["Piero Hincapié","DEF","Arsenal FC","PL","Ecuador"],["Ryan Gravenberch","MED","Liverpool FC","PL",""],["Stefanos Tzimas","DEL","Brighton & Hove Albion FC","PL",""],["Aarón Martín","DEF","Real Racing Club de Santander","LL",""],["Álvaro García","DEL","Rayo Vallecano","LL",""],["Andreas Christensen","DEF","FC Barcelona","LL",""],["Félix Correia","DEL","Sevilla FC","LL",""],["Peque Fernández","DEL","Sevilla FC","LL",""],["Germán","POR","Real Club Deportivo de La Coruña","LL",""],["Matz Sels","POR","Nottingham Forest FC","PL",""],["Saba Sazonov","DEF","Getafe CF","LL","Georgia"],["Younes Ebnoutalib","DEL","Eintracht Frankfurt","BL","Alemania"],["Arthur Piedfort","MED","AJ Auxerre","L1",""],["Branco van den Boomen","MED","Angers SCO","L1",""],["Bryan Reynolds","DEF","Stade Rennais F.C.","L1","Estados Unidos"],["Derek Cornelius","DEF","Olympique de Marseille","L1",""],["Joshua King","MED","Fulham FC","PL","Inglaterra"],["Neco Williams","DEF","Nottingham Forest FC","PL","Gales"],["Tyler Fletcher","MED","Manchester United FC","PL","Escocia"],["Bakery Jatta","DEL","Hamburger SV","BL",""],["Başar Önal","DEL","LOSC Lille","L1",""],["Lionel Mpasi","POR","Le Havre AC","L1",""],["Luca Koleosho","DEL","Paris FC","L1","Italia"],["Souleymane Faye","DEL","FC Lorient","L1",""],["Vincent Sasso","DEF","Le Havre AC","L1",""],["Alexander Cairns","POR","Leeds United FC","PL",""],["Fabio Gruber","DEF","1. FSV Mainz 05","BL","Perú"],["Giovanni Leoni","DEF","Liverpool FC","PL",""],["Jørgen Larsen","DEL","Crystal Palace FC","PL","Noruega"],["Kang-In Lee","MED","Atlético de Madrid","LL","Corea del Sur"],["Leandro Cabrera","DEF","RCD Espanyol de Barcelona","LL",""],["Michael Gregoritsch","DEL","FC Augsburg","BL","Austria"],["Moi Gómez","MED","CA Osasuna","LL",""],["Veljko Milosavljević","DEF","AFC Bournemouth","PL",""],["Victor Boniface","DEL","Bayer 04 Leverkusen","BL",""],["Abdallah Sima","DEL","RC Lens","L1",""],["Amos Pieper","DEF","SV Werder Bremen","BL","Alemania"],["Arnaud Kalimuendo","DEL","Nottingham Forest FC","PL",""],["Dani Barcia","DEF","Real Club Deportivo de La Coruña","LL",""],["Imad Rondić","DEL","1. FC Köln","BL",""],["Livan Burcu","DEL","1. FC Union Berlin","BL",""],["Michael Svoboda","DEF","Brighton & Hove Albion FC","PL","Austria"],["Olivier Boscagli","DEF","Brighton & Hove Albion FC","PL",""],["Serge Gnabry","DEL","FC Bayern München","BL",""],["Adil Bourabaa","MED","Le Mans FC","L1","Argelia"],["Aron Dønnum","MED","Toulouse FC","L1",""],["Guy-Noël Zohouri","MED","Le Havre AC","L1",""],["Igor Jesus","DEL","Nottingham Forest FC","PL",""],["Jordan Teze","DEF","AS Monaco","L1","Países Bajos"],["Manuel Ángel","MED","Fulham FC","PL",""],["Amine Sbaï","DEL","Angers SCO","L1","Marruecos"],["Oscar Bobb","DEL","Fulham FC","PL","Noruega"],["Prosper Peter","DEL","Angers SCO","L1","Francia"],["Régis Gurtner","POR","RC Lens","L1",""],["Adrià Pedrosa","DEF","Rayo Vallecano","LL",""],["Dwight McNeil","DEL","Crystal Palace FC","PL",""],["Luismi Cruz","DEL","Real Club Deportivo de La Coruña","LL",""],["Lukáš Horníček","POR","Newcastle United FC","PL","Chequia"],["Nicolás Capaldo","DEF","Hamburger SV","BL",""],["Pablo Maffeo","DEF","Valencia CF","LL",""],["Reigan Heskey","DEL","1. FC Köln","BL","Inglaterra"],["Sheraldo Becker","DEL","1. FSV Mainz 05","BL","Surinam"],["Takehiro Tomiyasu","DEF","Crystal Palace FC","PL",""],["Abdoulaye Faye","DEF","RC Celta","LL",""],["Ahmed Touba","DEF","Le Havre AC","L1","Argelia"],["Daniel Muñoz","DEF","Nottingham Forest FC","PL","Colombia"],["Daouda Traoré","MED","Le Mans FC","L1",""],["Ilan Jourdren","POR","RC Lens","L1","Francia"],["Naouirou Ahamada","MED","AJ Auxerre","L1",""],["Raphaël Le Guen","DEF","Stade Brestois 29","L1",""],["Aaron Wan-Bissaka","DEF","Aston Villa FC","PL",""],["Aristide Zossou","DEL","AJ Auxerre","L1",""],["Brian Brobbey","DEL","Sunderland AFC","PL",""],["Bryan Mbeumo","DEL","Manchester United FC","PL","Camerún"],["Dan Ndoye","DEL","Nottingham Forest FC","PL","Suiza"],["Illan Meslier","POR","Arsenal FC","PL",""],["Kenny Tete","DEF","Fulham FC","PL",""],["Mateo Kovačić","MED","Manchester City FC","PL","Croacia"],["Murillo","DEF","Nottingham Forest FC","PL",""],["Remi Matthews","POR","Crystal Palace FC","PL",""],["Andrés Castrín","DEF","Sevilla FC","LL",""],["Ifeanyi Ndukwe","DEF","Levante UD","LL","Austria"],["Julián Álvarez","DEL","Atlético de Madrid","LL","Argentina"],["Kevin Lomónaco","DEF","Elche CF","LL",""],["Óscar Valentín","MED","Rayo Vallecano","LL",""],["Josh Dasilva","MED","Brentford FC","PL",""],["Pierre-Emerick Aubameyang","DEL","Real Club Deportivo de La Coruña","LL",""],["Take","DEL","Real Sociedad","LL","Japón"],["Santiago Mouriño","DEF","Villarreal CF","LL","Uruguay"],["Amadou Onana","MED","Aston Villa FC","PL",""],["Ayase Ueda","DEL","LOSC Lille","L1",""],["Trent Alexander-Arnold","DEF","Real Madrid","LL","Inglaterra"],["Xavi Simons","MED","Tottenham Hotspur FC","PL",""],["John","POR","Nottingham Forest FC","PL",""],["Ross Barkley","MED","Aston Villa FC","PL",""],["Abiel Osorio","DEL","Elche CF","LL",""],["Andrei Rațiu","DEF","Rayo Vallecano","LL","Rumanía"],["Asier Villalibre","DEL","Real Racing Club de Santander","LL",""],["Bernardo Silva","MED","Real Madrid","LL","Portugal"],["Clemens Riedel","DEF","RCD Espanyol de Barcelona","LL",""],["Germán Valera","DEL","Elche CF","LL",""],["Álex Berenguer","DEL","Athletic Club","LL",""],["Azor Matusiwa","MED","Ipswich Town FC","PL",""],["Hugo Bolin","DEL","Borussia Mönchengladbach","BL",""],["Jofre Carreras","DEL","RCD Espanyol de Barcelona","LL",""],["Luca Schnellbacher","DEL","SV 07 Elversberg","BL",""],["Martin Adeline","MED","Hamburger SV","BL",""],["Mathys Detourbet","DEL","AS Monaco","L1",""],["Otto Ruoppi","MED","1. FSV Mainz 05","BL","Finlandia"],["Tom Bischof","MED","FC Bayern München","BL","Alemania"],["Dela","DEF","Levante UD","LL",""],["Adrián","POR","D. Alavés","LL",""],["Á. Padilla","POR","Athletic Club","LL","México"],["Asier Osambela","MED","CA Osasuna","LL",""],["Berkay Yılmaz","DEF","Sport-Club Freiburg","BL",""],["Hugo Rincón","DEF","Athletic Club","LL",""],["Juan Musso","POR","Atlético de Madrid","LL","Argentina"],["Kofi Amoako","MED","Hamburger SV","BL","Alemania"],["Petar Ratkov","DEL","Levante UD","LL",""],["Rafa Rodríguez","MED","Málaga CF","LL",""],["Aarón Anselmino","DEF","Chelsea FC","PL","Argentina"],["Brian Madjo","DEL","Aston Villa FC","PL","Inglaterra"],["Diego Gómez","MED","Brighton & Hove Albion FC","PL","Paraguay"],["Hugo Larsson","MED","Fulham FC","PL","Suecia"],["Jack Clarke","DEL","Ipswich Town FC","PL",""],["Jorge Cabello","DEF","Levante UD","LL",""],["Joe Willock","MED","Newcastle United FC","PL",""],["Frederik Schmahl","MED","SV 07 Elversberg","BL",""],["Keane Lewis-Potter","MED","Brentford FC","PL",""],["Álvaro Fidalgo","MED","Real Betis","LL","México"],["Andriy Lunin","POR","Real Madrid","LL",""],["Federico Redondo","MED","Elche CF","LL",""],["Jan Thielmann","DEL","1. FC Köln","BL",""],["Manu Fernández","DEF","Cádiz CF","",""],["Marvin Friedrich","DEF","1. FC Union Berlin","BL",""],["Bigas","DEF","Elche CF","LL",""],["Roy Revivo","DEF","Elche CF","LL","Israel"],["Zaid Romero","DEF","Getafe CF","LL",""],["Harrison Armstrong","MED","Everton FC","PL","Inglaterra"],["L. Arrhov","MED","Eintracht Frankfurt","BL","Suecia"],["Adam Wharton","MED","Crystal Palace FC","PL",""],["Alex Scott","MED","AFC Bournemouth","PL",""],["Carney Chukwuemeka","MED","Borussia Dortmund","BL",""],["Fernando Dickes","POR","Hamburger SV","BL",""],["Ibrahima Baldé","DEL","FC Lorient","L1",""],["Janis Blaswich","POR","Bayer 04 Leverkusen","BL",""],["Lucas Boyé","DEL","D. Alavés","LL",""],["Phillipp Mwene","DEF","1. FSV Mainz 05","BL","Austria"],["Sebastian Klaas","MED","SC Paderborn 07","BL",""],["Thiago Pitarch","MED","Real Madrid","LL","España"],["Alfon González","DEL","Sevilla FC","LL",""],["Javi Rodríguez","DEF","RC Celta","LL",""],["Kayne van Oevelen","POR","Valencia CF","LL",""],["Marius Wolf","DEF","FC Augsburg","BL",""],["Nilson Angulo","DEL","Sunderland AFC","PL","Ecuador"],["Tyler-Jay Dibling","DEL","Everton FC","PL",""],["Zento Uno","MED","Borussia Mönchengladbach","BL",""],["Florian Sotoca","DEL","RC Lens","L1",""],["Ibrahim Sangaré","MED","Nottingham Forest FC","PL","Côte d’Ivoire"],["Merlin Röhl","MED","Everton FC","PL",""],["Silas Katompa Mvumpa","DEL","1. FSV Mainz 05","BL",""],["Wataru Endō","MED","Liverpool FC","PL",""],["Alex Tóth","MED","AFC Bournemouth","PL","Hungría"],["Andrija Bulatović","MED","RC Lens","L1","Montenegro"],["Toni Martínez","DEL","D. Alavés","LL",""],["Dani Raba","DEL","Valencia CF","LL",""],["Enzo Leopold","MED","Borussia Mönchengladbach","BL",""],["Bellerín","DEF","Real Betis","LL",""],["Jonathan Jensen","MED","Real Club Deportivo de La Coruña","LL",""],["Jonathan Clauss","DEF","OGC Nice","L1",""],["Lúkas Petersson","POR","TSG Hoffenheim","BL","Islandia"],["Ben White","DEF","Arsenal FC","PL","Inglaterra"],["Carlos Baleba","MED","Manchester United FC","PL",""],["Felix Uduokhai","DEF","1. FC Union Berlin","BL","Alemania"],["Jozhua Vertrouwd","DEF","Rayo Vallecano","LL",""],["Lucas Noubi","DEF","Real Club Deportivo de La Coruña","LL","Bélgica"],["Sékou Mara","DEL","RC Strasbourg Alsace","L1",""],["Senne Lammens","POR","Manchester United FC","PL","Bélgica"],["Yangel Herrera","MED","Real Sociedad","LL","Venezuela"],["Dara O'Shea","DEF","Ipswich Town FC","PL","Irlanda"],["Kiernan Dewsbury-Hall","MED","Everton FC","PL",""],["Marcus Bettinelli","POR","Manchester City FC","PL",""],["Markus Schubert","POR","SC Paderborn 07","BL",""],["Carl Rushworth","POR","Coventry City FC","PL",""],["Eberechi Eze","MED","Arsenal FC","PL","Inglaterra"],["Emmanuel Latte Lath","DEL","1. FC Union Berlin","BL",""],["Granit Xhaka","MED","Sunderland AFC","PL",""],["Harry Wilson","DEL","Leeds United FC","PL","Gales"],["Thiago","DEL","Brentford FC","PL",""],["Mats Wieffer","DEF","Brighton & Hove Albion FC","PL",""],["Merino","MED","Arsenal FC","PL","España"],["Robinio Vaz","DEL","Hull City AFC","PL",""],["Thomas McGill","POR","Brighton & Hove Albion FC","PL",""],["Amar Dedić","DEF","Newcastle United FC","PL","Bosnia y Herzegovina"],["Exequiel Palacios","MED","Ipswich Town FC","PL","Argentina"],["Frederick Woodman","POR","Liverpool FC","PL",""],["Abdoul Ouattara","DEF","Ipswich Town FC","PL","Côte d’Ivoire"],["Harry Amass","DEF","Manchester United FC","PL","Inglaterra"],["Issa Diop","DEF","Ipswich Town FC","PL","Marruecos"],["Jean-Philippe Mateta","DEL","Crystal Palace FC","PL",""],["Liam Delap","DEL","Nottingham Forest FC","PL",""],["Marco Bizot","POR","Aston Villa FC","PL",""],["Zadok Yohanna","DEL","Brighton & Hove Albion FC","PL",""],["Aladji Bamba","MED","Newcastle United FC","PL","Francia"],["Alexander Isak","DEL","Liverpool FC","PL","Suecia"],["Bruno Guimarães","MED","Arsenal FC","PL","Brasil"],["Ezri Konsa","DEF","Arsenal FC","PL","Inglaterra"],["Jan Paul Van Hecke","DEF","Tottenham Hotspur FC","PL","Países Bajos"],["Konstantinos Tzolakis","POR","Hull City AFC","PL","Grecia"],["Lewis Miley","MED","Newcastle United FC","PL",""],["Rayan Cherki","MED","Manchester City FC","PL","Francia"],["Quinten Timber","MED","Crystal Palace FC","PL","Países Bajos"],["Tatsuhiro Sakamoto","DEL","Coventry City FC","PL","Japón"],["Ángel Ortiz","DEF","Real Betis","LL","España"],["Dejan Kulusevski","MED","Tottenham Hotspur FC","PL","Suecia"],["Grady Diangana","DEL","Elche CF","LL",""],["Ibrahima Konaté","DEF","Real Madrid","LL","Francia"],["Pol Lozano","MED","RCD Espanyol de Barcelona","LL",""],["Alberto Moleiro","DEL","Villarreal CF","LL",""],["Dan James","DEL","Leeds United FC","PL","Gales"],["Darío Osorio","DEL","Crystal Palace FC","PL","Chile"],["Kike Barja","DEL","CA Osasuna","LL",""],["Giovanni Reyna","MED","RC Strasbourg Alsace","L1",""],["Jean-Victor Makengo","MED","FC Lorient","L1",""],["Kevin Schade","DEL","Brentford FC","PL",""],["Rani Khedira","MED","1. FC Union Berlin","BL",""],["Rémy Labeau-Lascary","DEL","AJ Auxerre","L1",""],["Anthony Caci","DEF","1. FSV Mainz 05","BL",""],["Endrick","DEL","Real Madrid","LL","Brasil"],["Isaac Romero","DEL","Sevilla FC","LL",""],["Jamie Leweling","DEL","VfB Stuttgart","BL",""],["José Ángel Carmona","DEF","Sevilla FC","LL",""],["MARCAO","DEF","Sevilla FC","LL",""],["Nick Pope","POR","Newcastle United FC","PL",""],["Robin Le Normand","DEF","Atlético de Madrid","LL",""],["Viggo Gebel","MED","RB Leipzig","BL",""],["Brooke Norton-Cuffy","DEF","Hull City AFC","PL","Inglaterra"],["Carlos Alcaraz","MED","Everton FC","PL",""],["David Button","POR","Ipswich Town FC","PL",""],["Luka Vušković","DEF","Brighton & Hove Albion FC","PL","Croacia"],["Marcelino Núñez","MED","Ipswich Town FC","PL",""],["Marko Dmitrović","POR","RCD Espanyol de Barcelona","LL",""],["Max Dowman","DEL","Arsenal FC","PL","Inglaterra"],["Rio Ngumoha","DEL","Liverpool FC","PL","Inglaterra"],["Ainsley Maitland-Niles","DEF","Everton FC","PL",""],["Đorđe Petrović","POR","AFC Bournemouth","PL","Serbia"],["Ferdi Kadıoğlu","DEF","Brighton & Hove Albion FC","PL","Turquía"],["Malo Gusto","DEF","Chelsea FC","PL","Francia"],["Marcos Senesi","DEF","Tottenham Hotspur FC","PL",""],["Matt Crooks","MED","Hull City AFC","PL",""],["Óscar Zambrano","MED","Hull City AFC","PL","Ecuador"],["Pedro Porro","DEF","Tottenham Hotspur FC","PL","España"],["Thomas Heaton","POR","Manchester United FC","PL",""],["Cajetan Lenz","MED","TSG Hoffenheim","BL","Alemania"],["David Odogu","DEF","Toulouse FC","L1","Alemania"],["Igor Matanović","DEL","Sport-Club Freiburg","BL","Croacia"],["Jamie Bynoe-Gittens","DEL","Chelsea FC","PL",""],["Jannik Huth","POR","Sport-Club Freiburg","BL",""],["Javi Puado","DEL","RCD Espanyol de Barcelona","LL",""],["Oso","DEL","RC Strasbourg Alsace","L1",""],["Ryan Sessegnon","DEF","Fulham FC","PL",""],["Mohammed Kudus","DEL","Tottenham Hotspur FC","PL","Ghana"],["Sergio Carreira","DEF","RC Celta","LL",""],["Anton Kade","MED","FC Augsburg","BL","Alemania"],["Bruno Ogbus","DEF","Sport-Club Freiburg","BL","Suiza"],["Dariusz Stalmach","MED","SV Werder Bremen","BL",""],["Florian Neuhaus","MED","Borussia Mönchengladbach","BL",""],["Izan Merino","MED","Málaga CF","LL","España"],["Leo Sauer","DEL","VfB Stuttgart","BL","Eslovaquia"],["Tyrique George","DEL","Everton FC","PL","Inglaterra"],["Valentin Gendrey","DEF","TSG Hoffenheim","BL",""],["Cole Campbell","MED","SV 07 Elversberg","BL","Estados Unidos"],["Calvin Verdonk","DEF","LOSC Lille","L1","Indonesia"],["James Maddison","MED","Tottenham Hotspur FC","PL",""],["Jurriën Timber","DEF","Arsenal FC","PL","Países Bajos"],["Kenny Lala","DEF","Stade Brestois 29","L1","Martinica"],["Mamady Diambou","MED","Stade Brestois 29","L1",""],["Mats Heitmann","DEF","SV Werder Bremen","BL",""],["Omari Kellyman","MED","RC Strasbourg Alsace","L1",""],["Said El Mala","DEL","1. FC Köln","BL","Alemania"],["Samir El Mourabet","MED","RC Strasbourg Alsace","L1","Marruecos"],["Elias Jelert","DEF","Le Havre AC","L1",""],["Faris Moumbagna","DEL","Olympique de Marseille","L1",""],["Lucas Calodat","DEL","Le Mans FC","L1",""],["Noah Atubolu","POR","Eintracht Frankfurt","BL",""],["Omar Alderete","DEF","Sunderland AFC","PL","Paraguay"],["Rico Lewis","DEF","Manchester City FC","PL","Inglaterra"],["Romain Cagnon","POR","Stade Brestois 29","L1",""],["Vitaly Janelt","MED","Brentford FC","PL",""],["Jean-Philippe Krasso","DEL","Paris FC","L1",""],["Merwan Ifnaoui","DEL","ESTAC Troyes","L1",""],["Niels Nkounkou","DEF","OGC Nice","L1",""],["Samuel Amo-Ameyaw","DEL","RC Strasbourg Alsace","L1",""],["Sebastian Szymański","MED","Stade Rennais F.C.","L1","Polonia"],["Benjamin Fredrick","DEF","Brentford FC","PL","Nigeria"],["Brenden Aaronson","MED","Leeds United FC","PL",""],["Conor Gallagher","MED","Tottenham Hotspur FC","PL",""],["Cristhian Mosquera","DEF","Arsenal FC","PL","España"],["Emile Smith Rowe","MED","Fulham FC","PL",""],["Jordan Henderson","MED","Chelsea FC","PL",""],["Julio Soler","DEF","AFC Bournemouth","PL","Argentina"],["Nicolò Savona","DEF","Nottingham Forest FC","PL",""],["Robin Roefs","POR","Sunderland AFC","PL","Países Bajos"],["Saša Lukić","MED","Ipswich Town FC","PL","Serbia"],["Bafodé Diakité","DEF","AFC Bournemouth","PL",""],["Benjamin Šeško","DEL","Manchester United FC","PL",""],["Daichi Kamada","MED","Crystal Palace FC","PL","Japón"],["Deniz Zeitler","DEL","SC Paderborn 07","BL",""],["Luca Vozar","MED","FC Schalke 04","BL",""],["Morgan Gibbs-White","MED","Nottingham Forest FC","PL","Inglaterra"],["Sean Dulic","DEF","TSG Hoffenheim","BL",""],["Steffen Tigges","DEL","SC Paderborn 07","BL",""],["Thijs Dallinga","DEL","1. FC Köln","BL",""],["Febas","MED","RC Celta","LL",""],["Couhaib Driouech","DEL","RC Celta","LL",""],["Giovani Lo Celso","MED","Real Betis","LL",""],["Giorgi Tsitaishvili","DEL","Rayo Vallecano","LL","Georgia"],["Joël Schmied","DEF","1. FC Köln","BL",""],["Moncayola","MED","CA Osasuna","LL",""],["Pepelu","MED","Valencia CF","LL",""],["Adrià Altimira","DEF","Real Club Deportivo de La Coruña","LL",""],["Antonio Rüdiger","DEF","Real Madrid","LL",""],["Georges Mikautadze","DEL","Villarreal CF","LL","Georgia"],["Ximo Navarro","DEF","Real Club Deportivo de La Coruña","LL",""],["Sepp van den Berg","DEF","Brentford FC","PL","Países Bajos"],["Thomas Lemar","MED","Elche CF","LL","Francia"],["Carl Klaus","POR","1. FC Union Berlin","BL",""],["Charlie Hughes","DEF","Hull City AFC","PL",""],["Finn Dahmen","POR","FC Augsburg","BL",""],["Illia Zabarnyi","DEF","Paris Saint-Germain","L1","Ucrania"],["Mitchell Weiser","DEF","SV Werder Bremen","BL",""],["Montassar Talbi","DEF","FC Lorient","L1","Túnez"],["Paul Erevbenagie","DEL","SV Werder Bremen","BL","Alemania"],["Riccardo Calafiori","DEF","Arsenal FC","PL","Italia"],["Sofiane Diop","DEL","OGC Nice","L1",""],["Antoine Semenyo","DEL","Manchester City FC","PL",""],["Brandon Thomas-Asante","DEL","Coventry City FC","PL","Ghana"],["Christian Walton","POR","Ipswich Town FC","PL",""],["Jack Butland","POR","Hull City AFC","PL",""],["Jannik Schuster","DEF","Brentford FC","PL","Austria"],["Oliver McBurnie","DEL","Hull City AFC","PL","Escocia"],["Rayan","DEL","AFC Bournemouth","PL","Brasil"],["Rúben Dias","DEF","Manchester City FC","PL","Portugal"],["Shea Charles","MED","Fulham FC","PL","Irlanda del Norte"],["Zavier Gozo","DEL","Crystal Palace FC","PL",""],["Benno Kaltefleiter","MED","RB Leipzig","BL",""],["Elias Etringer","POR","SV 07 Elversberg","BL",""],["Elikya Legros","DEF","AJ Auxerre","L1",""],["Ethan Mbappé","DEL","LOSC Lille","L1","Francia"],["Jack Fletcher","MED","Manchester United FC","PL","Inglaterra"],["Jacob Ramsey","MED","Newcastle United FC","PL",""],["Joris Chotard","MED","Stade Brestois 29","L1","Francia"],["Patson Daka","DEL","Hamburger SV","BL",""],["Ramon Hendriks","DEF","VfB Stuttgart","BL",""],["Timo Hübers","DEF","1. FC Köln","BL",""],["CJ Egan-Riley","DEF","Olympique de Marseille","L1",""],["Sadibou Sané","DEF","AS Monaco","L1","Senegal"],["Ademola Lookman","DEL","Atlético de Madrid","LL","Nigeria"],["Adrien Truffert","DEF","AFC Bournemouth","PL","Francia"],["Ayden Heaven","DEF","Manchester United FC","PL","Inglaterra"],["Jack Hinshelwood","MED","Brighton & Hove Albion FC","PL","Inglaterra"],["Lamine Sy","DEF","AJ Auxerre","L1","Senegal"],["Gabriel Vidović","DEL","SC Paderborn 07","BL",""],["Luca Höcker","DEF","SV Werder Bremen II","",""],["Lucas Digne","DEF","Paris Saint-Germain","L1",""],["Mertcan Ayhan","DEF","FC Schalke 04","BL","Turquía"],["Tosin Adarabioyo","DEF","Tottenham Hotspur FC","PL",""],["Rayan Aït Nouri","DEF","Manchester City FC","PL",""],["Robin Koch","DEF","Eintracht Frankfurt","BL",""],["Tjark Scheller","DEF","SC Paderborn 07","BL",""],["Konstantinos Karetsas","MED","Borussia Dortmund","BL","Grecia"],["Silas Ostrzinski","POR","Borussia Dortmund","BL",""],["Timothy Chandler","DEF","Eintracht Frankfurt","BL",""],["Arnaud Nordin","DEL","Stade Rennais F.C.","L1",""],["Emmanuel Biumla","DEF","Angers SCO","L1",""],["Jérémy Le Douaron","DEL","ESTAC Troyes","L1",""],["Loïs Openda","DEL","Olympique Lyonnais","L1",""],["Mama Baldé","DEL","Stade Brestois 29","L1","Guinea-Bisáu"],["Ousmane Camara","DEF","Angers SCO","L1","Mali"],["Paolo Gozzi","DEF","ESTAC Troyes","L1",""],["Salis Samed","MED","OGC Nice","L1",""],["Saud Abdulhamid","DEF","RC Lens","L1","Arabia Saudí"],["Axel Tuanzebe","DEF","AJ Auxerre","L1","República Democrática del Congo"],["Florian Müller","POR","Sport-Club Freiburg","BL","Alemania"],["Justin de Haas","DEF","Valencia CF","LL",""],["Noah Nartey","MED","Olympique Lyonnais","L1","Dinamarca"],["Otto Stange","DEL","Hamburger SV","BL","Alemania"],["Pavel Šulc","MED","Olympique Lyonnais","L1",""],["Sion Oppong","DEL","Toulouse FC","L1","Suecia"],["Bernardo","DEF","TSG Hoffenheim","BL",""],["Evan Ferguson","DEL","Brighton & Hove Albion FC","PL",""],["Jan Leszczyński","DEF","Borussia Mönchengladbach","BL",""],["Jan-Niklas Beste","MED","Sport-Club Freiburg","BL",""],["Kevin Trapp","POR","Paris FC","L1",""],["Frank Onyeka","MED","Coventry City FC","PL",""],["Felix Keidel","DEF","SV 07 Elversberg","BL",""],["Grischa Prömel","MED","VfB Stuttgart","BL",""],["Arsène Kouassi","DEF","FC Lorient","L1","Burkina Faso"],["Louis Mafouta","DEL","Le Mans FC","L1","República Centroafricana"],["Lucas Höler","DEL","Sport-Club Freiburg","BL",""],["Maximilian Wöber","DEF","FC Schalke 04","BL",""],["Rav van den Berg","DEF","1. FC Köln","BL",""],["Ritsu Dōan","MED","Eintracht Frankfurt","BL","Japón"],["Tyler Adams","MED","AFC Bournemouth","PL","Estados Unidos"],["Yvann Titi","DEF","ESTAC Troyes","L1",""],["Alexander Meyer","POR","Borussia Dortmund","BL",""],["Guido Rodríguez","MED","Valencia CF","LL",""],["Ismael Saibari","DEL","FC Bayern München","BL",""],["Łukasz Poręba","MED","SV 07 Elversberg","BL","Polonia"],["Niklas Stark","DEF","SV Werder Bremen","BL",""],["Benedict Hollerbach","DEL","1. FSV Mainz 05","BL",""],["Jon Gorrotxategi","MED","Real Sociedad","LL",""],["Rodrigo Ribeiro","DEL","FC Augsburg","BL","Portugal"],["Afonso Moreira","DEL","Bayer 04 Leverkusen","BL","Portugal"],["Christian Günter","DEF","Sport-Club Freiburg","BL",""],["Christ Tapé","DEF","Toulouse FC","L1","Côte d’Ivoire"],["Assan Ouédraogo","MED","RB Leipzig","BL",""],["Hamza Koutoune","DEF","OGC Nice","L1","Marruecos"],["Sima Suso","MED","FC Augsburg","BL",""],["Luis Engelns","MED","TSG Hoffenheim","BL",""],["Nathan Tella","DEL","Bayer 04 Leverkusen","BL",""],["Patrick Drewes","POR","Borussia Dortmund","BL",""],["Soufian El-Faouzi","MED","FC Schalke 04","BL",""],["Conrad Harder","DEL","RC Strasbourg Alsace","L1","Dinamarca"],["Dayann Méthalie","DEF","Sunderland AFC","PL","Francia"],["Jacobo Ortega","DEL","RC Strasbourg Alsace","L1",""],["Jaden Philogene","DEL","Ipswich Town FC","PL",""],["Cho","DEL","Hull City AFC","PL",""],["Nosa Obaretin","DEF","FC Lorient","L1",""],["Patrick Wimmer","DEL","TSG Hoffenheim","BL",""],["Anis Ouzenadji","DEF","ESTAC Troyes","L1",""],["Egil Selvik","POR","Stade Brestois 29","L1","Noruega"],["Elías Legendre","DEL","Stade Rennais F.C.","L1",""],["Igor Paixão","DEL","Olympique de Marseille","L1",""],["Iñigo Vicente","DEL","Real Racing Club de Santander","LL",""],["Joaquín Panichelli","DEL","RC Strasbourg Alsace","L1",""],["Luca Netz","DEF","Nottingham Forest FC","PL",""],["Mika Biereth","DEL","AS Monaco","L1",""],["Mohamed Ouédraogo","DEF","Olympique Lyonnais","L1",""],["Georginio Rutter","DEL","Brighton & Hove Albion FC","PL",""],["Giuliano Simeone","DEL","Atlético de Madrid","LL","Argentina"],["Isi Palazón","DEL","Rayo Vallecano","LL",""],["Jonny","DEF","D. Alavés","LL",""],["José María Giménez","DEF","Real Club Deportivo de La Coruña","LL","Uruguay"],["Seny Koumbassa","DEF","Toulouse FC","L1","Francia"],["Simon Moore","POR","Sunderland AFC","PL",""],["Souleymane Sagnan","DEF","RC Lens","L1",""],["Vladimír Coufal","DEF","TSG Hoffenheim","BL","Chequia"],["Bandiougou Fadiga","MED","FC Lorient","L1",""],["Kevin Diks","DEF","Borussia Mönchengladbach","BL","Indonesia"],["Louis Mouton","MED","Angers SCO","L1",""],["Mohammed Amoura","DEL","OGC Nice","L1","Argelia"],["Rassoul Ndiaye","MED","Le Havre AC","L1",""],["Alec Georgen","DEF","FC Lorient","L1",""],["Bradley Locko","DEF","Stade Brestois 29","L1","Francia"],["Evann Guessand","DEL","Crystal Palace FC","PL",""],["Luis Díaz","DEL","FC Bayern München","BL",""],["Sergio Gómez","DEF","Real Sociedad","LL","España"]];/*EXTRA-END*/
+/*EXTRA-START*/const EXTRA=[["Ángel Fortuño","POR","RCD Espanyol de Barcelona","LL",""],["Aïssa Mandi","DEF","Levante UD","LL",""],["Archie Gray","MED","Tottenham Hotspur FC","PL","Inglaterra"],["Abu Francis","MED","Toulouse FC","L1",""],["Teddy Boulhendi","POR","OGC Nice","L1",""],["Christos Mouzakitis","MED","Hull City AFC","PL",""],["Dominik Livaković","POR","FC Barcelona","LL","Croacia"],["Ezequiel Ponce","DEL","Elche CF","LL",""],["Mikel Jauregizar","MED","Athletic Club","LL",""],["Alexander Schwolow","POR","1. FSV Mainz 05","BL",""],["Víctor Chust","DEF","Elche CF","LL",""],["Emanuel Emegha","DEL","Chelsea FC","PL",""],["Joane Gadou","DEF","Borussia Dortmund","BL","Francia"],["Junior Adamu","DEL","FC Schalke 04","BL","Austria"],["Kenan Karaman","DEL","FC Schalke 04","BL",""],["Kevin Stöger","MED","Borussia Mönchengladbach","BL",""],["Pascal Gross","MED","Brighton & Hove Albion FC","PL",""],["Patrick Dorgu","DEL","Manchester United FC","PL",""],["Richarlison","DEL","Tottenham Hotspur FC","PL",""],["Rouven Tarnutzer","MED","Sport-Club Freiburg","BL",""],["Timothee Pembele","DEF","Le Havre AC","L1",""],["Faik Sakar","DEL","FC Augsburg","BL",""],["Filippo Mané","DEF","Borussia Dortmund","BL","Italia"],["Hamari Traoré","DEF","Paris FC","L1","Mali"],["Lucas Chevalier","POR","Paris Saint-Germain","L1",""],["Mikey Moore","DEL","1. FC Köln","BL","Inglaterra"],["Niclas Füllkrug","DEL","SV Werder Bremen","BL","Alemania"],["Ruben Müller","DEF","SC Paderborn 07","BL",""],["Sven Michel","DEL","SC Paderborn 07","BL",""],["Bryan Okoh","DEF","AJ Auxerre","L1",""],["Cédric Itten","DEL","SV Werder Bremen","BL","Suiza"],["Emiliano Buendía","DEL","Aston Villa FC","PL",""],["Justin Bourgault","DEF","Stade Brestois 29","L1",""],["Luke Shaw","DEF","Manchester United FC","PL",""],["Mamadou Diop","POR","AJ Auxerre","L1","Mauritania"],["Max Aarons","DEF","AFC Bournemouth","PL",""],["Peio Canales","MED","Athletic Club","LL","España"],["Roméo Lavia","MED","Chelsea FC","PL","Bélgica"],["Tani Oluwaseyi","DEL","Villarreal CF","LL","Canadá"],["Nordi Mukiele","DEF","Sunderland AFC","PL",""],["Pedro Neto","DEL","Chelsea FC","PL","Portugal"],["Santi Comesaña","MED","Villarreal CF","LL",""],["Abel Bretones","DEF","CA Osasuna","LL",""],["Christian Mawissa Elebi","DEF","AS Monaco","L1",""],["Estêvão","DEL","Chelsea FC","PL","Brasil"],["Gnangoro","MED","Rayo Vallecano","LL",""],["Jesús Vázquez","DEF","Valencia CF","LL",""],["Jordan Pickford","POR","Everton FC","PL","Inglaterra"],["Michael Zetterer","POR","Leeds United FC","PL",""],["Nathan Saliba","MED","Villarreal CF","LL","Canadá"],["Vitalii Mykolenko","DEF","Everton FC","PL","Ucrania"],["Antoine Mille","MED","ESTAC Troyes","L1",""],["Arsen Zakharyan","MED","Real Sociedad","LL",""],["Bright Ede","DEF","Real Club Deportivo de La Coruña","LL","Polonia"],["Einar Galilea","DEF","Málaga CF","LL",""],["Harvey Elliott","MED","Valencia CF","LL",""],["Malick Yalcouyé","MED","Brighton & Hove Albion FC","PL","Côte d’Ivoire"],["Morgan Sanson","MED","OGC Nice","L1",""],["Nelson Deossa","MED","Real Betis","LL","Colombia"],["Rubén García","DEL","CA Osasuna","LL",""],["Ruben Vargas","DEL","Sevilla FC","LL","Suiza"],["Amadou Haïdara","MED","RC Lens","L1","Mali"],["Andy Robertson","DEF","Tottenham Hotspur FC","PL","Escocia"],["Christ Makosso","DEF","AJ Auxerre","L1","Congo"],["Julien Duranville","DEL","Olympique Lyonnais","L1","Bélgica"],["Kandet Diawara","DEL","ESTAC Troyes","L1",""],["Nayef Aguerd","DEF","Olympique de Marseille","L1","Marruecos"],["Pierre Lees-Melou","MED","Paris FC","L1",""],["Théo Eyoum","DEF","Le Mans FC","L1",""],["Thomas Jørgensen","MED","Toulouse FC","L1","Dinamarca"],["Timothy Weah","MED","Olympique de Marseille","L1",""],["Ajibola Alese","DEF","Sunderland Under 21","",""],["Alex Iwobi","DEL","Fulham FC","PL","Nigeria"],["Bobby Thomas","DEF","Coventry City FC","PL",""],["Danny Welbeck","DEL","Chelsea FC","PL",""],["Esteban Lepaul","DEL","Stade Rennais F.C.","L1",""],["Fábio Baldé","DEL","RC Strasbourg Alsace","L1","Portugal"],["Geovany Quenda","DEL","Chelsea FC","PL","Portugal"],["Raúl Asencio","DEF","Real Madrid","LL",""],["Sebastian Nanasi","DEL","RC Strasbourg Alsace","L1","Suecia"],["Timothy Iroegbunam","MED","Hull City AFC","PL",""],["Federico Chiesa","DEL","Liverpool FC","PL",""],["Hákon Haraldsson","MED","LOSC Lille","L1","Islandia"],["Jack Grealish","DEL","Everton FC","PL",""],["João Gomes","MED","Aston Villa FC","PL","Brasil"],["Jorge Cuenca","DEF","Fulham FC","PL",""],["Joško Gvardiol","DEF","Manchester City FC","PL","Croacia"],["Lucas Vázquez","DEF","Bayer 04 Leverkusen","BL",""],["Mohamed Belloumi","DEL","Hull City AFC","PL",""],["Tino Livramento","DEF","Newcastle United FC","PL",""],["Victor Torp","MED","Coventry City FC","PL",""],["Antonee Robinson","DEF","Fulham FC","PL","Estados Unidos"],["Chadi Riad","DEF","Crystal Palace FC","PL",""],["Ellis Simms","DEL","Coventry City FC","PL",""],["Florentino Luís","MED","Ipswich Town FC","PL",""],["Kasey McAteer","MED","Ipswich Town FC","PL",""],["Mikkel Damsgaard","MED","Brentford FC","PL","Dinamarca"],["Piero Hincapié","DEF","Arsenal FC","PL","Ecuador"],["Ryan Gravenberch","MED","Liverpool FC","PL",""],["Stefanos Tzimas","DEL","Brighton & Hove Albion FC","PL",""],["Aarón Martín","DEF","Real Racing Club de Santander","LL",""],["Álvaro García","DEL","Rayo Vallecano","LL",""],["Andreas Christensen","DEF","FC Barcelona","LL",""],["Félix Correia","DEL","Sevilla FC","LL",""],["Peque Fernández","DEL","Sevilla FC","LL",""],["Germán","POR","Real Club Deportivo de La Coruña","LL",""],["Matz Sels","POR","Nottingham Forest FC","PL",""],["Saba Sazonov","DEF","Getafe CF","LL","Georgia"],["Younes Ebnoutalib","DEL","Eintracht Frankfurt","BL","Alemania"],["Arthur Piedfort","MED","AJ Auxerre","L1",""],["Branco van den Boomen","MED","Angers SCO","L1",""],["Bryan Reynolds","DEF","Stade Rennais F.C.","L1","Estados Unidos"],["Derek Cornelius","DEF","Olympique de Marseille","L1",""],["Joshua King","MED","Fulham FC","PL","Inglaterra"],["Neco Williams","DEF","Nottingham Forest FC","PL","Gales"],["Tyler Fletcher","MED","Manchester United FC","PL","Escocia"],["Bakery Jatta","DEL","Hamburger SV","BL",""],["Başar Önal","DEL","LOSC Lille","L1",""],["Lionel Mpasi","POR","Le Havre AC","L1",""],["Luca Koleosho","DEL","Paris FC","L1","Italia"],["Souleymane Faye","DEL","FC Lorient","L1",""],["Vincent Sasso","DEF","Le Havre AC","L1",""],["Alexander Cairns","POR","Leeds United FC","PL",""],["Fabio Gruber","DEF","1. FSV Mainz 05","BL","Perú"],["Giovanni Leoni","DEF","Liverpool FC","PL",""],["Jørgen Larsen","DEL","Crystal Palace FC","PL","Noruega"],["Kang-In Lee","MED","Atlético de Madrid","LL","Corea del Sur"],["Leandro Cabrera","DEF","RCD Espanyol de Barcelona","LL",""],["Michael Gregoritsch","DEL","FC Augsburg","BL","Austria"],["Moi Gómez","MED","CA Osasuna","LL",""],["Veljko Milosavljević","DEF","AFC Bournemouth","PL",""],["Victor Boniface","DEL","Bayer 04 Leverkusen","BL",""],["Abdallah Sima","DEL","RC Lens","L1",""],["Amos Pieper","DEF","SV Werder Bremen","BL","Alemania"],["Arnaud Kalimuendo","DEL","Nottingham Forest FC","PL",""],["Dani Barcia","DEF","Real Club Deportivo de La Coruña","LL",""],["Imad Rondić","DEL","1. FC Köln","BL",""],["Livan Burcu","DEL","1. FC Union Berlin","BL",""],["Michael Svoboda","DEF","Brighton & Hove Albion FC","PL","Austria"],["Olivier Boscagli","DEF","Brighton & Hove Albion FC","PL",""],["Serge Gnabry","DEL","FC Bayern München","BL",""],["Adil Bourabaa","MED","Le Mans FC","L1","Argelia"],["Aron Dønnum","MED","Toulouse FC","L1",""],["Guy-Noël Zohouri","MED","Le Havre AC","L1",""],["Igor Jesus","DEL","Nottingham Forest FC","PL",""],["Jordan Teze","DEF","AS Monaco","L1","Países Bajos"],["Manuel Ángel","MED","Fulham FC","PL",""],["Amine Sbaï","DEL","Angers SCO","L1","Marruecos"],["Oscar Bobb","DEL","Fulham FC","PL","Noruega"],["Prosper Peter","DEL","Angers SCO","L1","Francia"],["Régis Gurtner","POR","RC Lens","L1",""],["Adrià Pedrosa","DEF","Rayo Vallecano","LL",""],["Dwight McNeil","DEL","Crystal Palace FC","PL",""],["Luismi Cruz","DEL","Real Club Deportivo de La Coruña","LL",""],["Lukáš Horníček","POR","Newcastle United FC","PL","Chequia"],["Nicolás Capaldo","DEF","Hamburger SV","BL",""],["Pablo Maffeo","DEF","Valencia CF","LL",""],["Reigan Heskey","DEL","1. FC Köln","BL","Inglaterra"],["Sheraldo Becker","DEL","1. FSV Mainz 05","BL","Surinam"],["Takehiro Tomiyasu","DEF","Crystal Palace FC","PL",""],["Abdoulaye Faye","DEF","RC Celta","LL",""],["Ahmed Touba","DEF","Le Havre AC","L1","Argelia"],["Daniel Muñoz","DEF","Nottingham Forest FC","PL","Colombia"],["Daouda Traoré","MED","Le Mans FC","L1",""],["Ilan Jourdren","POR","RC Lens","L1","Francia"],["Naouirou Ahamada","MED","AJ Auxerre","L1",""],["Raphaël Le Guen","DEF","Stade Brestois 29","L1",""],["Aaron Wan-Bissaka","DEF","Aston Villa FC","PL",""],["Aristide Zossou","DEL","AJ Auxerre","L1",""],["Brian Brobbey","DEL","Sunderland AFC","PL",""],["Bryan Mbeumo","DEL","Manchester United FC","PL","Camerún"],["Dan Ndoye","DEL","Nottingham Forest FC","PL","Suiza"],["Illan Meslier","POR","Arsenal FC","PL",""],["Kenny Tete","DEF","Fulham FC","PL",""],["Mateo Kovačić","MED","Manchester City FC","PL","Croacia"],["Murillo","DEF","Nottingham Forest FC","PL",""],["Remi Matthews","POR","Crystal Palace FC","PL",""],["Andrés Castrín","DEF","Sevilla FC","LL",""],["Ifeanyi Ndukwe","DEF","Levante UD","LL","Austria"],["Julián Álvarez","DEL","Atlético de Madrid","LL","Argentina"],["Kevin Lomónaco","DEF","Elche CF","LL",""],["Óscar Valentín","MED","Rayo Vallecano","LL",""],["Josh Dasilva","MED","Brentford FC","PL",""],["Pierre-Emerick Aubameyang","DEL","Real Club Deportivo de La Coruña","LL",""],["Take","DEL","Real Sociedad","LL","Japón"],["Santiago Mouriño","DEF","Villarreal CF","LL","Uruguay"],["Amadou Onana","MED","Aston Villa FC","PL",""],["Ayase Ueda","DEL","LOSC Lille","L1",""],["Trent Alexander-Arnold","DEF","Real Madrid","LL","Inglaterra"],["Xavi Simons","MED","Tottenham Hotspur FC","PL",""],["John","POR","Nottingham Forest FC","PL",""],["Ross Barkley","MED","Aston Villa FC","PL",""],["Abiel Osorio","DEL","Elche CF","LL",""],["Andrei Rațiu","DEF","Rayo Vallecano","LL","Rumanía"],["Asier Villalibre","DEL","Real Racing Club de Santander","LL",""],["Bernardo Silva","MED","Real Madrid","LL","Portugal"],["Clemens Riedel","DEF","RCD Espanyol de Barcelona","LL",""],["Germán Valera","DEL","Elche CF","LL",""],["Álex Berenguer","DEL","Athletic Club","LL",""],["Azor Matusiwa","MED","Ipswich Town FC","PL",""],["Hugo Bolin","DEL","Borussia Mönchengladbach","BL",""],["Jofre Carreras","DEL","RCD Espanyol de Barcelona","LL",""],["Luca Schnellbacher","DEL","SV 07 Elversberg","BL",""],["Martin Adeline","MED","Hamburger SV","BL",""],["Mathys Detourbet","DEL","AS Monaco","L1",""],["Otto Ruoppi","MED","1. FSV Mainz 05","BL","Finlandia"],["Tom Bischof","MED","FC Bayern München","BL","Alemania"],["Dela","DEF","Levante UD","LL",""],["Adrián","POR","D. Alavés","LL",""],["Á. Padilla","POR","Athletic Club","LL","México"],["Asier Osambela","MED","CA Osasuna","LL",""],["Berkay Yılmaz","DEF","Sport-Club Freiburg","BL",""],["Hugo Rincón","DEF","Athletic Club","LL",""],["Juan Musso","POR","Atlético de Madrid","LL","Argentina"],["Kofi Amoako","MED","Hamburger SV","BL","Alemania"],["Petar Ratkov","DEL","Levante UD","LL",""],["Rafa Rodríguez","MED","Málaga CF","LL",""],["Aarón Anselmino","DEF","Chelsea FC","PL","Argentina"],["Brian Madjo","DEL","Aston Villa FC","PL","Inglaterra"],["Diego Gómez","MED","Brighton & Hove Albion FC","PL","Paraguay"],["Hugo Larsson","MED","Fulham FC","PL","Suecia"],["Jack Clarke","DEL","Ipswich Town FC","PL",""],["Jorge Cabello","DEF","Levante UD","LL",""],["Joe Willock","MED","Newcastle United FC","PL",""],["Frederik Schmahl","MED","SV 07 Elversberg","BL",""],["Keane Lewis-Potter","MED","Brentford FC","PL",""],["Álvaro Fidalgo","MED","Real Betis","LL","México"],["Andriy Lunin","POR","Real Madrid","LL",""],["Federico Redondo","MED","Elche CF","LL",""],["Jan Thielmann","DEL","1. FC Köln","BL",""],["Manu Fernández","DEF","Cádiz CF","",""],["Marvin Friedrich","DEF","1. FC Union Berlin","BL",""],["Bigas","DEF","Elche CF","LL",""],["Roy Revivo","DEF","Elche CF","LL","Israel"],["Zaid Romero","DEF","Getafe CF","LL",""],["Harrison Armstrong","MED","Everton FC","PL","Inglaterra"],["L. Arrhov","MED","Eintracht Frankfurt","BL","Suecia"],["Adam Wharton","MED","Crystal Palace FC","PL",""],["Alex Scott","MED","AFC Bournemouth","PL",""],["Carney Chukwuemeka","MED","Borussia Dortmund","BL",""],["Fernando Dickes","POR","Hamburger SV","BL",""],["Ibrahima Baldé","DEL","FC Lorient","L1",""],["Janis Blaswich","POR","Bayer 04 Leverkusen","BL",""],["Lucas Boyé","DEL","D. Alavés","LL",""],["Phillipp Mwene","DEF","1. FSV Mainz 05","BL","Austria"],["Sebastian Klaas","MED","SC Paderborn 07","BL",""],["Thiago Pitarch","MED","Real Madrid","LL","España"],["Alfon González","DEL","Sevilla FC","LL",""],["Javi Rodríguez","DEF","RC Celta","LL",""],["Kayne van Oevelen","POR","Valencia CF","LL",""],["Marius Wolf","DEF","FC Augsburg","BL",""],["Nilson Angulo","DEL","Sunderland AFC","PL","Ecuador"],["Tyler-Jay Dibling","DEL","Everton FC","PL",""],["Zento Uno","MED","Borussia Mönchengladbach","BL",""],["Florian Sotoca","DEL","RC Lens","L1",""],["Ibrahim Sangaré","MED","Nottingham Forest FC","PL","Côte d’Ivoire"],["Merlin Röhl","MED","Everton FC","PL",""],["Silas Katompa Mvumpa","DEL","1. FSV Mainz 05","BL",""],["Wataru Endō","MED","Liverpool FC","PL",""],["Alex Tóth","MED","AFC Bournemouth","PL","Hungría"],["Andrija Bulatović","MED","RC Lens","L1","Montenegro"],["Toni Martínez","DEL","D. Alavés","LL",""],["Dani Raba","DEL","Valencia CF","LL",""],["Enzo Leopold","MED","Borussia Mönchengladbach","BL",""],["Bellerín","DEF","Real Betis","LL",""],["Jonathan Jensen","MED","Real Club Deportivo de La Coruña","LL",""],["Jonathan Clauss","DEF","OGC Nice","L1",""],["Lúkas Petersson","POR","TSG Hoffenheim","BL","Islandia"],["Ben White","DEF","Arsenal FC","PL","Inglaterra"],["Carlos Baleba","MED","Manchester United FC","PL",""],["Felix Uduokhai","DEF","1. FC Union Berlin","BL","Alemania"],["Jozhua Vertrouwd","DEF","Rayo Vallecano","LL",""],["Lucas Noubi","DEF","Real Club Deportivo de La Coruña","LL","Bélgica"],["Sékou Mara","DEL","RC Strasbourg Alsace","L1",""],["Senne Lammens","POR","Manchester United FC","PL","Bélgica"],["Yangel Herrera","MED","Real Sociedad","LL","Venezuela"],["Dara O'Shea","DEF","Ipswich Town FC","PL","Irlanda"],["Kiernan Dewsbury-Hall","MED","Everton FC","PL",""],["Marcus Bettinelli","POR","Manchester City FC","PL",""],["Markus Schubert","POR","SC Paderborn 07","BL",""],["Carl Rushworth","POR","Coventry City FC","PL",""],["Eberechi Eze","MED","Arsenal FC","PL","Inglaterra"],["Emmanuel Latte Lath","DEL","1. FC Union Berlin","BL",""],["Granit Xhaka","MED","Sunderland AFC","PL",""],["Harry Wilson","DEL","Leeds United FC","PL","Gales"],["Thiago","DEL","Brentford FC","PL",""],["Mats Wieffer","DEF","Brighton & Hove Albion FC","PL",""],["Merino","MED","Arsenal FC","PL","España"],["Robinio Vaz","DEL","Hull City AFC","PL",""],["Thomas McGill","POR","Brighton & Hove Albion FC","PL",""],["Amar Dedić","DEF","Newcastle United FC","PL","Bosnia y Herzegovina"],["Exequiel Palacios","MED","Ipswich Town FC","PL","Argentina"],["Frederick Woodman","POR","Liverpool FC","PL",""],["Abdoul Ouattara","DEF","Ipswich Town FC","PL","Côte d’Ivoire"],["Harry Amass","DEF","Manchester United FC","PL","Inglaterra"],["Issa Diop","DEF","Ipswich Town FC","PL","Marruecos"],["Jean-Philippe Mateta","DEL","Crystal Palace FC","PL",""],["Liam Delap","DEL","Nottingham Forest FC","PL",""],["Marco Bizot","POR","Aston Villa FC","PL",""],["Zadok Yohanna","DEL","Brighton & Hove Albion FC","PL",""],["Aladji Bamba","MED","Newcastle United FC","PL","Francia"],["Alexander Isak","DEL","Liverpool FC","PL","Suecia"],["Bruno Guimarães","MED","Arsenal FC","PL","Brasil"],["Ezri Konsa","DEF","Arsenal FC","PL","Inglaterra"],["Jan Paul Van Hecke","DEF","Tottenham Hotspur FC","PL","Países Bajos"],["Konstantinos Tzolakis","POR","Hull City AFC","PL","Grecia"],["Lewis Miley","MED","Newcastle United FC","PL",""],["Rayan Cherki","MED","Manchester City FC","PL","Francia"],["Quinten Timber","MED","Crystal Palace FC","PL","Países Bajos"],["Tatsuhiro Sakamoto","DEL","Coventry City FC","PL","Japón"],["Ángel Ortiz","DEF","Real Betis","LL","España"],["Dejan Kulusevski","MED","Tottenham Hotspur FC","PL","Suecia"],["Grady Diangana","DEL","Elche CF","LL",""],["Ibrahima Konaté","DEF","Real Madrid","LL","Francia"],["Pol Lozano","MED","RCD Espanyol de Barcelona","LL",""],["Alberto Moleiro","DEL","Villarreal CF","LL",""],["Dan James","DEL","Leeds United FC","PL","Gales"],["Darío Osorio","DEL","Crystal Palace FC","PL","Chile"],["Kike Barja","DEL","CA Osasuna","LL",""],["Giovanni Reyna","MED","RC Strasbourg Alsace","L1",""],["Jean-Victor Makengo","MED","FC Lorient","L1",""],["Kevin Schade","DEL","Brentford FC","PL",""],["Rani Khedira","MED","1. FC Union Berlin","BL",""],["Rémy Labeau-Lascary","DEL","AJ Auxerre","L1",""],["Anthony Caci","DEF","1. FSV Mainz 05","BL",""],["Endrick","DEL","Real Madrid","LL","Brasil"],["Isaac Romero","DEL","Sevilla FC","LL",""],["Jamie Leweling","DEL","VfB Stuttgart","BL",""],["José Ángel Carmona","DEF","Sevilla FC","LL",""],["MARCAO","DEF","Sevilla FC","LL",""],["Nick Pope","POR","Newcastle United FC","PL",""],["Robin Le Normand","DEF","Atlético de Madrid","LL",""],["Viggo Gebel","MED","RB Leipzig","BL",""],["Brooke Norton-Cuffy","DEF","Hull City AFC","PL","Inglaterra"],["Carlos Alcaraz","MED","Everton FC","PL",""],["David Button","POR","Ipswich Town FC","PL",""],["Luka Vušković","DEF","Brighton & Hove Albion FC","PL","Croacia"],["Marcelino Núñez","MED","Ipswich Town FC","PL",""],["Marko Dmitrović","POR","RCD Espanyol de Barcelona","LL",""],["Max Dowman","DEL","Arsenal FC","PL","Inglaterra"],["Rio Ngumoha","DEL","Liverpool FC","PL","Inglaterra"],["Ainsley Maitland-Niles","DEF","Everton FC","PL",""],["Đorđe Petrović","POR","AFC Bournemouth","PL","Serbia"],["Ferdi Kadıoğlu","DEF","Brighton & Hove Albion FC","PL","Turquía"],["Malo Gusto","DEF","Chelsea FC","PL","Francia"],["Marcos Senesi","DEF","Tottenham Hotspur FC","PL",""],["Matt Crooks","MED","Hull City AFC","PL",""],["Óscar Zambrano","MED","Hull City AFC","PL","Ecuador"],["Pedro Porro","DEF","Tottenham Hotspur FC","PL","España"],["Thomas Heaton","POR","Manchester United FC","PL",""],["Cajetan Lenz","MED","TSG Hoffenheim","BL","Alemania"],["David Odogu","DEF","Toulouse FC","L1","Alemania"],["Igor Matanović","DEL","Sport-Club Freiburg","BL","Croacia"],["Jamie Bynoe-Gittens","DEL","Chelsea FC","PL",""],["Jannik Huth","POR","Sport-Club Freiburg","BL",""],["Javi Puado","DEL","RCD Espanyol de Barcelona","LL",""],["Oso","DEL","RC Strasbourg Alsace","L1",""],["Ryan Sessegnon","DEF","Fulham FC","PL",""],["Mohammed Kudus","DEL","Tottenham Hotspur FC","PL","Ghana"],["Sergio Carreira","DEF","RC Celta","LL",""],["Anton Kade","MED","FC Augsburg","BL","Alemania"],["Bruno Ogbus","DEF","Sport-Club Freiburg","BL","Suiza"],["Dariusz Stalmach","MED","SV Werder Bremen","BL",""],["Florian Neuhaus","MED","Borussia Mönchengladbach","BL",""],["Izan Merino","MED","Málaga CF","LL","España"],["Leo Sauer","DEL","VfB Stuttgart","BL","Eslovaquia"],["Tyrique George","DEL","Everton FC","PL","Inglaterra"],["Valentin Gendrey","DEF","TSG Hoffenheim","BL",""],["Cole Campbell","MED","SV 07 Elversberg","BL","Estados Unidos"],["Calvin Verdonk","DEF","LOSC Lille","L1","Indonesia"],["James Maddison","MED","Tottenham Hotspur FC","PL",""],["Jurriën Timber","DEF","Arsenal FC","PL","Países Bajos"],["Kenny Lala","DEF","Stade Brestois 29","L1","Martinica"],["Mamady Diambou","MED","Stade Brestois 29","L1",""],["Mats Heitmann","DEF","SV Werder Bremen","BL",""],["Omari Kellyman","MED","RC Strasbourg Alsace","L1",""],["Said El Mala","DEL","1. FC Köln","BL","Alemania"],["Samir El Mourabet","MED","RC Strasbourg Alsace","L1","Marruecos"],["Elias Jelert","DEF","Le Havre AC","L1",""],["Faris Moumbagna","DEL","Olympique de Marseille","L1",""],["Lucas Calodat","DEL","Le Mans FC","L1",""],["Noah Atubolu","POR","Eintracht Frankfurt","BL",""],["Omar Alderete","DEF","Sunderland AFC","PL","Paraguay"],["Rico Lewis","DEF","Manchester City FC","PL","Inglaterra"],["Romain Cagnon","POR","Stade Brestois 29","L1",""],["Vitaly Janelt","MED","Brentford FC","PL",""],["Jean-Philippe Krasso","DEL","Paris FC","L1",""],["Merwan Ifnaoui","DEL","ESTAC Troyes","L1",""],["Niels Nkounkou","DEF","OGC Nice","L1",""],["Samuel Amo-Ameyaw","DEL","RC Strasbourg Alsace","L1",""],["Sebastian Szymański","MED","Stade Rennais F.C.","L1","Polonia"],["Benjamin Fredrick","DEF","Brentford FC","PL","Nigeria"],["Brenden Aaronson","MED","Leeds United FC","PL",""],["Conor Gallagher","MED","Tottenham Hotspur FC","PL",""],["Cristhian Mosquera","DEF","Arsenal FC","PL","España"],["Emile Smith Rowe","MED","Fulham FC","PL",""],["Jordan Henderson","MED","Chelsea FC","PL",""],["Julio Soler","DEF","AFC Bournemouth","PL","Argentina"],["Nicolò Savona","DEF","Nottingham Forest FC","PL",""],["Robin Roefs","POR","Sunderland AFC","PL","Países Bajos"],["Saša Lukić","MED","Ipswich Town FC","PL","Serbia"],["Bafodé Diakité","DEF","AFC Bournemouth","PL",""],["Benjamin Šeško","DEL","Manchester United FC","PL",""],["Daichi Kamada","MED","Crystal Palace FC","PL","Japón"],["Deniz Zeitler","DEL","SC Paderborn 07","BL",""],["Luca Vozar","MED","FC Schalke 04","BL",""],["Morgan Gibbs-White","MED","Nottingham Forest FC","PL","Inglaterra"],["Sean Dulic","DEF","TSG Hoffenheim","BL",""],["Steffen Tigges","DEL","SC Paderborn 07","BL",""],["Thijs Dallinga","DEL","1. FC Köln","BL",""],["Febas","MED","RC Celta","LL",""],["Couhaib Driouech","DEL","RC Celta","LL",""],["Giovani Lo Celso","MED","Real Betis","LL",""],["Giorgi Tsitaishvili","DEL","Rayo Vallecano","LL","Georgia"],["Joël Schmied","DEF","1. FC Köln","BL",""],["Moncayola","MED","CA Osasuna","LL",""],["Pepelu","MED","Valencia CF","LL",""],["Adrià Altimira","DEF","Real Club Deportivo de La Coruña","LL",""],["Antonio Rüdiger","DEF","Real Madrid","LL",""],["Georges Mikautadze","DEL","Villarreal CF","LL","Georgia"],["Ximo Navarro","DEF","Real Club Deportivo de La Coruña","LL",""],["Sepp van den Berg","DEF","Brentford FC","PL","Países Bajos"],["Thomas Lemar","MED","Elche CF","LL","Francia"],["Carl Klaus","POR","1. FC Union Berlin","BL",""],["Charlie Hughes","DEF","Hull City AFC","PL",""],["Finn Dahmen","POR","FC Augsburg","BL",""],["Illia Zabarnyi","DEF","Paris Saint-Germain","L1","Ucrania"],["Mitchell Weiser","DEF","SV Werder Bremen","BL",""],["Montassar Talbi","DEF","FC Lorient","L1","Túnez"],["Paul Erevbenagie","DEL","SV Werder Bremen","BL","Alemania"],["Riccardo Calafiori","DEF","Arsenal FC","PL","Italia"],["Sofiane Diop","DEL","OGC Nice","L1",""],["Antoine Semenyo","DEL","Manchester City FC","PL",""],["Brandon Thomas-Asante","DEL","Coventry City FC","PL","Ghana"],["Christian Walton","POR","Ipswich Town FC","PL",""],["Jack Butland","POR","Hull City AFC","PL",""],["Jannik Schuster","DEF","Brentford FC","PL","Austria"],["Oliver McBurnie","DEL","Hull City AFC","PL","Escocia"],["Rayan","DEL","AFC Bournemouth","PL","Brasil"],["Rúben Dias","DEF","Manchester City FC","PL","Portugal"],["Shea Charles","MED","Fulham FC","PL","Irlanda del Norte"],["Zavier Gozo","DEL","Crystal Palace FC","PL",""],["Benno Kaltefleiter","MED","RB Leipzig","BL",""],["Elias Etringer","POR","SV 07 Elversberg","BL",""],["Elikya Legros","DEF","AJ Auxerre","L1",""],["Ethan Mbappé","DEL","LOSC Lille","L1","Francia"],["Jack Fletcher","MED","Manchester United FC","PL","Inglaterra"],["Jacob Ramsey","MED","Newcastle United FC","PL",""],["Joris Chotard","MED","Stade Brestois 29","L1","Francia"],["Patson Daka","DEL","Hamburger SV","BL",""],["Ramon Hendriks","DEF","VfB Stuttgart","BL",""],["Timo Hübers","DEF","1. FC Köln","BL",""],["CJ Egan-Riley","DEF","Olympique de Marseille","L1",""],["Sadibou Sané","DEF","AS Monaco","L1","Senegal"],["Ademola Lookman","DEL","Atlético de Madrid","LL","Nigeria"],["Adrien Truffert","DEF","AFC Bournemouth","PL","Francia"],["Ayden Heaven","DEF","Manchester United FC","PL","Inglaterra"],["Jack Hinshelwood","MED","Brighton & Hove Albion FC","PL","Inglaterra"],["Lamine Sy","DEF","AJ Auxerre","L1","Senegal"],["Gabriel Vidović","DEL","SC Paderborn 07","BL",""],["Luca Höcker","DEF","SV Werder Bremen II","",""],["Lucas Digne","DEF","Paris Saint-Germain","L1",""],["Mertcan Ayhan","DEF","FC Schalke 04","BL","Turquía"],["Tosin Adarabioyo","DEF","Tottenham Hotspur FC","PL",""],["Rayan Aït Nouri","DEF","Manchester City FC","PL",""],["Robin Koch","DEF","Eintracht Frankfurt","BL",""],["Tjark Scheller","DEF","SC Paderborn 07","BL",""],["Konstantinos Karetsas","MED","Borussia Dortmund","BL","Grecia"],["Silas Ostrzinski","POR","Borussia Dortmund","BL",""],["Timothy Chandler","DEF","Eintracht Frankfurt","BL",""],["Arnaud Nordin","DEL","Stade Rennais F.C.","L1",""],["Emmanuel Biumla","DEF","Angers SCO","L1",""],["Jérémy Le Douaron","DEL","ESTAC Troyes","L1",""],["Loïs Openda","DEL","Olympique Lyonnais","L1",""],["Mama Baldé","DEL","Stade Brestois 29","L1","Guinea-Bisáu"],["Ousmane Camara","DEF","Angers SCO","L1","Mali"],["Paolo Gozzi","DEF","ESTAC Troyes","L1",""],["Salis Samed","MED","OGC Nice","L1",""],["Saud Abdulhamid","DEF","RC Lens","L1","Arabia Saudí"],["Axel Tuanzebe","DEF","AJ Auxerre","L1","República Democrática del Congo"],["Florian Müller","POR","Sport-Club Freiburg","BL","Alemania"],["Justin de Haas","DEF","Valencia CF","LL",""],["Noah Nartey","MED","Olympique Lyonnais","L1","Dinamarca"],["Otto Stange","DEL","Hamburger SV","BL","Alemania"],["Pavel Šulc","MED","Olympique Lyonnais","L1",""],["Sion Oppong","DEL","Toulouse FC","L1","Suecia"],["Bernardo","DEF","TSG Hoffenheim","BL",""],["Evan Ferguson","DEL","Brighton & Hove Albion FC","PL",""],["Jan Leszczyński","DEF","Borussia Mönchengladbach","BL",""],["Jan-Niklas Beste","MED","Sport-Club Freiburg","BL",""],["Kevin Trapp","POR","Paris FC","L1",""],["Frank Onyeka","MED","Coventry City FC","PL",""],["Felix Keidel","DEF","SV 07 Elversberg","BL",""],["Grischa Prömel","MED","VfB Stuttgart","BL",""],["Arsène Kouassi","DEF","FC Lorient","L1","Burkina Faso"],["Louis Mafouta","DEL","Le Mans FC","L1","República Centroafricana"],["Lucas Höler","DEL","Sport-Club Freiburg","BL",""],["Maximilian Wöber","DEF","FC Schalke 04","BL",""],["Rav van den Berg","DEF","1. FC Köln","BL",""],["Ritsu Dōan","MED","Eintracht Frankfurt","BL","Japón"],["Tyler Adams","MED","AFC Bournemouth","PL","Estados Unidos"],["Yvann Titi","DEF","ESTAC Troyes","L1",""],["Alexander Meyer","POR","Borussia Dortmund","BL",""],["Guido Rodríguez","MED","Valencia CF","LL",""],["Ismael Saibari","DEL","FC Bayern München","BL",""],["Łukasz Poręba","MED","SV 07 Elversberg","BL","Polonia"],["Niklas Stark","DEF","SV Werder Bremen","BL",""],["Benedict Hollerbach","DEL","1. FSV Mainz 05","BL",""],["Jon Gorrotxategi","MED","Real Sociedad","LL",""],["Rodrigo Ribeiro","DEL","FC Augsburg","BL","Portugal"],["Afonso Moreira","DEL","Bayer 04 Leverkusen","BL","Portugal"],["Christian Günter","DEF","Sport-Club Freiburg","BL",""],["Christ Tapé","DEF","Toulouse FC","L1","Côte d’Ivoire"],["Assan Ouédraogo","MED","RB Leipzig","BL",""],["Hamza Koutoune","DEF","OGC Nice","L1","Marruecos"],["Sima Suso","MED","FC Augsburg","BL",""],["Luis Engelns","MED","TSG Hoffenheim","BL",""],["Nathan Tella","DEL","Bayer 04 Leverkusen","BL",""],["Patrick Drewes","POR","Borussia Dortmund","BL",""],["Soufian El-Faouzi","MED","FC Schalke 04","BL",""],["Conrad Harder","DEL","RC Strasbourg Alsace","L1","Dinamarca"],["Dayann Méthalie","DEF","Sunderland AFC","PL","Francia"],["Jacobo Ortega","DEL","RC Strasbourg Alsace","L1",""],["Jaden Philogene","DEL","Ipswich Town FC","PL",""],["Cho","DEL","Hull City AFC","PL",""],["Nosa Obaretin","DEF","FC Lorient","L1",""],["Patrick Wimmer","DEL","TSG Hoffenheim","BL",""],["Anis Ouzenadji","DEF","ESTAC Troyes","L1",""],["Egil Selvik","POR","Stade Brestois 29","L1","Noruega"],["Elías Legendre","DEL","Stade Rennais F.C.","L1",""],["Igor Paixão","DEL","Olympique de Marseille","L1",""],["Iñigo Vicente","DEL","Real Racing Club de Santander","LL",""],["Joaquín Panichelli","DEL","RC Strasbourg Alsace","L1",""],["Luca Netz","DEF","Nottingham Forest FC","PL",""],["Mika Biereth","DEL","AS Monaco","L1",""],["Mohamed Ouédraogo","DEF","Olympique Lyonnais","L1",""],["Georginio Rutter","DEL","Brighton & Hove Albion FC","PL",""],["Giuliano Simeone","DEL","Atlético de Madrid","LL","Argentina"],["Isi Palazón","DEL","Rayo Vallecano","LL",""],["Jonny","DEF","D. Alavés","LL",""],["José María Giménez","DEF","Real Club Deportivo de La Coruña","LL","Uruguay"],["Seny Koumbassa","DEF","Toulouse FC","L1","Francia"],["Simon Moore","POR","Sunderland AFC","PL",""],["Souleymane Sagnan","DEF","RC Lens","L1",""],["Vladimír Coufal","DEF","TSG Hoffenheim","BL","Chequia"],["Bandiougou Fadiga","MED","FC Lorient","L1",""],["Kevin Diks","DEF","Borussia Mönchengladbach","BL","Indonesia"],["Louis Mouton","MED","Angers SCO","L1",""],["Mohammed Amoura","DEL","OGC Nice","L1","Argelia"],["Rassoul Ndiaye","MED","Le Havre AC","L1",""],["Alec Georgen","DEF","FC Lorient","L1",""],["Bradley Locko","DEF","Stade Brestois 29","L1","Francia"],["Evann Guessand","DEL","Crystal Palace FC","PL",""],["Luis Díaz","DEL","FC Bayern München","BL",""],["Sergio Gómez","DEF","Real Sociedad","LL","España"],["Gianluigi Donnarumma","POR","Manchester City FC","PL","Italia"],["Ísak Bergmann Jóhannesson","MED","1. FC Köln","BL","Islandia"],["Janik Bachmann","MED","FC Schalke 04","BL",""],["Johannes Siebeking","POR","FC Schalke 04","BL",""],["Maximilian Eggestein","MED","Sport-Club Freiburg","BL",""],["Nikola Milenković","DEF","Nottingham Forest FC","PL","Serbia"],["Rayan Philippe","DEL","SC Paderborn 07","BL",""],["Yannik Engelhardt","MED","Sport-Club Freiburg","BL",""],["Derrick Köhn","DEF","1. FC Union Berlin","BL",""],["Joey Veerman","MED","Borussia Dortmund","BL","Países Bajos"],["Justin Diehl","DEL","VfB Stuttgart","BL",""],["Otávio","DEF","Eintracht Frankfurt","BL",""],["Paul Okon","MED","1. FC Köln","BL","Australia"],["Shuto Machino","DEL","Borussia Mönchengladbach","BL",""],["Yannik Keitel","MED","FC Augsburg","BL",""],["Bukayo Saka","DEL","Arsenal FC","PL",""],["Eliot Matazo","MED","Hull City AFC","PL",""],["Fabian Schar","DEF","Newcastle United FC","PL",""],["Tammy Abraham","DEL","Aston Villa FC","PL",""],["Melker Ellborg","POR","Sunderland AFC","PL",""],["Michael Keane","DEF","Everton FC","PL",""],["Nicolás Domínguez","MED","Nottingham Forest FC","PL",""],["Shea Lacey","DEL","Manchester United FC","PL","Inglaterra"],["William Osula","DEL","Newcastle United FC","PL","Dinamarca"]];/*EXTRA-END*/
 /*RANK-START*/const RANKS={"LaLiga":["FC Barcelona","Real Madrid","Atlético de Madrid","Real Betis","Real Sociedad","Sevilla FC","Athletic Club","Villarreal CF","Real Club Deportivo de La Coruña","Real Racing Club de Santander","RC Celta","D. Alavés","RCD Espanyol de Barcelona","Rayo Vallecano","Getafe CF","CA Osasuna","Levante UD","Elche CF","Valencia CF","Málaga CF"],"Premier League":["Arsenal FC","Brighton & Hove Albion FC","Manchester City FC","Liverpool FC","Chelsea FC","Everton FC","AFC Bournemouth","Brentford FC","Leeds United FC","Aston Villa FC","Tottenham Hotspur FC","Newcastle United FC","Hull City AFC","Ipswich Town FC","Fulham FC","Nottingham Forest FC","Coventry City FC","Manchester United FC","Sunderland AFC","Crystal Palace FC"],"Bundesliga":["FC Bayern München","Borussia Dortmund","Sport-Club Freiburg","RB Leipzig","Bayer 04 Leverkusen","SV Werder Bremen","SV 07 Elversberg","VfB Stuttgart","TSG Hoffenheim","Eintracht Frankfurt","Hamburger SV","1. FSV Mainz 05","SC Paderborn 07","FC Augsburg","1. FC Köln","1. FC Union Berlin","FC Schalke 04","Borussia Mönchengladbach"],"Ligue 1":["Paris Saint-Germain","LOSC Lille","Paris FC","Olympique de Marseille","Olympique Lyonnais","OGC Nice","AS Monaco","Stade Rennais F.C.","Stade Brestois 29","FC Lorient","RC Lens","Toulouse FC","RC Strasbourg Alsace","AJ Auxerre","Le Mans FC","Angers SCO","ESTAC Troyes","Le Havre AC"]};/*RANK-END*/
 /*DYN-START*/const DYN=`Regular|6|60|57|53|0 73 7 0 100|Stade Rennais F.C.|S|||2026-12-06||||0 90 82 0 90|
-Suplente|4|26|34|36|0 24 23 0 0|Borussia Mönchengladbach|S|||2026-12-05||||0 15 16 0 0|
-Titular|10|51|49|47|13 60 70 35 60|Brentford FC|S|||2026-12-05||||90 88 90 90 90|
-Lesionado|2|32|46|48|0 0 36 29 0|FC Bayern München|S||49|2026-12-04|Thigh Injury|2026-11-27|2027-02-07|- - 14 20 -|Suplente
-Regular|7|47|43|47|48 36 63 41 0|Bayer 04 Leverkusen|S|||2026-12-05||||90 29 74 30 -|
-Suplente|4|40|33|33|0 0 0 60 29|Hamburger SV|H|||2026-12-05||||0 0 - 63 90|
-Suplente|5|43|41|39|36 0 37 67 35|FC Augsburg|S|||2026-12-05||||19 0 17 17 2|
+Suplente|4|23|35|36|0 24 23 0 0|Borussia Mönchengladbach|S|||2026-12-05||||0 15 16 0 0|
+Titular|10|48|47|45|13 60 70 35 60|Brentford FC|S||46|2026-12-05||||90 88 90 90 90|
+Lesionado|2|32|50|48|0 0 0 36 29|FC Bayern München|S|||2026-12-08|Thigh Injury|2026-11-27|2027-02-07|- - - 14 20|Suplente
+Regular|7|47|44|47|48 36 63 41 0|Bayer 04 Leverkusen|S|||2026-12-05||||90 29 74 30 -|
+Suplente|4|44|33|33|0 0 0 60 29|Hamburger SV|H|||2026-12-05||||0 0 - 63 90|
+Suplente|5|44|40|40|36 0 37 67 35|FC Augsburg|S|||2026-12-05||||19 0 17 17 2|
 No juega|0|0|0|0|0 0 0 0 0|Eintracht Frankfurt|H|||2026-12-05||||- - - - -|
-Titular|8|43|49|47|39 34 64 26 0|TSG Hoffenheim|S|||2026-12-05||||67 71 29 61 -|
-No juega|4|45|44|42|0 0 0 0 0|VfB Stuttgart|H||45|2026-12-06||||0 - 0 0 0|
-Suplente|9|43|48|53|0 12 44 42 69|TSG Hoffenheim|S|||2026-12-05||||- 20 61 18 78|
-Lesionado|0|0|0|41|0 0 0 0 0|Manchester United FC|S||36|2026-12-05|ACL Knee Injury|2026-06-28|2027-05-31|- - - - -|No juega
-Suplente|8|37|43|44|33 36 0 37 0|RCD Espanyol de Barcelona|S|||2026-12-04||||20 7 0 12 0|
-Titular|8|49|42|45|45 74 40 44 0|Elche CF|S|||2026-12-06||||73 62 24 90 0|
-Suplente|2|36|38|41|0 34 0 38 0|Elche CF|S|||2026-12-06||||0 14 - 45 0|
-Lesionado|3|39|39|39|0 0 0 0 0|Real Racing Club de Santander|H|||2026-12-05|Hamstring|2026-11-13|2026-12-21|- - - 0 0|No juega
-No juega|3|0|40|39|32 0 0 0 0|FC Schalke 04|S|||2026-12-06||||15 0 0 - -|
-Titular|10|52|55|49|51 43 79 55 44|Olympique de Marseille|S|||2026-12-06||||90 70 90 90 78|
-No juega|3|0|36|37|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05||||- - - - -|
-Titular|8|43|42|43|48 40 64 38 35|CA Osasuna|H|||2026-12-06||||90 90 90 90 90|
-No juega|0|0|40|47|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05||||0 0 0 0 0|
+Regular|8|40|49|46|39 34 64 26 0|TSG Hoffenheim|S|||2026-12-05||||67 71 29 61 -|
+No juega|4|0|44|42|0 0 0 0 0|VfB Stuttgart|H|||2026-12-06||||0 - 0 0 0|
+Suplente|9|42|47|52|0 12 44 42 69|TSG Hoffenheim|S|||2026-12-05||||- 20 61 18 78|
+Lesionado|0|0|0|41|0 0 0 0 0|Manchester United FC|S||35|2026-12-08|ACL Knee Injury|2026-06-28|2027-05-31|- - - - -|No juega
+Suplente|8|35|40|45|33 36 0 37 0|RCD Espanyol de Barcelona|S|||2026-12-04||||20 7 0 12 0|
+Regular|8|51|42|45|45 74 40 44 0|Elche CF|S|||2026-12-06||||73 62 24 90 0|
+Suplente|2|36|37|41|0 34 0 38 0|Elche CF|S|||2026-12-06||||0 14 - 45 0|
+Lesionado|3|0|39|40|0 0 0 0 0|Real Racing Club de Santander|H|||2026-12-05|Hamstring|2026-11-13|2026-12-21|- - - 0 0|No juega
+No juega|3|32|40|39|32 0 0 0 0|FC Schalke 04|S|||2026-12-06||||15 0 0 - -|
+Titular|10|54|56|48|51 43 79 55 44|Olympique de Marseille|S|||2026-12-06||||90 70 90 90 78|
+Lesionado|3|0|35|37|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05|Knee Injury|2026-10-29|2026-12-14|- - - - -|No juega
+Titular|8|45|43|43|48 40 64 38 35|CA Osasuna|H|||2026-12-06||||90 90 90 90 90|
+No juega|0|0|32|47|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05||||0 0 0 0 0|
 Lesionado|5|35|41|40|0 0 0 0 35|Athletic Club|S|||2026-12-06|Hamstring|2026-11-02|2026-12-14|- - - - 6|No juega
-Titular|5|38|40|44|30 42 19 33 60|Valencia CF|H|||2026-12-06||||90 86 83 59 29|
-No juega|0|0|34|42|0 0 0 0 0|Borussia Dortmund|S||40|2026-12-06||||- - 0 - 0|
-Suplente|6|37|44|44|34 0 0 37 0|1. FC Köln|S|||2026-12-05||||6 0 0 6 0|
-Suplente|9|36|42|41|61 0 35 36 36|FC Augsburg|S|||2026-12-05||||2 0 1 3 14|
-Lesionado|0|0|49|50|0 0 0 0 0|SV Werder Bremen|O|||2026-12-05|Groin Injury|2026-09-12|2027-01-11|- - - - -|No juega
-Titular|9|52|39|37|68 55 52 57 35|1. FC Köln|S|||2026-12-05||||84 73 85 84 61|
-No juega|5|62|63|57|0 0 0 0 46|Brighton & Hove Albion FC|S|||2026-12-05||||- - - 0 90|
-No juega|3|35|38|49|0 0 0 33 0|Nottingham Forest FC|S|||2026-12-05||||0 0 - 8 -|
-Titular|9|84|60|58|93 80 61 0 100|Olympique de Marseille|S|||2026-12-06||||90 90 90 - 90|
+Titular|5|37|39|43|30 42 19 33 60|Valencia CF|H|||2026-12-06||||90 86 83 59 29|
+Lesionado|0|0|0|42|0 0 0 0 0|Borussia Dortmund|H|||2026-12-06|Foot Injury|2026-12-03|2027-03-04|- - 0 - 0|No juega
+Suplente|6|35|40|42|34 0 0 37 0|1. FC Köln|S|||2026-12-05||||6 0 0 6 0|
+Suplente|9|42|44|42|61 0 35 36 36|FC Augsburg|S|||2026-12-05||||2 0 1 3 14|
+Lesionado|0|0|47|51|0 0 0 0 0|SV Werder Bremen|O|||2026-12-05|Groin Injury|2026-09-12|2027-01-11|- - - - -|No juega
+Titular|9|53|42|38|68 55 52 57 35|1. FC Köln|S|||2026-12-05||||84 73 85 84 61|
+Lesionado|5|46|61|57|0 0 0 0 46|Brighton & Hove Albion FC|S||58|2026-12-05|Hip Injury|2026-11-28|2026-12-27|- - - 0 90|No juega
+No juega|3|33|38|49|0 0 0 33 0|Nottingham Forest FC|S||48|2026-12-05||||0 0 - 8 -|
+Titular|9|83|64|59|93 80 61 0 100|Olympique de Marseille|S|||2026-12-06||||90 90 90 - 90|
 Lesionado|0|0|48|44|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05|Calf Injury|2026-07-14|2027-01-11|- - - - -|No juega
-Regular|8|55|47|46|36 38 54 0 37|Sport-Club Freiburg|H|||2026-12-05||||18 79 90 0 5|
-Regular|9|46|40|47|84 39 37 72 0|RB Leipzig|S||47|2026-12-05||||90 14 64 20 0|
-Suplente|3|35|50|55|69 0 35 0 0|SV 07 Elversberg|S|||2026-12-06||||67 0 16 - -|
-Lesionado|1|0|53|51|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05|Illness|2026-11-18|2026-12-13|- - - - -|No juega
-Suplente|8|42|40|42|0 0 36 67 31|SC Paderborn 07|S|||2026-12-04||||0 0 12 25 52|
+Regular|8|41|43|45|36 38 54 0 37|Sport-Club Freiburg|H|||2026-12-05||||18 79 90 0 5|
+Regular|9|58|44|48|39 84 39 37 72|RB Leipzig|S|||2026-12-08||||9 90 14 64 20|
+Suplente|3|52|54|55|69 0 35 0 0|SV 07 Elversberg|S|||2026-12-06||||67 0 16 - -|
+Lesionado|1|0|51|51|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05|Illness|2026-11-18|2026-12-13|- - - - -|No juega
+Suplente|8|44|40|42|0 0 36 67 31|SC Paderborn 07|S|||2026-12-04||||0 0 12 25 52|
 No juega|0|0|0|0|0 0 0 0 0|FC Augsburg|S|||2026-12-05||||0 0 0 0 0|
-Súper suplente|4|38|48|46|38 36 0 43 33|SV Werder Bremen|S|||2026-12-05||||28 4 - 67 17|
-Titular|8|43|39|42|32 71 11 47 41|SC Paderborn 07|S|||2026-12-04||||78 76 73 90 68|
-Regular|8|37|38|39|32 36 24 25 55|Real Sociedad|S|||2026-12-05||||28 59 29 76 68|
-Súper suplente|7|51|47|42|57 0 21 0 79|Real Sociedad|S|||2026-12-05||||62 - 61 - 22|
+Súper suplente|4|38|46|46|38 36 0 43 33|SV Werder Bremen|S|||2026-12-05||||28 4 - 67 17|
+Titular|8|40|39|42|32 71 11 47 41|SC Paderborn 07|S|||2026-12-04||||78 76 73 90 68|
+Regular|8|35|38|39|32 36 24 25 55|Real Sociedad|S|||2026-12-05||||28 59 29 76 68|
+Súper suplente|7|52|46|43|57 0 21 0 79|Real Sociedad|S|||2026-12-05||||62 - 61 - 22|
 Lesionado|0|0|0|56|0 0 0 0 0|Rayo Vallecano|H|||2026-12-05|ACL Knee Injury|2026-10-15|2027-05-31|- - - - -|No juega
-Regular|9|42|54|51|0 31 30 44 69|Rayo Vallecano|S|||2026-12-05||||- 73 90 80 61|
-Suplente|4|43|40|38|0 46 0 34 42|Real Sociedad|S|||2026-12-05||||0 59 0 90 4|
-Regular|7|48|44|47|13 42 65 50 0|RCD Espanyol de Barcelona|H|||2026-12-04||||70 28 33 78 0|
-No juega|4|36|37|38|32 0 0 0 0|Levante UD|S|||2026-12-05||||17 0 0 0 0|
-Titular|9|63|63|60|47 77 48 43 48|Athletic Club|S|||2026-12-06||||90 87 90 90 89|
-Titular|9|36|43|41|81 35 65 0 26|RCD Espanyol de Barcelona|S|||2026-12-04||||83 90 90 - 24|
-Suplente|8|36|38|47|0 33 0 34 38|CA Osasuna|S|||2026-12-06||||0 58 0 22 69|
-Titular|8|36|42|49|63 25 43 43 29|Sevilla FC|H|||2026-12-07||||65 61 69 90 90|
-Suplente|8|36|35|41|39 0 37 34 40|Rayo Vallecano|S|||2026-12-05||||5 0 20 1 11|
-Regular|8|56|53|53|35 59 54 45 64|Atlético de Madrid|S||52|2026-12-06||||56 53 70 45 90|
-Regular|10|38|45|51|36 28 37 35 39|Real Club Deportivo de La Coruña|H|||2026-12-05||||9 56 66 45 90|
-Lesionado|6|45|47|46|0 0 36 67 39|Hamburger SV|H|||2026-12-05|Calf Injury|2026-11-23|2026-12-20|- - 19 90 90|Regular
-Titular|10|48|47|48|60 33 36 44 62|RC Celta|S|||2026-12-05||||90 90 90 90 90|
-Súper suplente|4|44|42|43|31 66 0 0 33|Málaga CF|H|||2026-12-07||||70 72 0 0 10|
-No juega|1|0|35|44|0 0 0 0 0|Atlético de Madrid|S||43|2026-12-06||||0 0 0 0 0|
-Titular|9|63|55|47|45 43 75 62 75|Villarreal CF|S||51|2026-12-05||||89 86 90 76 90|
-No juega|0|0|0|0|0 0 0 0 0|Real Betis|H||11|2026-12-06||||0 0 0 0 0|
-Regular|10|50|47|47|40 38 80 37 46|RC Celta|S|||2026-12-05||||17 19 90 14 76|
-Titular|10|55|48|45|32 62 39 40 62|Athletic Club|S|||2026-12-06||||90 90 90 90 90|
-Lesionado|8|63|55|56|0 0 32 81 57|Sunderland AFC|S|||2026-12-06|Muscle Injury|2026-11-30|2026-12-14|- - 69 65 90|Regular
-Titular|10|53|55|55|43 24 44 89 60|Leeds United FC|S|||2026-12-05||||76 45 90 90 90|
-Lesionado|0|0|0|46|0 0 0 0 0|Brighton & Hove Albion FC|S|||2026-12-05|Hamstring|2026-05-10|2026-12-14|- - - - -|No juega
-No juega|0|0|47|48|0 0 0 0 0|Aston Villa FC|S||44|2026-12-05||||- - - - -|
-Sancionado|9|42|46|46|66 35 48 43 44|Brighton & Hove Albion FC|S|||2026-12-05||||90 90 90 45 89|Regular
-No juega|0|0|0|65|0 0 0 0 0|Nottingham Forest FC|S|||2026-12-05||||- 0 - - -|
-No juega|4|35|47|52|0 0 0 35 0|Newcastle United FC|S|||2026-12-06||||0 0 0 1 0|
-No juega|2|0|43|45|0 0 0 0 0|Crystal Palace FC|S|||2026-12-05||||0 0 0 0 0|
-Titular|10|52|51|54|42 93 44 40 49|Fulham FC|S|||2026-12-06||||90 90 90 90 90|
-Titular|9|55|47|49|26 43 38 76 0|Brentford FC|S|||2026-12-05||||67 79 87 81 0|
-Suplente|10|46|43|47|39 39 34 68 30|Brentford FC|S|||2026-12-05||||10 11 20 16 5|
-Lesionado|4|0|51|51|0 0 0 0 0|Chelsea FC|S|||2026-12-05|Hamstring|2026-10-29|2026-12-31|- - - - -|No juega
-Titular|9|59|49|48|33 39 51 84 62|Leeds United FC|S|||2026-12-05||||45 70 70 73 13|
-Suplente|5|35|42|41|0 31 0 0 36|AFC Bournemouth|S|||2026-12-05||||- 11 - - 1|
-Regular|10|37|42|44|86 34 51 35 16|Manchester United FC|H||45|2026-12-05||||90 15 90 26 90|
-Titular|10|42|43|50|37 70 60 32 35|Coventry City FC|S|||2026-12-05||||90 90 90 90 90|
-No juega|2|0|39|45|0 0 0 0 0|Sunderland AFC|S|||2026-12-06||||- - - - -|
-No juega|3|46|47|45|0 0 0 0 44|Leeds United FC|S|||2026-12-05||||0 0 - - 90|
-Titular|8|55|56|48|53 46 0 42 0|Stade Rennais F.C.|S|||2026-12-06||||90 90 0 90 0|
-Titular|10|63|62|60|31 58 51 74 83|Atlético de Madrid|S||57|2026-12-06||||90 90 90 90 90|
+Regular|9|43|52|51|0 31 30 44 69|Rayo Vallecano|S|||2026-12-05||||- 73 90 80 61|
+Suplente|4|41|40|39|0 46 0 34 42|Real Sociedad|S|||2026-12-05||||0 59 0 90 4|
+Regular|7|43|41|46|13 42 65 50 0|RCD Espanyol de Barcelona|H|||2026-12-04||||70 28 33 78 0|
+No juega|4|32|36|38|32 0 0 0 0|Levante UD|S|||2026-12-05||||17 0 0 0 0|
+Titular|9|52|60|59|47 77 48 43 48|Athletic Club|S|||2026-12-06||||90 87 90 90 89|
+Titular|9|47|43|42|81 35 65 0 26|RCD Espanyol de Barcelona|S|||2026-12-04||||83 90 90 - 24|
+Suplente|8|35|36|47|0 33 0 34 38|CA Osasuna|S|||2026-12-06||||0 58 0 22 69|
+Titular|8|40|44|49|60 25 43 43 29|Sevilla FC|H|||2026-12-07||||65 61 69 90 90|
+Suplente|8|38|35|41|39 0 37 34 40|Rayo Vallecano|S|||2026-12-05||||5 0 20 1 11|
+Regular|8|51|52|52|35 59 54 45 64|Atlético de Madrid|S|||2026-12-06||||56 53 70 45 90|
+Regular|10|35|45|51|36 28 37 35 39|Real Club Deportivo de La Coruña|H|||2026-12-05||||9 56 66 45 90|
+Lesionado|6|47|52|45|0 0 36 67 39|Hamburger SV|H|||2026-12-05|Calf Injury|2026-11-23|2027-01-11|- - 19 90 90|Regular
+Titular|10|47|49|48|60 33 36 44 62|RC Celta|S|||2026-12-05||||90 90 90 90 90|
+Súper suplente|4|43|40|43|31 66 0 0 33|Málaga CF|H|||2026-12-07||||70 72 0 0 10|
+No juega|1|0|35|45|0 0 0 0 0|Atlético de Madrid|S|||2026-12-06||||0 0 0 0 0|
+Titular|10|60|53|47|39 45 43 75 62|Villarreal CF|S|||2026-12-08||||17 89 86 90 76|
+No juega|0|0|0|0|0 0 0 0 0|Real Betis|H|||2026-12-06||||0 0 0 0 0|
+Regular|10|48|47|48|40 38 80 37 46|RC Celta|S|||2026-12-05||||17 19 90 14 76|
+Titular|10|47|47|45|32 62 39 40 62|Athletic Club|S|||2026-12-06||||90 90 90 90 90|
+Lesionado|8|57|56|56|0 0 32 81 57|Sunderland AFC|S||54|2026-12-06|Muscle Injury|2026-11-30|2026-12-14|- - 69 65 90|Regular
+Titular|10|52|54|55|43 24 44 89 60|Leeds United FC|S||52|2026-12-05||||76 45 90 90 90|
+Lesionado|0|0|0|46|0 0 0 0 0|Brighton & Hove Albion FC|S||38|2026-12-05|Hamstring|2026-05-10|2026-12-27|- - - - -|No juega
+Lesionado|0|0|35|46|0 0 0 0 0|Aston Villa FC|S||48|2026-12-08|Hamstring|2026-10-11|2026-12-14|- - - - -|No juega
+Sancionado|9|47|48|47|66 35 48 43 44|Brighton & Hove Albion FC|S||48|2026-12-05||||90 90 90 45 89|Titular
+No juega|0|0|0|65|0 0 0 0 0|Nottingham Forest FC|S||54|2026-12-05||||- 0 - - -|
+No juega|4|35|46|52|0 0 0 35 0|Newcastle United FC|S|||2026-12-06||||0 0 0 1 0|
+No juega|2|0|44|45|0 0 0 0 0|Crystal Palace FC|S||49|2026-12-05||||0 0 0 0 0|
+Sancionado|10|53|50|54|42 93 44 40 49|Fulham FC|S||52|2026-12-06||||90 90 90 90 90|Regular
+Regular|9|46|47|48|26 43 38 76 0|Brentford FC|S||48|2026-12-05||||67 79 87 81 0|
+Suplente|10|42|43|46|39 39 34 68 30|Brentford FC|S||46|2026-12-05||||10 11 20 16 5|
+Lesionado|4|0|52|51|0 0 0 0 0|Chelsea FC|S||49|2026-12-05|Hamstring|2026-10-29|2026-12-31|- - - - -|No juega
+Lesionado|9|54|47|48|33 39 51 84 62|Leeds United FC|S||46|2026-12-05|Calf Injury|2026-12-06|2026-12-13|45 70 70 73 13|Titular
+Suplente|5|33|43|41|0 31 0 0 36|AFC Bournemouth|S||40|2026-12-05||||- 11 - - 1|
+Regular|10|44|45|45|29 86 34 51 35|Manchester United FC|H||47|2026-12-08||||37 90 15 90 26|
+Titular|10|47|42|49|37 70 60 32 35|Coventry City FC|S||47|2026-12-05||||90 90 90 90 90|
+Lesionado|2|0|39|46|0 0 0 0 0|Sunderland AFC|S||45|2026-12-06|Hamstring|2026-10-30|2026-12-14|- - - - -|No juega
+No juega|3|44|47|45|0 0 0 0 44|Leeds United FC|S||44|2026-12-05||||0 0 - - 90|
+Regular|8|47|54|49|53 46 0 42 0|Stade Rennais F.C.|S|||2026-12-06||||90 90 0 90 0|
+Titular|10|60|61|58|31 58 51 74 83|Atlético de Madrid|S|||2026-12-06||||90 90 90 90 90|
 No juega|0|0|0|34|0 0 0 0 0|AS Monaco|H|||2026-12-05||||- - - - -|
 No juega|0|0|0|41|0 0 0 0 0|Le Havre AC|S|||2026-12-05||||- - - - -|
-Regular|9|54|49|49|63 67 0 44 37|Brighton & Hove Albion FC|S|||2026-12-05||||90 90 - 45 89|
-Titular|10|41|47|53|44 42 23 44 61|Fulham FC|S|||2026-12-06||||90 90 90 90 90|
+Regular|9|53|51|50|63 67 0 44 37|Brighton & Hove Albion FC|S||52|2026-12-05||||90 90 - 45 89|
+Titular|10|43|47|53|44 42 23 44 61|Fulham FC|S||51|2026-12-06||||90 90 90 90 90|
 ?
-Titular|8|46|52|51|57 39 60 43 0|Nottingham Forest FC|S|||2026-12-05||||90 90 84 45 -|
-Lesionado|6|31|37|39|0 0 0 0 25|Brentford FC|S|||2026-12-05|Hamstring|2026-11-17|2026-12-13|- - - - 37|No juega
-Regular|8|42|43|44|33 42 33 65 35|Brighton & Hove Albion FC|H|||2026-12-05||||11 63 23 90 23|
-Titular|9|62|65|54|43 26 77 0 61|AFC Bournemouth|S|||2026-12-05||||90 79 85 0 90|
-Titular|10|50|49|48|26 33 72 41 31|Ipswich Town FC|S|||2026-12-05||||64 90 90 90 90|
-Regular|10|45|51|48|51 35 41 61 42|Brighton & Hove Albion FC|S|||2026-12-05||||90 10 90 45 67|
+Titular|8|54|52|51|57 39 60 43 0|Nottingham Forest FC|S||50|2026-12-05||||90 90 84 45 -|
+Lesionado|6|25|37|39|0 0 0 0 25|Brentford FC|S||41|2026-12-05|Hamstring|2026-11-17|2026-12-27|- - - - 37|No juega
+Regular|8|41|42|44|33 42 33 65 35|Brighton & Hove Albion FC|H||45|2026-12-05||||11 63 23 90 23|
+Regular|9|52|63|54|43 26 77 0 61|AFC Bournemouth|S||52|2026-12-05||||90 79 85 0 90|
+Titular|10|41|47|48|26 33 72 41 31|Ipswich Town FC|S|||2026-12-05||||64 90 90 90 90|
+Regular|10|46|48|48|51 35 41 61 42|Brighton & Hove Albion FC|S||48|2026-12-05||||90 10 90 45 67|
 No juega|0|0|0|0|0 0 0 0 0|AJ Auxerre|S|||2026-12-05||||- - - - -|
-No juega|1|0|49|42|0 0 0 0 0|Ipswich Town FC|H|||2026-12-05||||- - - - -|
-Suplente|5|35|47|46|46 35 0 0 0|Brighton & Hove Albion FC|S|||2026-12-05||||22 20 0 - -|
-Suplente|5|37|38|41|0 62 0 36 26|Leeds United FC|S|||2026-12-05||||0 90 0 4 45|
-Súper suplente|9|45|38|39|34 34 54 46 0|CA Osasuna|H|||2026-12-06||||45 19 14 90 0|
-Titular|10|69|59|53|62 47 83 69 79|Brentford FC|S|||2026-12-05||||90 90 90 90 90|
-No juega|1|32|34|35|0 0 32 0 0|Sunderland AFC|S|||2026-12-06||||0 0 8 - -|
+No juega|1|0|49|43|0 0 0 0 0|Ipswich Town FC|H|||2026-12-05||||- - - - -|
+Suplente|5|41|47|46|46 35 0 0 0|Brighton & Hove Albion FC|S||49|2026-12-05||||22 20 0 - -|
+Suplente|5|41|36|42|0 62 0 36 26|Leeds United FC|S||40|2026-12-05||||0 90 0 4 45|
+Súper suplente|9|42|38|38|34 34 54 46 0|CA Osasuna|H|||2026-12-06||||45 19 14 90 0|
+Titular|10|68|58|54|62 47 83 69 79|Brentford FC|S||54|2026-12-05||||90 90 90 90 90|
+No juega|1|32|34|35|0 0 32 0 0|Sunderland AFC|S||37|2026-12-06||||0 0 8 - -|
 No juega|1|48|33|41|0 0 0 48 0|FC Schalke 04|S|||2026-12-06||||0 0 0 38 0|
-Titular|10|54|55|47|56 44 81 50 42|Brentford FC|H|||2026-12-05||||90 90 90 90 90|
-Regular|8|38|48|51|24 34 0 45 33|Crystal Palace FC|S|||2026-12-05||||90 90 0 79 17|
-Titular|7|30|38|40|24 50 11 22 33|Getafe CF|S|||2026-12-06||||90 90 14 90 81|
-Lesionado|9|46|41|45|0 63 36 52 70|RC Lens|S||45|2026-12-05|Illness|2026-12-04||- 90 90 90 90|Regular
-No juega|0|0|34|36|0 0 0 0 0|AFC Bournemouth|S|||2026-12-05||||- - - - -|
-No juega|0|0|0|40|0 0 0 0 0|Fulham FC|S|||2026-12-06||||- - - - -|
-Titular|9|58|45|42|49 46 56 62 75|Nottingham Forest FC|S|||2026-12-05||||90 90 90 90 90|
-No juega|3|35|38|46|0 0 0 0 0|Leeds United FC|S|||2026-12-05||||- 0 - - -|
-Súper suplente|10|45|41|44|40 41 36 48 40|Aston Villa FC|S||41|2026-12-05||||30 16 12 24 73|
-No juega|4|0|37|49|42 0 0 0 0|Nottingham Forest FC|S|||2026-12-05||||11 0 0 - 0|
-Regular|9|38|40|41|39 40 35 42 0|Sunderland AFC|S|||2026-12-06||||90 90 21 90 0|
-Lesionado|8|44|48|49|0 0 65 36 28|Nottingham Forest FC|S|||2026-12-05|Hamstring|2026-12-02|2026-12-28|- - 89 72 65|Regular
-Regular|10|50|52|51|34 53 30 65 31|Arsenal FC|S||50|2026-12-06||||29 85 32 87 1|
-No juega|0|0|47|39|0 0 0 0 0|Hull City AFC|H|||2026-12-05||||- - - - -|
-No juega|2|35|42|41|0 0 0 0 35|Coventry City FC|S|||2026-12-05||||0 - - 0 4|
-Titular|9|62|58|54|100 47 96 53 66|Chelsea FC|S|||2026-12-05||||90 90 90 22 90|
+Titular|10|54|55|48|56 44 81 50 42|Brentford FC|H||50|2026-12-05||||90 90 90 90 90|
+Regular|8|34|46|50|24 34 0 45 33|Crystal Palace FC|S||51|2026-12-05||||90 90 0 79 17|
+Regular|7|28|36|39|24 50 11 22 33|Getafe CF|S|||2026-12-06||||90 90 14 90 81|
+Titular|9|55|41|46|0 63 36 52 70|RC Lens|S|||2026-12-05||||- 90 90 90 90|
+No juega|0|0|34|36|0 0 0 0 0|AFC Bournemouth|S||36|2026-12-05||||- - - - -|
+No juega|0|0|0|40|0 0 0 0 0|Fulham FC|S||34|2026-12-06||||- - - - -|
+Titular|9|58|45|43|49 46 56 62 75|Nottingham Forest FC|S||45|2026-12-05||||90 90 90 90 90|
+No juega|3|0|38|46|0 0 0 0 0|Leeds United FC|S||43|2026-12-05||||- 0 - - -|
+Súper suplente|10|41|40|43|86 40 41 36 48|Aston Villa FC|S||44|2026-12-08||||79 30 16 12 24|
+No juega|4|42|38|49|42 0 0 0 0|Nottingham Forest FC|S||46|2026-12-05||||11 0 0 - 0|
+Regular|9|39|40|41|39 40 35 42 0|Sunderland AFC|S||42|2026-12-06||||90 90 21 90 0|
+Lesionado|8|43|48|49|0 0 65 36 28|Nottingham Forest FC|S||48|2026-12-05|Hamstring|2026-12-02|2026-12-28|- - 89 72 65|Regular
+Regular|10|42|50|51|34 53 30 65 31|Arsenal FC|S||50|2026-12-06||||29 85 32 87 1|
+No juega|0|0|52|39|0 0 0 0 0|Hull City AFC|H|||2026-12-05||||- - - - -|
+No juega|2|35|43|41|0 0 0 0 35|Coventry City FC|S||42|2026-12-05||||0 - - 0 4|
+Titular|9|72|62|54|100 47 96 53 66|Chelsea FC|S||52|2026-12-05||||90 90 90 22 90|
 Lesionado|0|0|35|35|0 0 0 0 0|Tottenham Hotspur FC|H|||2026-12-06|Ankle Injury|2026-09-07|2026-12-15|- - - - -|No juega
-Sancionado|6|37|41|47|0 0 19 23 44|Sunderland AFC|S|||2026-12-06||||- - 12 45 90|Suplente
-Súper suplente|8|43|42|45|32 35 65 39 47|Paris FC|S|||2026-12-05||||16 17 90 17 17|
-Lesionado|1|0|30|39|0 0 0 0 0|Borussia Dortmund|S||39|2026-12-06|Knee Injury|2026-11-17|2027-02-07|- - - - 0|No juega
-No juega|0|0|33|33|0 0 0 0 0|RC Celta|H|||2026-12-05||||0 0 0 0 0|
-No juega|4|40|41|41|0 0 0 0 0|D. Alavés|S|||2026-12-04||||0 0 0 0 0|
-Regular|6|59|61|55|37 80 68 43 46|FC Barcelona|H||55|2026-12-05||||18 80 57 45 22|
-Regular|8|45|53|54|89 54 0 36 46|Real Betis|S||50|2026-12-06||||70 79 0 90 69|
-Regular|8|38|39|41|71 30 42 40 37|FC Barcelona|S||42|2026-12-05||||56 10 33 86 1|
-Regular|7|49|50|45|42 39 39 52 71|Atlético de Madrid|H||46|2026-12-06||||56 37 20 90 45|
-Titular|10|47|45|46|28 27 83 33 60|Levante UD|S|||2026-12-05||||81 88 90 90 71|
-No juega|4|32|33|33|0 34 0 0 0|Levante UD|S|||2026-12-05||||0 2 0 0 0|
-Regular|8|41|41|41|85 32 45 39 44|Sevilla FC|H|||2026-12-07||||25 10 31 31 90|
+Sancionado|6|29|42|48|0 0 19 23 44|Sunderland AFC|S||49|2026-12-06||||- - 12 45 90|Suplente
+Súper suplente|8|44|39|44|32 35 65 39 47|Paris FC|S|||2026-12-05||||16 17 90 17 17|
+Lesionado|1|0|30|39|0 0 0 0 0|Borussia Dortmund|S|||2026-12-06|Knee Injury|2026-11-17|2027-02-07|- - - - 0|No juega
+No juega|0|0|28|33|0 0 0 0 0|RC Celta|H|||2026-12-05||||0 0 0 0 0|
+No juega|4|0|41|41|0 0 0 0 0|D. Alavés|S|||2026-12-04||||0 0 0 0 0|
+Regular|6|55|59|55|77 37 80 68 43|FC Barcelona|H|||2026-12-08||||89 18 80 57 45|
+Regular|8|56|54|55|89 54 0 36 46|Real Betis|S|||2026-12-06||||70 79 0 90 69|
+Regular|8|44|41|42|37 71 30 42 40|FC Barcelona|S|||2026-12-08||||1 56 10 33 86|
+Regular|7|48|51|45|42 39 39 52 71|Atlético de Madrid|H|||2026-12-06||||56 37 20 90 45|
+Titular|10|46|44|46|28 27 83 33 60|Levante UD|S|||2026-12-05||||81 88 90 90 71|
+No juega|4|34|33|33|0 34 0 0 0|Levante UD|S|||2026-12-05||||0 2 0 0 0|
+Regular|8|49|45|42|85 32 45 39 44|Sevilla FC|H|||2026-12-07||||25 10 31 31 90|
 Suplente|2|36|36|36|0 0 39 32 0|Málaga CF|S|||2026-12-07||||- - 45 90 0|
-Suplente|4|39|49|51|0 36 0 0 42|Real Madrid|H||48|2026-12-06||||0 8 0 0 57|
-Titular|5|48|55|56|60 56 47 0 49|FC Barcelona|S||54|2026-12-05||||80 90 65 0 84|
-Titular|4|58|47|45|75 41 60 0 74|CA Osasuna|H|||2026-12-06||||90 90 90 0 90|
-Lesionado|5|42|38|41|0 0 0 0 24|Real Racing Club de Santander|E|||2026-12-05|ACL Knee Injury|2026-11-02|2027-05-31|- - - - 29|No juega
-Lesionado|9|39|47|55|0 41 33 38 25|AJ Auxerre|S|||2026-12-05|Hip Injury|2026-11-30||- 59 18 16 63|Suplente
-Titular|10|69|54|46|87 66 48 96 64|Sevilla FC|H|||2026-12-07||||90 90 90 90 87|
-Suplente|6|44|45|52|0 0 55 40 0|Atlético de Madrid|S||50|2026-12-06||||0 0 56 22 0|
+Suplente|4|39|41|50|0 36 0 0 42|Real Madrid|H|||2026-12-06||||0 8 0 0 57|
+Titular|6|53|56|56|51 60 56 47 0|FC Barcelona|S|||2026-12-08||||90 80 90 65 0|
+Titular|4|63|51|46|75 41 60 0 74|CA Osasuna|H|||2026-12-06||||90 90 90 0 90|
+Lesionado|5|24|37|42|0 0 0 0 24|Real Racing Club de Santander|E|||2026-12-05|ACL Knee Injury|2026-11-02|2027-05-31|- - - - 29|No juega
+Lesionado|9|34|47|53|0 41 33 38 25|AJ Auxerre|S|||2026-12-05|Hip Injury|2026-11-30||- 59 18 16 63|Suplente
+Titular|10|72|57|47|88 66 48 96 64|Sevilla FC|H|||2026-12-07||||90 90 90 90 87|
+Suplente|6|47|46|51|0 0 55 40 0|Atlético de Madrid|S|||2026-12-06||||0 0 56 22 0|
 No juega|1|0|45|45|0 0 0 0 0|CA Osasuna|S|||2026-12-06||||- - - 0 0|
 ?
-Regular|10|40|40|51|23 43 34 40 47|Crystal Palace FC|S|||2026-12-05||||13 90 19 11 73|
-Regular|8|39|39|39|0 43 41 39 42|Hull City AFC|H|||2026-12-05||||- 45 90 67 90|
-Titular|6|54|48|52|44 43 60 40 75|Hull City AFC|H|||2026-12-05||||71 90 77 45 90|
-Suplente|4|43|43|39|0 0 0 42 44|Real Racing Club de Santander|S|||2026-12-05||||0 0 0 8 30|
-Titular|9|44|42|42|81 41 0 38 64|Valencia CF|S|||2026-12-06||||84 32 - 90 88|
-Suplente|5|40|41|41|0 34 46 0 0|Sevilla FC|H|||2026-12-07||||- 61 59 0 0|
-Suplente|7|48|41|42|0 41 0 67 0|D. Alavés|H|||2026-12-04||||0 26 0 90 0|
-Suplente|4|33|32|40|31 35 0 32 0|Sevilla FC|S|||2026-12-07||||6 1 0 74 0|
+Regular|10|37|38|50|23 43 34 40 47|Crystal Palace FC|S||48|2026-12-05||||13 90 19 11 73|
+Regular|8|41|40|39|0 43 41 39 42|Hull City AFC|H|||2026-12-05||||- 45 90 67 90|
+Titular|6|52|48|52|44 43 60 40 75|Hull City AFC|H|||2026-12-05||||71 90 77 45 90|
+Suplente|4|43|39|39|0 0 0 42 44|Real Racing Club de Santander|S|||2026-12-05||||0 0 0 8 30|
+Titular|9|56|45|43|81 41 0 38 64|Valencia CF|S|||2026-12-06||||84 32 - 90 88|
+Lesionado|5|40|39|41|0 34 46 0 0|Sevilla FC|H|||2026-12-07|Calf Injury|2026-12-06||- 61 59 0 0|Suplente
+Suplente|7|54|44|42|0 41 0 67 0|D. Alavés|H|||2026-12-04||||0 26 0 90 0|
+Suplente|4|33|30|40|31 35 0 32 0|Sevilla FC|S|||2026-12-07||||6 1 0 74 0|
 Suplente|3|38|34|32|0 0 42 0 35|Valencia CF|H|||2026-12-06||||0 0 17 0 2|
-No juega|2|0|48|47|34 0 0 0 0|Real Racing Club de Santander|H|||2026-12-05||||1 0 0 0 0|
-No juega|1|0|34|33|0 0 0 0 0|Valencia CF|S|||2026-12-06||||- - - - -|
-Titular|10|41|40|46|83 42 60 36 33|Valencia CF|S|||2026-12-06||||90 90 83 82 88|
-Lesionado|0|0|36|44|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05|Knee Injury|2026-10-18|2027-01-10|- - - - -|No juega
-Lesionado|3|0|45|45|0 0 0 0 0|Hamburger SV|S|||2026-12-05|ACL Knee Injury|2026-10-11|2027-05-23|- - - - -|No juega
+No juega|2|34|34|45|34 0 0 0 0|Real Racing Club de Santander|H|||2026-12-05||||1 0 0 0 0|
+No juega|1|0|34|31|0 0 0 0 0|Valencia CF|S|||2026-12-06||||- - - - -|
+Titular|10|51|43|47|83 42 60 36 33|Valencia CF|S|||2026-12-06||||90 90 83 82 88|
+Lesionado|0|0|36|45|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05|Knee Injury|2026-10-18|2027-01-10|- - - - -|No juega
+Lesionado|3|0|46|45|0 0 0 0 0|Hamburger SV|S|||2026-12-05|ACL Knee Injury|2026-10-11|2027-05-23|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Bayer 04 Leverkusen|H|||2026-12-05||||- - 0 - -|
-Titular|10|48|51|46|52 45 32 60 67|RB Leipzig|S||49|2026-12-05||||90 90 27 70 65|
-Regular|9|40|47|50|89 0 43 35 31|Sport-Club Freiburg|S|||2026-12-05||||87 0 76 9 22|
-Regular|8|51|53|50|0 45 40 36 80|FC Augsburg|S|||2026-12-05||||0 33 26 45 83|
-Súper suplente|4|31|37|43|46 34 27 32 0|Bayer 04 Leverkusen|H|||2026-12-05||||56 2 28 23 -|
-No juega|3|55|36|36|37 0 0 0 0|TSG Hoffenheim|S|||2026-12-05||||23 0 0 0 0|
-Lesionado|7|49|50|49|0 0 47 51 60|TSG Hoffenheim|S|||2026-12-05|Abdominal Injury|2026-11-27|2026-12-14|- - 32 90 90|Regular
-Súper suplente|4|49|40|43|32 0 65 0 33|FC Bayern München|S||47|2026-12-04||||5 0 76 0 4|
-Titular|10|50|45|42|49 22 49 83 47|TSG Hoffenheim|S|||2026-12-05||||90 90 90 90 90|
-Regular|7|40|46|56|40 37 0 58 39|Borussia Dortmund|S||51|2026-12-06||||90 20 0 90 23|
-Titular|10|40|43|44|55 34 38 46 39|FC Augsburg|S|||2026-12-05||||90 90 90 90 90|
-Suplente|9|37|42|41|0 32 30 29 60|1. FC Union Berlin|S|||2026-12-05||||0 7 17 45 61|
-Suplente|8|33|36|39|0 28 32 0 36|1. FC Union Berlin|S|||2026-12-05||||0 14 17 - 29|
-Súper suplente|8|38|46|52|60 39 39 0 0|Hamburger SV|H|||2026-12-05||||89 26 18 - -|
-Suplente|4|36|43|40|0 0 29 43 0|VfB Stuttgart|S||44|2026-12-06||||0 0 63 10 -|
-Suplente|7|36|39|36|34 37 35 38 37|SV 07 Elversberg|S|||2026-12-06||||3 1 1 12 2|
-Regular|7|56|47|49|0 36 64 86 0|RB Leipzig|S||51|2026-12-05||||0 5 90 90 0|
-Titular|9|58|47|45|73 79 86 52 35|Eintracht Frankfurt|S|||2026-12-05||||90 90 83 45 45|
-Regular|9|55|48|47|0 31 56 58 32|Borussia Dortmund|H||46|2026-12-06||||- 90 90 90 19|
-Lesionado|0|0|47|46|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05|Ankle Injury|2026-08-30|2027-01-10|- - - - -|No juega
-Regular|5|39|50|50|23 33 0 0 0|1. FC Union Berlin|S|||2026-12-05||||90 90 0 0 0|
+Titular|10|51|51|46|53 52 45 32 60|RB Leipzig|S|||2026-12-08||||67 90 90 27 70|
+Regular|9|50|50|51|89 0 43 35 31|Sport-Club Freiburg|S|||2026-12-05||||87 0 76 9 22|
+Regular|8|50|54|51|0 45 40 36 80|FC Augsburg|S|||2026-12-05||||0 33 26 45 83|
+Súper suplente|4|35|38|43|46 34 27 32 0|Bayer 04 Leverkusen|H|||2026-12-05||||56 2 28 23 -|
+No juega|3|37|36|36|37 0 0 0 0|TSG Hoffenheim|S|||2026-12-05||||23 0 0 0 0|
+Lesionado|7|53|50|49|0 0 47 51 60|TSG Hoffenheim|S|||2026-12-05|Abdominal Injury|2026-11-27|2026-12-14|- - 32 90 90|Regular
+Súper suplente|5|43|39|44|61 32 0 65 0|FC Bayern München|S|||2026-12-08||||45 5 0 76 0|
+Titular|10|50|46|43|49 22 49 83 47|TSG Hoffenheim|S|||2026-12-05||||90 90 90 90 90|
+Regular|7|44|46|55|40 37 0 58 39|Borussia Dortmund|S|||2026-12-06||||90 20 0 90 23|
+Titular|10|42|44|44|55 34 38 46 39|FC Augsburg|S|||2026-12-05||||90 90 90 90 90|
+Suplente|9|38|42|41|0 32 30 29 60|1. FC Union Berlin|S|||2026-12-05||||0 7 17 45 61|
+Suplente|8|32|36|38|0 28 32 0 36|1. FC Union Berlin|S|||2026-12-05||||0 14 17 - 29|
+Súper suplente|8|46|45|51|60 39 39 0 0|Hamburger SV|H|||2026-12-05||||89 26 18 - -|
+Suplente|4|36|43|39|0 0 29 43 0|VfB Stuttgart|S|||2026-12-06||||0 0 63 10 -|
+Suplente|7|36|38|36|34 37 35 38 37|SV 07 Elversberg|S|||2026-12-06||||3 1 1 12 2|
+Regular|8|62|47|49|75 0 36 64 86|RB Leipzig|S|||2026-12-08||||87 0 5 90 90|
+Titular|9|65|50|46|73 79 86 52 35|Eintracht Frankfurt|S|||2026-12-05||||90 90 83 45 45|
+Lesionado|9|44|48|46|0 31 56 58 32|Borussia Dortmund|H|||2026-12-06|Hip Injury|2026-12-05||- 90 90 90 19|Regular
+Lesionado|0|0|44|46|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05|Ankle Injury|2026-08-30|2027-01-10|- - - - -|No juega
+Regular|5|28|46|49|23 33 0 0 0|1. FC Union Berlin|S|||2026-12-05||||90 90 0 0 0|
 Suplente|2|38|40|41|0 0 36 0 40|Borussia Mönchengladbach|S|||2026-12-05||||0 0 5 - 13|
-Regular|6|50|47|46|42 84 31 35 0|Borussia Mönchengladbach|H|||2026-12-05||||86 84 16 9 -|
-Titular|10|53|59|56|35 40 76 29 69|SV Werder Bremen|S|||2026-12-05||||90 90 90 90 90|
-Lesionado|0|0|0|36|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05|ACL Knee Injury|2026-03-26|2027-01-11|- - - - -|No juega
-Suplente|4|35|43|47|36 35 0 0 0|1. FC Köln|S|||2026-12-05||||23 17 0 - -|
-Suplente|4|35|43|40|65 33 0 0 33|Olympique Lyonnais|H|||2026-12-06||||45 17 0 0 11|
-No juega|2|66|72|65|0 0 0 0 64|Brentford FC|S|||2026-12-05||||0 0 0 0 90|
-Titular|9|54|56|49|45 47 43 0 76|Bayer 04 Leverkusen|S|||2026-12-05||||90 88 62 0 88|
-Suplente|5|36|37|43|30 40 0 0 0|Eintracht Frankfurt|H|||2026-12-05||||16 12 0 - 0|
-No juega|1|0|46|45|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06||||0 0 0 0 0|
-Titular|8|71|67|59|3 77 68 40 97|AFC Bournemouth|H|||2026-12-05||||90 90 90 90 90|
-Titular|6|42|39|47|47 24 66 44 37|FC Schalke 04|S|||2026-12-06||||81 90 90 76 33|
-No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S||12|2026-12-05||||- - - - -|
-Titular|7|30|32|40|46 22 24 34 26|1. FSV Mainz 05|S|||2026-12-05||||89 78 22 69 27|
-Titular|7|61|48|50|69 54 29 0 0|Hamburger SV|S|||2026-12-05||||90 90 90 0 -|
+Regular|6|48|47|46|42 84 31 35 0|Borussia Mönchengladbach|H|||2026-12-05||||86 84 16 9 -|
+Titular|10|50|56|55|35 40 76 29 69|SV Werder Bremen|S|||2026-12-05||||90 90 90 90 90|
+Lesionado|0|0|0|37|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05|ACL Knee Injury|2026-03-26|2027-01-11|- - - - -|No juega
+Suplente|4|35|42|47|36 35 0 0 0|1. FC Köln|S|||2026-12-05||||23 17 0 - -|
+Suplente|4|44|47|41|65 33 0 0 33|Olympique Lyonnais|H|||2026-12-06||||45 17 0 0 11|
+No juega|2|64|72|65|0 0 0 0 64|Brentford FC|S||64|2026-12-05||||0 0 0 0 90|
+Regular|9|53|53|49|45 47 43 0 76|Bayer 04 Leverkusen|S|||2026-12-05||||90 88 62 0 88|
+Suplente|5|35|36|42|30 40 0 0 0|Eintracht Frankfurt|H|||2026-12-05||||16 12 0 - 0|
+No juega|1|0|46|44|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06||||0 0 0 0 0|
+Titular|8|57|62|58|3 77 68 40 97|AFC Bournemouth|H||55|2026-12-05||||90 90 90 90 90|
+Titular|6|43|40|47|47 24 66 44 37|FC Schalke 04|S|||2026-12-06||||81 90 90 76 33|
+No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S|||2026-12-08||||- - - - -|
+Titular|7|30|35|40|46 22 24 34 26|1. FSV Mainz 05|S|||2026-12-05||||89 78 22 69 27|
+Titular|7|63|51|51|69 54 29 0 0|Hamburger SV|S|||2026-12-05||||90 90 90 0 -|
 No juega|1|0|30|30|0 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05||||- - - - -|
-Titular|6|61|59|61|29 0 64 80 38|Bayer 04 Leverkusen|S|||2026-12-05||||81 0 90 90 2|
-No juega|1|28|33|33|0 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05||||- - 0 0 0|
-Regular|3|32|51|40|43 0 0 0 32|RB Leipzig|S||46|2026-12-05||||90 0 0 0 90|
-Titular|10|39|46|44|54 36 33 60 33|Getafe CF|S|||2026-12-06||||90 90 27 85 81|
-Regular|5|53|61|53|35 52 46 77 38|FC Barcelona|H||53|2026-12-05||||90 86 25 90 6|
-Lesionado|0|0|30|40|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05|Calf Injury|2026-12-01|2026-12-14|- - 0 0 0|No juega
-Sancionado|10|55|55|50|52 48 51 32 58|Liverpool FC|S||49|2026-12-05||||64 27 90 17 72|Titular
+Regular|6|53|57|57|29 0 64 80 38|Bayer 04 Leverkusen|H|||2026-12-05||||81 0 90 90 2|
+No juega|1|0|28|33|0 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05||||- - 0 0 0|
+No juega|2|37|50|39|0 43 0 0 0|RB Leipzig|S|||2026-12-08||||0 90 0 0 0|
+Regular|10|43|46|44|54 36 33 60 33|Getafe CF|S|||2026-12-06||||90 90 27 85 81|
+Titular|6|50|58|52|44 35 52 46 77|FC Barcelona|H|||2026-12-08||||90 90 86 25 90|
+Lesionado|0|0|0|40|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05|Calf Injury|2026-12-01|2026-12-14|- - 0 0 0|No juega
+Sancionado|10|48|53|51|52 48 51 32 58|Liverpool FC|S||50|2026-12-05||||64 27 90 17 72|Titular
 No juega|0|0|0|0|0 0 0 0 0|FC Lorient|H|||2026-12-05||||- - - - -|
-Regular|8|53|46|48|42 75 38 32 68|Liverpool FC|S||47|2026-12-05||||90 78 16 42 18|
-Titular|6|48|55|53|37 39 45 42 74|Coventry City FC|S|||2026-12-05||||45 77 27 70 73|
-No juega|3|44|41|39|0 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05||||- - - - -|
-Suplente|7|39|44|46|41 31 0 46 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||14 19 0 45 0|
-No juega|1|0|0|0|36 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05||||6 0 - - -|
-Súper suplente|8|37|40|46|34 21 26 0 35|AFC Bournemouth|H|||2026-12-05||||27 62 60 - 21|
-Titular|9|41|42|40|32 39 31 64 27|Real Racing Club de Santander|S|||2026-12-05||||59 61 90 90 90|
-Lesionado|5|51|37|42|0 0 0 60 32|Coventry City FC|S|||2026-12-05|Ankle Injury|2026-11-22|2027-01-17|- - - 45 87|Suplente
-Regular|6|40|48|45|66 35 45 48 0|Sevilla FC|S|||2026-12-07||||90 29 31 90 -|
-Titular|5|43|38|40|60 36 51 41 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||76 70 90 18 -|
-Sancionado|7|48|46|44|27 20 0 71 33|Real Sociedad|S|||2026-12-05||||90 31 - 14 90|Regular
-Suplente|6|46|41|39|0 0 77 33 38|Brentford FC|S|||2026-12-05||||- - 53 90 21|
-Titular|8|45|45|46|36 33 44 39 47|Angers SCO|S|||2026-12-05||||90 90 90 90 69|
-No juega|2|0|54|52|39 0 0 0 0|CA Osasuna|H|||2026-12-06||||17 0 0 - -|
-Titular|9|57|61|54|64 51 86 42 41|Leeds United FC|S|||2026-12-05||||90 90 90 90 90|
+Regular|8|51|47|47|42 75 38 32 68|Liverpool FC|S||47|2026-12-05||||90 78 16 42 18|
+Titular|6|47|49|53|37 39 45 42 74|Coventry City FC|S||51|2026-12-05||||45 77 27 70 73|
+No juega|3|0|36|39|0 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05||||- - - - -|
+Suplente|7|40|44|46|41 31 0 46 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||14 19 0 45 0|
+No juega|1|36|36|36|36 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05||||6 0 - - -|
+Súper suplente|8|29|39|46|34 21 26 0 35|AFC Bournemouth|H||43|2026-12-05||||27 62 60 - 21|
+Titular|9|39|40|40|32 39 31 64 27|Real Racing Club de Santander|S|||2026-12-05||||59 61 90 90 90|
+Lesionado|5|46|37|42|0 0 0 60 32|Coventry City FC|S||42|2026-12-05|Ankle Injury|2026-11-22|2027-01-17|- - - 45 87|Suplente
+Regular|6|48|48|46|66 35 45 48 0|Sevilla FC|S|||2026-12-07||||90 29 31 90 -|
+Regular|5|47|44|41|60 36 51 41 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||76 70 90 18 -|
+Sancionado|7|38|44|43|27 20 0 71 33|Real Sociedad|S|||2026-12-05||||90 31 - 14 90|Regular
+Lesionado|6|49|42|38|0 0 77 33 38|Brentford FC|S||41|2026-12-05|Hamstring|2026-11-29|2026-12-27|- - 53 90 21|Suplente
+Titular|8|40|45|45|36 33 44 39 47|Angers SCO|S|||2026-12-05||||90 90 90 90 69|
+No juega|2|39|53|51|39 0 0 0 0|CA Osasuna|H|||2026-12-06||||17 0 0 - -|
+Titular|9|56|60|54|64 51 86 42 41|Leeds United FC|S||52|2026-12-05||||90 90 90 90 90|
 Suplente|0|0|0|0||AFC Bournemouth FC Under 21|S||||||||
-Lesionado|2|32|32|43|0 0 0 32 0|Everton FC|H|||2026-12-06|Achilles Strain|2026-11-28|2026-12-27|- - - 5 0|No juega
-Suplente|5|57|49|45|0 0 36 100 35|Brighton & Hove Albion FC|S|||2026-12-05||||- 0 12 90 1|
-No juega|1|0|24|44|0 0 0 0 0|Toulouse FC|S|||2026-12-04||||0 0 0 0 -|
-Lesionado|4|71|49|47|0 0 0 0 0|Real Sociedad|H|||2026-12-05|Hamstring|2026-11-09|2027-05-31|- - - - -|No juega
-Titular|9|49|54|51|41 46 40 56 62|Liverpool FC|H||49|2026-12-05||||83 85 16 90 85|
-Suplente|9|35|41|39|0 37 30 34 36|Newcastle United FC|S|||2026-12-06||||0 24 23 7 61|
-Suplente|6|37|37|51|0 34 0 40 37|Manchester City FC|S||47|2026-12-05||||0 8 0 55 12|
-No juega|2|39|48|51|0 0 0 0 6|Fulham FC|S|||2026-12-06||||- - - - 90|
-Suplente|5|34|38|35|28 0 0 0 37|Liverpool FC|S||37|2026-12-05||||7 0 0 0 5|
-Súper suplente|9|44|46|52|32 63 40 37 0|Leeds United FC|S|||2026-12-05||||26 45 20 4 -|
-No juega|4|42|40|48|0 0 0 0 0|Newcastle United FC|S|||2026-12-06||||- 0 0 - 0|
-Regular|3|37|37|44|44 33 0 41 0|Crystal Palace FC|H|||2026-12-05||||77 40 0 80 0|
-Titular|9|57|49|52|53 51 66 53 0|Leeds United FC|S|||2026-12-05||||90 90 90 90 -|
-Suplente|3|46|39|37|0 33 0 60 0|Crystal Palace FC|S|||2026-12-05||||0 4 0 79 0|
-Titular|9|44|43|47|48 59 36 37 0|OGC Nice|S|||2026-12-06||||87 74 78 18 -|
+Lesionado|2|32|29|43|0 0 0 32 0|Everton FC|H||37|2026-12-06|Achilles Strain|2026-11-28|2026-12-27|- - - 5 0|No juega
+Suplente|5|57|49|45|0 0 36 100 35|Brighton & Hove Albion FC|S||47|2026-12-05||||- 0 12 90 1|
+No juega|1|0|24|42|0 0 0 0 0|Toulouse FC|S|||2026-12-04||||0 0 0 0 -|
+Lesionado|4|0|50|48|0 0 0 0 0|Real Sociedad|H|||2026-12-05|Hamstring|2026-11-09|2027-05-31|- - - - -|No juega
+Titular|9|49|53|51|41 46 40 56 62|Liverpool FC|H||51|2026-12-05||||83 85 16 90 85|
+Suplente|9|34|39|39|0 37 30 34 36|Newcastle United FC|S|||2026-12-06||||0 24 23 7 61|
+Suplente|5|37|37|51|0 0 34 0 40|Manchester City FC|S||48|2026-12-08||||0 0 8 0 55|
+Lesionado|2|6|50|51|0 0 0 0 6|Fulham FC|S||51|2026-12-06|Knee Injury|2026-11-27|2026-12-13|- - - - 90|No juega
+Suplente|5|32|36|33|28 0 0 0 37|Liverpool FC|S||38|2026-12-05||||7 0 0 0 5|
+Súper suplente|9|43|42|52|32 63 40 37 0|Leeds United FC|S||48|2026-12-05||||26 45 20 4 -|
+No juega|4|0|41|48|0 0 0 0 0|Newcastle United FC|H|||2026-12-06||||- 0 0 - 0|
+Regular|3|40|40|44|44 33 0 41 0|Crystal Palace FC|H||46|2026-12-05||||77 40 0 80 0|
+Titular|9|56|49|52|53 51 66 53 0|Leeds United FC|S||48|2026-12-05||||90 90 90 90 -|
+Suplente|3|46|40|36|0 33 0 60 0|Crystal Palace FC|S||40|2026-12-05||||0 4 0 79 0|
+Titular|9|45|43|47|48 59 36 37 0|OGC Nice|S|||2026-12-06||||87 74 78 18 -|
 No juega|0|0|0|0|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05||||- 0 0 - -|
-No juega|3|35|39|39|0 0 0 0 0|LOSC Lille|S||40|2026-12-05||||0 0 0 - 0|
-Súper suplente|4|41|28|35|37 41 0 0 0|Real Sociedad|S|||2026-12-05||||62 59 0 0 0|
-Titular|8|54|50|50|60 0 47 49 77|Crystal Palace FC|S|||2026-12-05||||90 - 90 90 90|
-Suplente|2|32|35|37|30 0 32 0 0|Hull City AFC|S|||2026-12-05||||19 0 6 - -|
-Regular|8|49|49|53|35 68 29 46 49|Sunderland AFC|H|||2026-12-06||||90 90 90 45 90|
-Titular|6|49|45|43|68 42 34 78 41|Hull City AFC|S|||2026-12-05||||64 20 77 46 90|
-Regular|6|47|47|56|45 53 35 35 83|Aston Villa FC|S||48|2026-12-05||||90 45 68 90 90|
-No juega|0|0|0|0|0 0 0 0 0|Brentford FC|S|||2026-12-05||||- - - - -|
-Titular|10|62|49|52|40 88 100 43 38|Brentford FC|S|||2026-12-05||||90 90 87 66 45|
+No juega|3|0|39|40|0 0 0 0 0|LOSC Lille|S|||2026-12-05||||0 0 0 - 0|
+Súper suplente|4|39|29|36|37 41 0 0 0|Real Sociedad|S|||2026-12-05||||62 59 0 0 0|
+Titular|8|58|55|50|60 0 47 49 77|Crystal Palace FC|S||53|2026-12-05||||90 - 90 90 90|
+Suplente|2|31|36|37|30 0 32 0 0|Hull City AFC|S|||2026-12-05||||19 0 6 - -|
+Regular|8|45|48|51|35 68 29 46 49|Sunderland AFC|H||50|2026-12-06||||90 90 90 45 90|
+Titular|6|53|48|44|68 42 34 78 41|Hull City AFC|S|||2026-12-05||||64 20 77 46 90|
+Titular|7|50|47|56|48 45 53 35 35|Aston Villa FC|S||56|2026-12-08||||90 90 45 68 90|
+No juega|0|0|0|0|0 0 0 0 0|Brentford FC|S||9|2026-12-05||||- - - - -|
+Titular|10|62|50|52|40 88 100 43 38|Brentford FC|S||51|2026-12-05||||90 90 87 66 45|
 ?
-No juega|2|53|43|41|0 0 0 53 0|Aston Villa FC|S||38|2026-12-05||||- 0 0 90 0|
-Suplente|4|46|46|52|33 60 0 0 0|Chelsea FC|S|||2026-12-05||||7 6 0 0 0|
+No juega|1|53|43|41|0 0 0 0 53|Aston Villa FC|S||46|2026-12-08||||0 - 0 0 90|
+Suplente|4|47|44|51|33 60 0 0 0|Chelsea FC|S||47|2026-12-05||||7 6 0 0 0|
 Suplente|7|34|39|38|0 32 0 0 35|Ipswich Town FC|H|||2026-12-05||||0 5 0 0 5|
-Lesionado|0|0|29|52|0 0 0 0 0|Newcastle United FC|S|||2026-12-06|Hamstring|2026-10-01|2026-12-13|- - - - -|No juega
-Regular|8|54|51|48|34 62 68 68 17|Manchester United FC|S||49|2026-12-05||||4 90 90 90 8|
-Titular|9|40|41|41|43 45 0 49 29|Hull City AFC|S|||2026-12-05||||19 76 - 84 61|
-Titular|10|59|55|55|44 34 75 62 85|AFC Bournemouth|S|||2026-12-05||||76 28 90 22 90|
-Lesionado|0|0|33|42|0 0 0 0 0|AFC Bournemouth|S|||2026-12-05|Ankle Injury|2026-11-03|2027-03-21|- - - - -|No juega
-Titular|9|68|59|48|51 74 74 0 63|Tottenham Hotspur FC|S|||2026-12-06||||90 90 90 0 90|
-Súper suplente|5|43|43|48|39 0 0 44 25|Manchester United FC|S||48|2026-12-05||||14 - 0 64 25|
-Titular|9|44|48|50|38 37 49 0 44|Tottenham Hotspur FC|S|||2026-12-06||||89 90 89 - 62|
-Súper suplente|8|39|37|48|36 40 41 38 35|FC Schalke 04|S|||2026-12-06||||15 75 4 14 22|
-Lesionado|0|0|0|0|0 0 0 0 0|Paris Saint-Germain|S||11|2026-12-04|Thigh Injury|2026-11-11||- - - - 0|No juega
-Titular|6|64|61|51|35 49 60 64 68|ESTAC Troyes|H|||2026-12-06||||90 90 90 90 90|
-Suplente|7|52|43|41|36 0 65 0 0|Stade Brestois 29|S|||2026-12-06||||15 0 72 0 0|
-Titular|7|59|54|46|40 36 93 72 60|Stade Brestois 29|S|||2026-12-06||||23 63 72 67 14|
-Titular|8|48|49|51|33 45 64 60 60|Paris FC|S|||2026-12-05||||16 10 90 90 90|
-Titular|10|38|49|49|23 10 55 15 47|Stade Rennais F.C.|S|||2026-12-06||||90 90 90 82 90|
-Suplente|5|48|33|37|36 33 63 0 0|OGC Nice|S|||2026-12-06||||11 16 24 - -|
+Lesionado|0|0|10|52|0 0 0 0 0|Newcastle United FC|S|||2026-12-06|Hamstring|2026-10-01|2026-12-20|- - - - -|No juega
+Lesionado|7|50|46|48|0 34 62 68 68|Manchester United FC|S||49|2026-12-08|Hamstring|2026-12-06||- 4 90 90 90|Regular
+Titular|9|42|41|41|43 45 0 49 29|Hull City AFC|S|||2026-12-05||||19 76 - 84 61|
+Titular|10|60|52|55|44 34 75 62 85|AFC Bournemouth|S||50|2026-12-05||||76 28 90 22 90|
+Lesionado|0|0|33|43|0 0 0 0 0|AFC Bournemouth|S||39|2026-12-05|Ankle Injury|2026-11-03|2027-03-21|- - - - -|No juega
+Titular|9|66|59|49|51 74 74 0 63|Tottenham Hotspur FC|S|||2026-12-06||||90 90 90 0 90|
+Súper suplente|5|36|41|48|54 39 0 0 44|Manchester United FC|S||48|2026-12-08||||75 14 - 0 64|
+Titular|9|42|46|50|38 37 49 0 44|Tottenham Hotspur FC|S|||2026-12-06||||89 90 89 - 62|
+Súper suplente|8|38|37|47|36 40 41 38 35|FC Schalke 04|S|||2026-12-06||||15 75 4 14 22|
+Lesionado|0|0|0|0|0 0 0 0 0|Paris Saint-Germain|S|||2026-12-08|Thigh Injury|2026-11-11||- - - - -|No juega
+Titular|6|55|56|51|35 49 60 64 68|ESTAC Troyes|H|||2026-12-06||||90 90 90 90 90|
+Suplente|7|50|42|41|36 0 65 0 0|Stade Brestois 29|S|||2026-12-06||||15 0 72 0 0|
+Titular|7|60|52|45|40 36 93 72 60|Stade Brestois 29|S|||2026-12-06||||23 63 72 67 14|
+Titular|8|52|47|49|33 45 64 60 60|Paris FC|S|||2026-12-05||||16 10 90 90 90|
+Titular|10|30|48|48|23 10 55 15 47|Stade Rennais F.C.|S|||2026-12-06||||90 90 90 82 90|
+Suplente|5|44|36|37|36 33 63 0 0|OGC Nice|S|||2026-12-06||||11 16 24 - -|
 No juega|0|0|0|0|0 0 0 0 0|AJ Auxerre|S|||2026-12-05||||0 - - - -|
 No juega|0|0|0|33|0 0 0 0 0|Angers SCO|S|||2026-12-05||||0 0 - 0 -|
-No juega|5|26|42|42|0 0 0 0 0|Toulouse FC|S|||2026-12-04||||- - - - -|
-Lesionado|4|35|35|44|0 0 0 0 0|Le Mans FC|S|||2026-12-05|Foot Injury|2026-10-26|2027-01-01|- - - - -|No juega
-Regular|7|40|42|44|50 54 37 47 30|RC Lens|S||44|2026-12-05||||77 62 26 59 22|
-Suplente|6|35|35|35|0 0 37 37 33|Angers SCO|S|||2026-12-05||||0 - 58 7 21|
+No juega|5|0|42|44|0 0 0 0 0|Toulouse FC|S|||2026-12-04||||- - - - -|
+Lesionado|4|0|35|43|0 0 0 0 0|Le Mans FC|S|||2026-12-05|Foot Injury|2026-10-26|2027-01-01|- - - - -|No juega
+Regular|7|43|43|44|50 54 37 47 30|RC Lens|S|||2026-12-05||||77 62 26 59 22|
+Suplente|6|36|35|35|0 0 37 37 33|Angers SCO|S|||2026-12-05||||0 - 58 7 21|
 No juega|0|0|0|0|0 0 0 0 0|Le Mans FC|S|||2026-12-05||||- - - - -|
-Titular|10|49|44|50|86 37 63 52 39|LOSC Lille|S||47|2026-12-05||||78 71 87 90 90|
+Titular|10|55|45|51|86 37 63 52 39|LOSC Lille|S|||2026-12-05||||78 71 87 90 90|
 Titular|9|47|44|42|39 60 36 32 66|Olympique de Marseille|S|||2026-12-06||||88 88 13 74 89|
-Suplente|5|29|31|31|34 0 0 0 29|Le Mans FC|S|||2026-12-05||||1 0 0 0 16|
-No juega|1|0|36|50|0 0 0 0 0|Manchester United FC|S||49|2026-12-05||||0 0 0 0 -|
-Titular|10|47|51|46|59 40 27 46 46|SC Paderborn 07|S|||2026-12-04||||90 90 90 90 90|
+Suplente|5|31|31|31|34 0 0 0 29|Le Mans FC|S|||2026-12-05||||1 0 0 0 16|
+No juega|1|0|36|51|0 0 0 0 0|Manchester United FC|S||50|2026-12-08||||0 0 0 0 0|
+Titular|10|43|51|47|59 40 27 46 46|SC Paderborn 07|S|||2026-12-04||||90 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05||||- - - - -|
 No juega|0|0|0|0|0 0 0 0 0|1. FC Köln|S|||2026-12-05||||- - - - -|
-Titular|10|56|48|46|62 82 30 54 40|1. FC Köln|S|||2026-12-05||||90 90 90 90 90|
-No juega|1|38|38|43|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||- 0 0 0 0|
+Titular|10|54|50|47|62 82 30 54 40|1. FC Köln|S|||2026-12-05||||90 90 90 90 90|
+Lesionado|1|0|38|43|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05|Illness|2026-12-03|2026-12-11|- 0 0 0 0|No juega
 Suplente|4|47|39|41|0 0 0 34 60|SV 07 Elversberg|S|||2026-12-06||||0 - - 12 22|
-Regular|9|54|48|52|0 94 39 54 41|SC Paderborn 07|S|||2026-12-04||||- 90 45 90 68|
+Lesionado|9|57|49|52|0 94 39 54 41|SC Paderborn 07|S|||2026-12-04|Illness|2026-12-04|2026-12-13|- 90 45 90 68|Regular
 No juega|0|0|0|0|0 0 0 0 0|Newcastle United FC|H|||2026-12-06||||- - - - -|
 No juega|0|0|0|40|0 0 0 0 0|1. FSV Mainz 05|H|||2026-12-05||||- 0 - 0 -|
-Regular|8|33|38|37|32 30 38 60 13|D. Alavés|S|||2026-12-04||||23 13 23 85 90|
-Titular|10|60|52|52|40 47 75 59 67|Olympique Lyonnais|S|||2026-12-06||||90 90 28 74 86|
-Lesionado|6|49|45|46|0 0 0 48 0|CA Osasuna|H|||2026-12-06|Calf Injury|2026-11-10|2026-12-14|- - - 90 0|No juega
+Regular|8|34|38|37|32 30 38 60 13|D. Alavés|S|||2026-12-04||||23 13 23 85 90|
+Titular|10|58|52|52|40 47 75 59 67|Olympique Lyonnais|S|||2026-12-06||||90 90 28 74 86|
+Lesionado|6|48|45|46|0 0 0 48 0|CA Osasuna|H|||2026-12-06|Calf Injury|2026-11-10|2026-12-14|- - - 90 0|No juega
 Regular|9|46|53|46|0 25 63 44 53|FC Lorient|S|||2026-12-05||||0 71 90 90 90|
-Lesionado|6|45|47|45|0 0 55 45 34|Bayer 04 Leverkusen|H|||2026-12-05|Calf Injury|2026-11-27|2027-01-11|- - 90 30 2|Suplente
-Lesionado|0|0|51|50|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05|Broken Leg|2026-08-21|2027-01-04|- - - - -|No juega
+Lesionado|6|45|48|45|0 0 55 45 34|Bayer 04 Leverkusen|H|||2026-12-05|Calf Injury|2026-11-27|2027-01-11|- - 90 30 2|Suplente
+Lesionado|0|0|51|51|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05|Broken Leg|2026-08-21|2027-01-04|- - - - -|No juega
 No juega|2|34|36|37|0 0 34 0 0|Elche CF|H|||2026-12-06||||0 0 9 0 -|
 Suplente|9|43|39|36|0 39 42 35 55|Real Club Deportivo de La Coruña|S|||2026-12-05||||0 34 45 29 34|
-Regular|10|43|46|50|68 33 33 34 57|RCD Espanyol de Barcelona|S|||2026-12-04||||90 28 25 27 88|
+Regular|10|45|49|51|68 33 33 34 57|RCD Espanyol de Barcelona|S|||2026-12-04||||90 28 25 27 88|
 Lesionado|0|0|0|36|0 0 0 0 0|Elche CF|S|||2026-12-06|Muscle Injury|2026-10-28|2026-12-12|- - - - -|No juega
-Suplente|4|26|36|36|0 0 0 30 23|D. Alavés|S|||2026-12-04||||0 - 0 30 45|
-Suplente|10|34|39|42|34 34 38 31 31|Getafe CF|H|||2026-12-06||||6 20 27 67 9|
-Titular|10|48|48|48|43 60 53 31 51|Levante UD|O|||2026-12-05||||64 75 78 45 90|
+Suplente|4|26|37|37|0 0 0 30 23|D. Alavés|S|||2026-12-04||||0 - 0 30 45|
+Suplente|10|34|38|42|34 34 38 31 31|Getafe CF|H|||2026-12-06||||6 20 27 67 9|
+Titular|10|48|48|47|43 60 53 31 51|Levante UD|O|||2026-12-05||||64 75 78 45 90|
 No juega|0|0|0|0|0 0 0 0 0|FC Barcelona Under 19|H|||2026-09-13||||- - - - -|
-Titular|9|69|53|53|64 60 93 63 65|Sevilla FC|O|||2026-12-07||||90 90 90 90 90|
+Titular|9|69|54|53|64 60 93 63 65|Sevilla FC|O|||2026-12-07||||90 90 90 90 90|
 Regular|9|43|50|48|43 38 36 47 52|Athletic Club|H|||2026-12-06||||20 28 21 65 83|
-No juega|1|29|29|29|0 0 0 0 0|Levante UD|H|||2026-12-05||||0 0 - - 0|
-Titular|9|55|57|55|15 35 41 61 65|Atlético de Madrid|F||53|2026-12-06||||90 90 90 90 90|
-No juega|0|0|38|41|0 0 0 0 0|Athletic Club|H|||2026-12-06||||0 0 0 0 -|
+No juega|1|0|29|29|0 0 0 0 0|Levante UD|H|||2026-12-05||||0 0 - - 0|
+Titular|9|43|55|55|15 35 41 61 65|Atlético de Madrid|F|||2026-12-06||||90 90 90 90 90|
+No juega|0|0|37|41|0 0 0 0 0|Athletic Club|H|||2026-12-06||||0 0 0 0 -|
 No juega|0|0|0|0|0 0 0 0 0|FC Lorient|S|||2026-12-05||||0 0 0 0 0|
-Súper suplente|8|46|47|46|44 44 0 63 34|LOSC Lille|S||46|2026-12-05||||12 28 0 62 17|
-Titular|9|44|44|42|32 0 35 39 47|LOSC Lille|S||42|2026-12-05||||45 0 90 80 83|
-Titular|9|36|42|46|91 42 31 19 46|Le Mans FC|H|||2026-12-05||||90 90 90 90 90|
-No juega|1|32|32|40|0 0 0 0 0|Paris FC|H|||2026-12-05||||0 0 0 0 0|
-Titular|9|53|47|51|41 68 98 39 35|AS Monaco|S|||2026-12-05||||90 90 90 31 36|
-Titular|10|54|52|50|31 67 39 35 69|Paris Saint-Germain|S||50|2026-12-04||||17 75 11 79 90|
+Súper suplente|8|46|48|46|44 44 0 63 34|LOSC Lille|S|||2026-12-05||||12 28 0 62 17|
+Regular|9|38|43|42|32 0 35 39 47|LOSC Lille|S|||2026-12-05||||45 0 90 80 83|
+Titular|9|46|43|48|91 42 31 19 46|Le Mans FC|H|||2026-12-05||||90 90 90 90 90|
+No juega|1|0|32|40|0 0 0 0 0|Paris FC|H|||2026-12-05||||0 0 0 0 0|
+Titular|9|56|47|50|41 68 98 39 35|AS Monaco|S|||2026-12-05||||90 90 90 31 36|
+Regular|10|48|49|49|39 31 67 39 35|Paris Saint-Germain|S|||2026-12-08||||16 17 75 11 79|
 Suplente|3|36|37|45|0 0 0 37 34|Paris FC|S|||2026-12-05||||0 - - 1 11|
-No juega|2|34|44|40|0 0 34 0 0|Paris FC|S|||2026-12-05||||0 0 6 0 0|
+No juega|2|34|41|40|0 0 34 0 0|Paris FC|S|||2026-12-05||||0 0 6 0 0|
 Lesionado|2|0|35|35|0 0 0 0 0|ESTAC Troyes|S|||2026-12-06|ACL Knee Injury|2026-09-20||- - - - -|No juega
 No juega|0|0|44|54|0 0 0 0 0|Stade Brestois 29|H|||2026-12-06||||0 - - - -|
 No juega|2|0|39|35|0 0 0 0 0|OGC Nice|S|||2026-12-06||||- - - - 0|
 No juega|0|0|0|0|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06||||- - 0 - -|
 No juega|0|0|79|79|0 0 0 0 0|Stade Brestois 29|H|||2026-12-06||||0 0 0 0 0|
-Titular|9|40|44|51|82 0 68 19 43|Stade Rennais F.C.|S|||2026-12-06||||90 - 90 19 75|
-Lesionado|2|0|37|48|0 0 0 0 0|Olympique Lyonnais|S|||2026-12-06|Muscle Injury|2026-11-19||- - - - 0|No juega
-Titular|9|52|51|54|62 74 52 32 53|Olympique Lyonnais|S|||2026-12-06||||79 86 45 82 78|
+Regular|9|53|47|52|82 0 68 19 43|Stade Rennais F.C.|S|||2026-12-06||||90 - 90 19 75|
+Lesionado|2|0|37|49|0 0 0 0 0|Olympique Lyonnais|S|||2026-12-06|Muscle Injury|2026-11-19||- - - - 0|No juega
+Regular|9|55|52|55|62 74 52 32 53|Olympique Lyonnais|S|||2026-12-06||||79 86 45 82 78|
 No juega|0|0|0|0|0 0 0 0 0|Stade Brestois 29|S|||2026-12-06||||- - - - -|
-No juega|1|9|26|26|0 0 0 0 9|RC Lens|S||31|2026-12-05||||0 0 0 - 85|
-Titular|10|58|58|52|32 46 60 75 48|Toulouse FC|S|||2026-12-04||||90 90 45 90 90|
-Titular|9|64|56|54|79 66 43 70 0|FC Lorient|S|||2026-12-05||||90 90 90 90 0|
-Titular|5|33|33|34|81 55 45 7 26|Le Havre AC|S|||2026-12-05||||90 90 90 90 90|
+No juega|1|9|26|26|0 0 0 0 9|RC Lens|S|||2026-12-05||||0 0 0 - 85|
+Titular|10|52|56|52|32 46 60 75 48|Toulouse FC|S|||2026-12-04||||90 90 45 90 90|
+Titular|9|65|60|54|79 66 43 70 0|FC Lorient|S|||2026-12-05||||90 90 90 90 0|
+Titular|5|43|43|41|81 55 45 7 26|Le Havre AC|S|||2026-12-05||||90 90 90 90 90|
 Suplente|7|36|38|38|35 37 0 35 0|Toulouse FC|S|||2026-12-04||||12 14 0 18 0|
-Regular|7|37|35|46|51 36 36 31 47|FC Lorient|S|||2026-12-05||||90 19 2 45 90|
+Regular|7|40|37|47|51 36 36 31 47|FC Lorient|S|||2026-12-05||||90 19 2 45 90|
 Lesionado|2|35|39|41|0 0 35 0 0|Valencia CF|H|||2026-12-06|Hamstring|2026-12-04|2027-02-01|- 0 7 0 0|No juega
-No juega|4|0|40|43|35 0 0 0 0|Athletic Club|S|||2026-12-06||||14 0 0 0 0|
-Suplente|3|39|47|44|0 37 0 40 0|Real Madrid|S||44|2026-12-06||||0 8 0 45 0|
-Titular|10|70|66|56|42 47 85 84 56|RB Leipzig|S||57|2026-12-05||||34 90 90 90 89|
-Súper suplente|7|47|55|52|47 60 0 0 0|FC Augsburg|S|||2026-12-05||||78 84 - - -|
+No juega|4|35|39|42|35 0 0 0 0|Athletic Club|S|||2026-12-06||||14 0 0 0 0|
+Suplente|3|39|47|44|0 37 0 40 0|Real Madrid|S|||2026-12-06||||0 8 0 45 0|
+Titular|10|63|65|57|46 42 47 85 84|RB Leipzig|S|||2026-12-08||||90 34 90 90 90|
+Súper suplente|7|53|56|52|47 60 0 0 0|FC Augsburg|S|||2026-12-05||||78 84 - - -|
 No juega|0|0|42|42|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||0 - 0 - 0|
 Lesionado|0|0|0|42|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05|Calf Injury|2026-10-03|2026-12-14|- - - - -|No juega
 Lesionado|1|0|37|39|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05|Thigh Injury|2026-10-04|2027-01-11|- - - - -|No juega
 Titular|10|47|52|47|60 38 34 43 60|AJ Auxerre|S|||2026-12-05||||90 90 90 90 90|
-No juega|0|0|37|42|0 0 0 0 0|Le Mans FC|H|||2026-12-05||||- - - - -|
-Regular|10|50|51|46|39 48 32 40 74|LOSC Lille|S||47|2026-12-05||||45 82 13 45 90|
-Súper suplente|9|42|41|40|36 0 35 36 60|ESTAC Troyes|S|||2026-12-06||||61 0 1 5 45|
+No juega|0|0|39|42|0 0 0 0 0|Le Mans FC|H|||2026-12-05||||- - - - -|
+Regular|10|47|50|46|39 48 32 40 74|LOSC Lille|S|||2026-12-05||||45 82 13 45 90|
+Súper suplente|9|42|42|39|36 0 35 36 60|ESTAC Troyes|S|||2026-12-06||||61 0 1 5 45|
 No juega|0|0|0|24|0 0 0 0 0|Le Mans FC|H|||2026-12-05||||- - - - -|
-Lesionado|7|49|46|45|0 0 0 75 32|Stade Rennais F.C.|S|||2026-12-06|Knee Injury|2026-11-25||- - - 90 75|Suplente
-Titular|9|44|47|46|51 27 0 48 28|OGC Nice|S|||2026-12-06||||90 90 - 45 90|
-No juega|0|0|0|41|0 0 0 0 0|RC Lens|S||35|2026-12-05||||- - - - -|
+Lesionado|7|54|46|45|0 0 0 75 32|Stade Rennais F.C.|S|||2026-12-06|Knee Injury|2026-11-25||- - - 90 75|Suplente
+Titular|9|38|47|46|51 27 0 48 28|OGC Nice|S|||2026-12-06||||90 90 - 45 90|
+No juega|0|0|0|41|0 0 0 0 0|RC Lens|S|||2026-12-05||||- - - - -|
 No juega|0|0|0|0|0 0 0 0 0|Olympique Lyonnais|S|||2026-12-06||||- - - - -|
 No juega|1|0|44|37|0 0 0 0 0|Olympique Lyonnais|O|||2026-12-06||||0 0 0 - 0|
-Lesionado|5|52|52|49|0 37 54 0 0|Toulouse FC|S|||2026-12-04|Knee Injury|2026-11-30|2027-01-15|- 45 90 0 0|Suplente
-No juega|5|42|43|49|0 0 0 0 40|RC Lens|S||47|2026-12-05||||- - 0 0 68|
-Lesionado|0|0|56|46|0 0 0 0 0|LOSC Lille|S||49|2026-12-05|ACL Knee Injury|2026-10-11||- - - - -|No juega
-Titular|10|60|55|55|46 44 41 70 98|TSG Hoffenheim|H|||2026-12-05||||90 90 90 90 90|
+Lesionado|5|45|49|49|0 37 54 0 0|Toulouse FC|S|||2026-12-04|Knee Injury|2026-11-30|2027-01-15|- 45 90 0 0|Suplente
+No juega|5|40|44|49|0 0 0 0 40|RC Lens|S|||2026-12-05||||- - 0 0 68|
+Lesionado|0|0|47|47|0 0 0 0 0|LOSC Lille|S|||2026-12-05|ACL Knee Injury|2026-10-11||- - - - -|No juega
+Titular|10|60|54|54|46 44 41 70 98|TSG Hoffenheim|H|||2026-12-05||||90 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05||||0 - - - -|
-Súper suplente|8|44|50|51|84 0 35 64 0|SV 07 Elversberg|S|||2026-12-06||||76 0 26 12 0|
-Titular|8|46|42|45|29 60 0 53 38|Olympique Lyonnais|S|||2026-12-06||||90 90 0 74 23|
-Titular|7|53|52|44|54 39 78 45 67|Valencia CF|S|||2026-12-06||||90 90 90 90 90|
-No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|S||11|2026-12-05||||- - - - -|
-No juega|1|14|41|38|0 0 0 0 0|VfB Stuttgart|S||44|2026-12-06||||0 0 0 0 0|
-Suplente|7|33|36|55|34 0 29 0 35|RC Lens|S||50|2026-12-05||||13 0 26 0 5|
-Regular|8|53|55|55|0 57 71 0 33|Manchester City FC|S||49|2026-12-05||||0 90 90 0 90|
-Titular|10|40|48|47|48 42 43 40 40|Fulham FC|S|||2026-12-06||||90 90 90 90 90|
-Titular|10|56|61|55|85 69 40 60 71|Bayer 04 Leverkusen|S|||2026-12-05||||34 88 62 67 90|
-Titular|10|56|54|52|67 64 31 43 100|Hull City AFC|S|||2026-12-05||||90 90 90 90 69|
-No juega|1|0|25|42|0 0 0 0 0|RB Leipzig|S||42|2026-12-05||||- - 0 - -|
-Súper suplente|9|39|40|41|62 36 34 0 46|Leeds United FC|S|||2026-12-05||||14 20 13 0 77|
-No juega|2|0|36|38|0 0 0 0 0|FC Schalke 04|H|||2026-12-06||||- - - - -|
-Titular|8|41|40|40|37 54 38 0 59|AFC Bournemouth|S|||2026-12-05||||71 90 77 0 87|
-Titular|10|37|48|46|33 45 38 36 30|1. FC Köln|H|||2026-12-05||||23 90 77 75 72|
-Titular|10|47|47|49|75 41 60 38 61|Borussia Dortmund|S||48|2026-12-06||||89 70 64 89 56|
+Súper suplente|8|61|51|52|84 0 35 64 0|SV 07 Elversberg|S|||2026-12-06||||76 0 26 12 0|
+Regular|8|45|41|45|29 60 0 53 38|Olympique Lyonnais|S|||2026-12-06||||90 90 0 74 23|
+Titular|7|57|54|45|54 39 78 45 67|Valencia CF|S|||2026-12-06||||90 90 90 90 90|
+No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|S||11|2026-12-08||||- - - - -|
+No juega|1|0|40|38|0 0 0 0 0|VfB Stuttgart|S|||2026-12-06||||0 0 0 0 0|
+Suplente|7|32|36|55|34 0 29 0 35|RC Lens|S|||2026-12-05||||13 0 26 0 5|
+Titular|8|54|56|56|28 0 57 71 0|Manchester City FC|S||55|2026-12-08||||90 0 90 90 0|
+Titular|10|42|47|47|48 42 43 40 40|Fulham FC|S||45|2026-12-06||||90 90 90 90 90|
+Regular|10|65|62|56|85 69 40 60 71|Bayer 04 Leverkusen|S|||2026-12-05||||34 88 62 67 90|
+Titular|10|61|55|52|67 64 31 43 100|Hull City AFC|S|||2026-12-05||||90 90 90 90 69|
+No juega|0|0|25|42|0 0 0 0 0|RB Leipzig|S|||2026-12-08||||0 - - 0 -|
+Súper suplente|9|45|42|42|62 36 34 0 46|Leeds United FC|S||41|2026-12-05||||14 20 13 0 77|
+Lesionado|2|0|34|38|0 0 0 0 0|FC Schalke 04|H|||2026-12-06|Leg Injury|2026-10-20|2026-12-12|- - - - -|No juega
+Titular|8|47|41|40|37 54 38 0 59|AFC Bournemouth|S||39|2026-12-05||||71 90 77 0 87|
+Titular|10|36|47|46|33 45 38 36 30|1. FC Köln|H|||2026-12-05||||23 90 77 75 72|
+Regular|10|55|50|49|75 41 60 38 61|Borussia Dortmund|S|||2026-12-06||||89 70 64 89 56|
 No juega|0|0|0|38|0 0 0 0 0|ESTAC Troyes|H|||2026-12-06||||- - - - -|
 No juega|0|0|0|0|0 0 0 0 0|Elche CF|S|||2026-12-06||||0 0 0 0 0|
-No juega|1|0|0|29|36 0 0 0 0|Valencia CF|H|||2026-12-06||||6 - 0 - 0|
-Titular|10|51|47|58|59 59 52 51 77|Rayo Vallecano|S|||2026-12-05||||90 90 90 90 90|
+No juega|1|36|36|30|36 0 0 0 0|Valencia CF|H|||2026-12-06||||6 - 0 - 0|
+Titular|10|59|48|58|59 59 52 51 77|Rayo Vallecano|S|||2026-12-05||||90 90 90 90 90|
 Lesionado|7|43|36|40|0 0 40 50 37|Levante UD|H|||2026-12-05|Hamstring|2026-11-24|2026-12-21|- - 22 90 71|Regular
-Titular|4|50|41|40|55 49 51 0 0|CA Osasuna|S|||2026-12-06||||90 90 90 0 0|
-Titular|7|39|42|47|60 43 26 27 85|Villarreal CF|S||48|2026-12-05||||90 90 1 65 90|
-No juega|1|36|39|35|0 36 0 0 0|Real Betis|H||36|2026-12-06||||0 45 0 0 0|
-Titular|9|33|44|48|66 58 18 53 0|D. Alavés|S|||2026-12-04||||90 90 90 90 90|
-No juega|1|0|39|43|0 0 0 0 0|Athletic Club|S|||2026-12-06||||0 0 0 - 0|
-Titular|10|66|55|49|67 60 89 40 69|FC Lorient|S|||2026-12-05||||90 90 90 90 90|
-Suplente|5|35|35|35|33 0 37 32 0|Le Havre AC|S|||2026-12-05||||16 0 11 16 -|
+Titular|4|51|43|41|55 49 51 0 0|CA Osasuna|S|||2026-12-06||||90 90 90 0 0|
+Titular|8|48|44|47|6 60 43 26 27|Villarreal CF|S|||2026-12-08||||42 90 90 1 65|
+No juega|1|36|43|35|0 36 0 0 0|Real Betis|H|||2026-12-06||||0 45 0 0 0|
+Titular|9|39|46|48|66 58 18 53 0|D. Alavés|S|||2026-12-04||||90 90 90 90 90|
+No juega|1|0|34|43|0 0 0 0 0|Athletic Club|S|||2026-12-06||||0 0 0 - 0|
+Titular|10|65|57|50|67 60 89 40 69|FC Lorient|S|||2026-12-05||||90 90 90 90 90|
+Suplente|5|34|34|34|33 0 37 32 0|Le Havre AC|S|||2026-12-05||||16 0 11 16 -|
 Suplente|6|40|38|48|0 0 38 44 38|Stade Rennais F.C.|S|||2026-12-06||||- 0 18 19 16|
-Lesionado|0|0|0|55|0 0 0 0 0|RC Lens|H||44|2026-12-05|ACL Knee Injury|2026-09-03||- - - - -|No juega
-Suplente|4|39|45|50|40 46 0 0 32|FC Lorient|S|||2026-12-05||||6 14 0 0 11|
-Lesionado|0|0|37|37|0 0 0 0 0|AJ Auxerre|S|||2026-12-05|ACL Knee Injury|2026-08-16|2027-02-01|- - - - -|No juega
-Titular|10|51|53|51|70 45 72 49 53|Stade Brestois 29|S|||2026-12-06||||90 90 90 90 90|
-Titular|10|50|47|42|73 47 38 41 61|ESTAC Troyes|S|||2026-12-06||||90 90 45 90 90|
-Titular|6|52|57|55|41 51 50 48 74|RC Strasbourg Alsace|S|||2026-12-05||||84 79 90 62 59|
-Titular|10|44|44|47|69 51 54 35 41|TSG Hoffenheim|H|||2026-12-05||||90 90 60 29 12|
-Regular|9|37|34|42|37 43 42 34 32|1. FSV Mainz 05|S|||2026-12-05||||90 66 9 8 3|
-Titular|5|39|39|41|51 40 52 27 38|Borussia Mönchengladbach|S|||2026-12-05||||90 75 74 9 13|
-Suplente|2|33|34|34|35 0 33 0 0|Eintracht Frankfurt|S|||2026-12-05||||1 0 6 0 -|
+Lesionado|0|0|0|55|0 0 0 0 0|RC Lens|H|||2026-12-05|ACL Knee Injury|2026-09-03||- - - - -|No juega
+Suplente|4|39|44|49|40 46 0 0 32|FC Lorient|S|||2026-12-05||||6 14 0 0 11|
+Lesionado|0|0|0|37|0 0 0 0 0|AJ Auxerre|S|||2026-12-05|ACL Knee Injury|2026-08-16|2027-02-01|- - - - -|No juega
+Titular|10|58|52|52|70 45 72 49 53|Stade Brestois 29|S|||2026-12-06||||90 90 90 90 90|
+Titular|10|52|49|44|73 47 38 41 61|ESTAC Troyes|S|||2026-12-06||||90 90 45 90 90|
+Titular|6|53|55|55|41 51 50 48 74|RC Strasbourg Alsace|S|||2026-12-05||||84 79 90 62 59|
+Regular|10|50|46|48|69 51 54 35 41|TSG Hoffenheim|H|||2026-12-05||||90 90 60 29 12|
+Súper suplente|9|38|36|42|37 43 42 34 32|1. FSV Mainz 05|S|||2026-12-05||||90 66 9 8 3|
+Titular|5|42|40|41|51 40 52 27 38|Borussia Mönchengladbach|S|||2026-12-05||||90 75 74 9 13|
+Suplente|2|34|34|34|35 0 33 0 0|Eintracht Frankfurt|S|||2026-12-05||||1 0 6 0 -|
 No juega|0|0|0|0|0 0 0 0 0|1. FC Köln|S|||2026-12-05||||- - - - -|
-Titular|10|45|43|45|39 44 39 37 64|Real Club Deportivo de La Coruña|S|||2026-12-05||||81 81 24 90 90|
+Regular|10|45|43|45|39 44 39 37 64|Real Club Deportivo de La Coruña|S|||2026-12-05||||81 81 24 90 90|
 Suplente|7|33|37|39|32 0 28 0 0|Sevilla FC|S|||2026-12-07||||16 0 21 - -|
-Suplente|10|34|40|42|37 33 33 35 35|CA Osasuna|S|||2026-12-06||||17 4 4 10 12|
-No juega|1|26|28|35|0 26 0 0 0|D. Alavés|H|||2026-12-04||||0 26 0 0 0|
-Titular|9|54|51|51|58 69 88 16 51|D. Alavés|S|||2026-12-04||||90 77 68 60 74|
-Titular|10|52|43|46|41 28 34 68 46|Elche CF|S|||2026-12-06||||90 90 90 90 90|
-Súper suplente|9|45|47|46|33 40 51 40 0|Villarreal CF|S||49|2026-12-05||||5 16 89 25 0|
-Titular|10|42|48|48|66 34 44 39 47|VfB Stuttgart|S||49|2026-12-06||||90 23 84 30 64|
-Titular|9|44|47|51|56 35 28 70 44|FC Bayern München|S||54|2026-12-04||||85 3 90 90 65|
-No juega|0|0|10|35|0 0 0 0 0|FC Barcelona|S||33|2026-12-05||||0 0 0 0 0|
-Súper suplente|9|52|55|53|35 35 61 64 0|AS Monaco|S|||2026-12-05||||28 9 64 21 0|
-Regular|9|46|45|41|34 52 44 33 38|Manchester United FC|F||45|2026-12-05||||14 90 63 64 45|
-Titular|6|54|45|44|56 49 61 44 59|RC Strasbourg Alsace|S|||2026-12-05||||90 90 90 90 90|
-Titular|10|38|48|51|68 48 35 27 45|Villarreal CF|H||52|2026-12-05||||90 90 15 90 26|
-Regular|4|44|44|44|0 0 26 60 36|Stade Rennais F.C.|S|||2026-12-06||||0 0 90 90 82|
-Titular|7|43|40|53|50 60 41 19 63|Le Mans FC|S|||2026-12-05||||80 90 82 85 90|
+Suplente|10|35|40|42|37 33 33 35 35|CA Osasuna|S|||2026-12-06||||17 4 4 10 12|
+No juega|1|26|26|35|0 26 0 0 0|D. Alavés|H|||2026-12-04||||0 26 0 0 0|
+Titular|9|56|52|52|58 69 88 16 51|D. Alavés|S|||2026-12-04||||90 77 68 60 74|
+Titular|10|43|44|46|41 28 34 68 46|Elche CF|S|||2026-12-06||||90 90 90 90 90|
+Regular|9|41|47|45|34 33 40 51 40|Villarreal CF|S|||2026-12-08||||45 5 16 89 25|
+Regular|10|46|47|49|66 34 44 39 47|VfB Stuttgart|S|||2026-12-06||||90 23 84 30 64|
+Titular|9|47|48|50|48 56 35 28 70|FC Bayern München|S|||2026-12-08||||45 85 3 90 90|
+No juega|0|0|10|35|0 0 0 0 0|FC Barcelona|S|||2026-12-08||||0 0 0 0 0|
+Súper suplente|9|49|54|53|35 35 61 64 0|AS Monaco|S|||2026-12-05||||28 9 64 21 0|
+Titular|9|40|44|40|64 34 52 44 33|Manchester United FC|F||43|2026-12-08||||53 14 90 63 64|
+Titular|6|54|47|44|56 49 61 44 59|RC Strasbourg Alsace|S|||2026-12-05||||90 90 90 90 90|
+Titular|10|45|50|51|42 68 48 35 27|Villarreal CF|H|||2026-12-08||||90 90 90 15 90|
+Regular|4|41|44|44|0 0 26 60 36|Stade Rennais F.C.|S|||2026-12-06||||0 0 90 90 82|
+Lesionado|7|47|41|53|50 60 41 19 63|Le Mans FC|S|||2026-12-05|Unknown|2026-12-06||80 90 82 85 90|Titular
 Lesionado|0|0|36|40|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05|Hamstring|2026-10-16|2026-12-20|- - - - -|No juega
-Lesionado|0|0|43|45|0 0 0 0 0|Coventry City FC|S|||2026-12-05|Calf Injury|2026-09-17|2026-12-28|- - - - -|No juega
-No juega|0|0|35|35|0 0 0 0 0|Coventry City FC|O|||2026-12-05||||0 0 0 0 0|
-Regular|8|49|45|51|36 35 60 0 60|Arsenal FC|S||49|2026-12-06||||61 5 90 0 89|
-Titular|8|61|43|38|20 83 55 0 57|Elche CF|H|||2026-12-06||||90 90 90 - 68|
-Suplente|6|27|28|29|37 0 26 29 0|Getafe CF|S|||2026-12-06||||7 0 45 5 0|
-Titular|10|53|53|58|47 76 47 50 42|SC Paderborn 07|S|||2026-12-04||||90 90 90 90 90|
-Titular|8|47|48|49|82 43 32 52 57|Real Club Deportivo de La Coruña|H|||2026-12-05||||89 71 30 89 90|
-Titular|10|57|54|55|70 30 43 78 62|Stade Brestois 29|H|||2026-12-06||||90 90 90 90 90|
-No juega|5|37|44|50|36 0 0 0 0|FC Lorient|S|||2026-12-05||||17 - 0 0 0|
+Lesionado|0|0|43|45|0 0 0 0 0|Coventry City FC|S||45|2026-12-05|Calf Injury|2026-09-17|2026-12-28|- - - - -|No juega
+No juega|0|0|35|35|0 0 0 0 0|Coventry City FC|O||38|2026-12-05||||0 0 0 0 0|
+Regular|8|48|45|51|36 35 60 0 60|Arsenal FC|S||49|2026-12-06||||61 5 90 0 89|
+Titular|8|54|42|37|20 83 55 0 57|Elche CF|H|||2026-12-06||||90 90 90 - 68|
+Suplente|6|31|29|29|37 0 26 29 0|Getafe CF|S|||2026-12-06||||7 0 45 5 0|
+Lesionado|10|52|53|57|47 76 47 50 42|SC Paderborn 07|S|||2026-12-04|Thigh Injury|2026-12-05|2027-04-25|90 90 90 90 90|Titular
+Titular|8|53|49|50|82 43 32 52 57|Real Club Deportivo de La Coruña|H|||2026-12-05||||89 71 30 89 90|
+Titular|10|57|55|56|70 30 43 78 62|Stade Brestois 29|H|||2026-12-06||||90 90 90 90 90|
+No juega|5|36|43|50|36 0 0 0 0|FC Lorient|S|||2026-12-05||||17 - 0 0 0|
 Suplente|3|38|37|35|0 0 39 36 0|1. FC Union Berlin|H|||2026-12-05||||- 0 12 13 -|
-Titular|8|64|51|48|50 64 58 77 0|Newcastle United FC|S|||2026-12-06||||90 90 90 90 0|
-Suplente|8|42|46|48|0 46 44 38 0|Athletic Club|S|||2026-12-06||||- 45 29 25 -|
-Suplente|5|32|35|35|35 0 0 0 32|1. FSV Mainz 05|S|||2026-12-05||||1 0 0 0 27|
-Suplente|7|38|37|37|35 39 36 40 38|OGC Nice|S|||2026-12-06||||1 8 12 11 5|
-Regular|10|34|42|42|45 37 22 35 35|Getafe CF|S|||2026-12-06||||84 90 45 45 45|
-Titular|10|55|51|50|68 83 43 55 44|Sevilla FC|S|||2026-12-07||||74 90 69 90 87|
-Titular|10|47|50|52|58 49 37 93 34|Levante UD|S|||2026-12-05||||90 90 90 90 90|
-No juega|4|17|38|42|0 0 0 0 0|Villarreal CF|H||45|2026-12-05||||0 - 0 90 0|
-Suplente|6|37|36|38|53 0 38 32 42|RCD Espanyol de Barcelona|S|||2026-12-04||||33 0 25 12 2|
-No juega|0|0|0|0|0 0 0 0 0|FC Barcelona|S||10|2026-12-05||||0 - - 0 -|
-Lesionado|6|54|41|39|0 0 0 69 60|Atlético de Madrid|S||42|2026-12-06|Muscle Injury|2026-11-26|2027-01-04|- - - 71 15|Suplente
-Titular|8|78|68|62|60 80 61 91 80|Atlético de Madrid|H||59|2026-12-06||||17 77 90 90 90|
-Titular|3|74|74|49|90 54 95 0 0|Valencia CF|S|||2026-12-06||||90 90 73 0 -|
-Súper suplente|7|32|39|39|64 37 37 29 26|Levante UD|S|||2026-12-05||||26 15 12 45 71|
-Titular|8|54|49|44|45 43 70 78 16|Real Racing Club de Santander|S|||2026-12-05||||81 90 90 90 90|
-Titular|9|53|49|48|48 52 37 0 76|Elche CF|S|||2026-12-06||||83 76 66 - 90|
-Sancionado|9|75|54|49|28 62 69 97 73|RCD Espanyol de Barcelona|S|||2026-12-04||||90 90 90 90 90|Titular
-Suplente|6|43|49|44|79 0 35 51 0|RB Leipzig|S||47|2026-12-05||||56 0 1 15 0|
+Titular|8|62|54|48|50 64 58 77 0|Newcastle United FC|S|||2026-12-06||||90 90 90 90 0|
+Suplente|8|42|45|47|0 46 44 38 0|Athletic Club|S|||2026-12-06||||- 45 29 25 -|
+Suplente|5|34|35|35|35 0 0 0 32|1. FSV Mainz 05|S|||2026-12-05||||1 0 0 0 27|
+Suplente|7|37|36|36|35 39 36 40 38|OGC Nice|S|||2026-12-06||||1 8 12 11 5|
+Sancionado|10|35|43|43|48 37 22 35 35|Getafe CF|S|||2026-12-06||||84 90 45 45 45|Regular
+Titular|10|58|53|50|68 83 43 55 44|Sevilla FC|S|||2026-12-07||||74 90 69 90 87|
+Titular|10|54|52|52|58 49 37 93 34|Levante UD|S|||2026-12-05||||90 90 90 90 90|
+Regular|5|0|38|42|60 0 0 0 0|Villarreal CF|H|||2026-12-08||||90 0 - 0 90|
+Suplente|6|41|36|38|53 0 38 32 42|RCD Espanyol de Barcelona|S|||2026-12-04||||33 0 25 12 2|
+No juega|0|0|0|0|0 0 0 0 0|FC Barcelona|S|||2026-12-08||||0 0 - - 0|
+Lesionado|6|64|41|40|0 0 0 69 60|Atlético de Madrid|S|||2026-12-06|Muscle Injury|2026-11-26|2027-01-04|- - - 71 15|Suplente
+Titular|8|74|67|61|60 80 61 91 80|Atlético de Madrid|H|||2026-12-06||||17 77 90 90 90|
+Titular|3|80|80|52|90 54 95 0 0|Valencia CF|S|||2026-12-06||||90 90 73 0 -|
+Súper suplente|7|38|42|40|64 37 37 29 26|Levante UD|S|||2026-12-05||||26 15 12 45 71|
+Titular|8|50|48|44|45 43 70 78 16|Real Racing Club de Santander|S|||2026-12-05||||81 90 90 90 90|
+Regular|9|53|49|48|48 52 37 0 76|Elche CF|S|||2026-12-06||||83 76 66 - 90|
+Sancionado|9|66|54|48|28 62 69 97 73|RCD Espanyol de Barcelona|S|||2026-12-04||||90 90 90 90 90|Titular
+Suplente|5|55|49|47|0 79 0 35 51|RB Leipzig|S|||2026-12-08||||0 56 0 1 15|
 No juega|1|60|39|43|0 0 0 60 0|SV 07 Elversberg|S|||2026-12-06||||0 0 0 53 0|
-Titular|10|59|45|41|39 61 70 30 73|1. FC Union Berlin|S|||2026-12-05||||88 89 90 90 74|
-Titular|10|56|54|50|22 77 60 74 38|Eintracht Frankfurt|S|||2026-12-05||||89 90 84 90 16|
-Lesionado|6|38|42|42|0 0 0 38 0|Hamburger SV|S|||2026-12-05|Calf Injury|2026-11-12|2027-01-11|- - - 10 -|No juega
-Regular|9|46|50|47|0 38 44 40 64|Sport-Club Freiburg|S|||2026-12-05||||- 90 14 81 90|
-Titular|8|45|44|42|22 44 46 26 53|Borussia Mönchengladbach|S|||2026-12-05||||90 90 90 90 90|
+Titular|10|55|46|40|39 61 70 30 73|1. FC Union Berlin|S|||2026-12-05||||88 89 90 90 74|
+Titular|10|54|50|49|22 77 60 74 38|Eintracht Frankfurt|S|||2026-12-05||||89 90 84 90 16|
+Lesionado|6|38|42|40|0 0 0 38 0|Hamburger SV|S|||2026-12-05|Calf Injury|2026-11-12|2027-01-11|- - - 10 -|No juega
+Lesionado|9|46|50|48|0 38 44 40 64|Sport-Club Freiburg|S|||2026-12-05|Toe Injury|2026-12-02|2027-01-10|- 90 14 81 90|Regular
+Titular|8|38|43|41|22 44 46 26 53|Borussia Mönchengladbach|S|||2026-12-05||||90 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|SV 07 Elversberg|S|||2026-12-06||||- - - - -|
-No juega|0|0|39|37|0 0 0 0 0|SV 07 Elversberg|S|||2026-12-06||||- - - - -|
-No juega|3|0|35|41|49 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||21 - - - -|
-Suplente|4|65|51|47|0 0 0 51 80|Málaga CF|S|||2026-12-07||||0 0 - 90 79|
-Titular|8|40|48|47|37 36 25 0 0|RC Strasbourg Alsace|S|||2026-12-05||||90 90 90 - 0|
+No juega|0|0|0|37|0 0 0 0 0|SV 07 Elversberg|S|||2026-12-06||||- - - - -|
+No juega|3|49|38|40|49 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||21 - - - -|
+Suplente|4|65|53|47|0 0 0 51 80|Málaga CF|S|||2026-12-07||||0 0 - 90 79|
+Titular|8|34|46|47|37 36 25 0 0|RC Strasbourg Alsace|S|||2026-12-05||||90 90 90 - 0|
 No juega|0|0|65|46|0 0 0 0 0|Ipswich Town FC|S|||2026-12-05||||- - - - -|
-Titular|7|59|49|44|49 94 22 77 0|Hamburger SV|S|||2026-12-05||||90 90 90 89 -|
-Titular|10|65|54|51|40 53 80 62 75|TSG Hoffenheim|S|||2026-12-05||||90 83 90 90 90|
+Regular|7|60|49|44|49 94 22 77 0|Hamburger SV|S|||2026-12-05||||90 90 90 89 -|
+Titular|10|62|53|51|40 53 80 62 75|TSG Hoffenheim|S|||2026-12-05||||90 83 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||- - - - -|
-Regular|7|36|42|43|40 41 40 29 34|1. FC Union Berlin|S|||2026-12-05||||23 76 73 45 29|
-Lesionado|9|35|41|52|0 27 35 38 16|FC Schalke 04|S|||2026-12-06|Illness|2026-12-06|2026-12-12|- 15 4 70 90|Suplente
-No juega|2|34|51|56|0 0 0 0 34|RB Leipzig|S||56|2026-12-05||||- 0 - - 17|
-Titular|6|81|68|68|63 0 0 92 67|FC Lorient|S|||2026-12-05||||90 - - 72 90|
+Regular|7|37|43|43|40 41 40 29 34|1. FC Union Berlin|S|||2026-12-05||||23 76 73 45 29|
+Lesionado|9|29|41|52|0 27 35 38 16|FC Schalke 04|S|||2026-12-06|Illness|2026-12-06|2026-12-12|- 15 4 70 90|Suplente
+No juega|2|34|51|55|0 0 0 0 0|RB Leipzig|S|||2026-12-08||||0 - 0 - -|
+Titular|6|74|67|67|63 0 0 92 67|FC Lorient|S|||2026-12-05||||90 - - 72 90|
 Lesionado|6|45|43|45|0 31 58 45 46|RC Strasbourg Alsace|S|||2026-12-05|Unknown|2026-11-29||- 34 90 90 66|Regular
-Regular|6|48|43|44|0 0 0 27 65|FC Augsburg|H|||2026-12-05||||- - - 90 90|
-Súper suplente|7|36|45|45|35 29 46 36 35|Arsenal FC|S||43|2026-12-06||||9 11 32 65 20|
-Suplente|5|54|56|56|34 60 33 70 0|Brentford FC|S|||2026-12-05||||5 2 3 9 -|
-Titular|10|52|55|48|39 58 85 50 35|Bayer 04 Leverkusen|S|||2026-12-05||||90 90 82 90 90|
-Regular|7|70|61|53|45 43 0 0 0|Athletic Club|H|||2026-12-06||||90 90 0 - 0|
+Regular|6|46|43|44|0 0 0 27 65|FC Augsburg|H|||2026-12-05||||- - - 90 90|
+Suplente|7|36|45|45|35 29 46 36 35|Arsenal FC|S||44|2026-12-06||||9 11 32 65 20|
+Suplente|5|49|52|52|34 60 33 70 0|Brentford FC|S||51|2026-12-05||||5 2 3 9 -|
+Regular|10|53|53|48|39 58 85 50 35|Bayer 04 Leverkusen|S|||2026-12-05||||90 90 82 90 90|
+Regular|7|44|59|52|45 43 0 0 0|Athletic Club|H|||2026-12-06||||90 90 0 - 0|
 No juega|3|0|34|35|0 0 0 0 0|Stade Brestois 29|S|||2026-12-06||||0 0 0 0 0|
-Regular|7|47|50|55|0 38 37 64 0|Tottenham Hotspur FC|S|||2026-12-06||||0 90 1 90 0|
-No juega|3|51|48|61|0 0 0 0 0|Real Racing Club de Santander|H|||2026-12-05||||- - - - -|
+Regular|7|46|47|54|0 38 37 64 0|Tottenham Hotspur FC|S|||2026-12-06||||0 90 1 90 0|
+Lesionado|3|0|49|61|0 0 0 0 0|Real Racing Club de Santander|H|||2026-12-05|Hamstring|2026-10-30|2026-12-20|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Valencia CF|S|||2026-12-06||||- - - - 0|
-Lesionado|3|63|54|45|0 0 0 63 59|Athletic Club|S|||2026-12-06|Calf Injury|2026-11-11|2026-12-14|- - - 90 90|Regular
-No juega|1|43|42|44|0 43 0 0 0|CA Osasuna|S|||2026-12-06||||0 90 0 - -|
-Regular|7|52|46|46|27 38 0 77 45|Brentford FC|S|||2026-12-05||||23 25 - 74 90|
-Titular|8|69|55|53|84 62 100 65 59|Paris FC|S|||2026-12-05||||90 90 90 90 90|
-Suplente|5|34|41|45|0 0 31 0 35|Stade Rennais F.C.|S|||2026-12-06||||0 0 8 0 15|
-Titular|7|43|45|54|38 70 39 32 33|1. FC Union Berlin|S|||2026-12-05||||11 76 61 45 61|
-Titular|10|47|44|40|34 48 59 45 38|Newcastle United FC|S|||2026-12-06||||90 90 90 90 1|
-Regular|9|49|50|51|55 0 33 64 41|Manchester United FC|S||51|2026-12-05||||76 - 90 90 68|
-No juega|2|0|61|54|0 0 0 0 0|FC Augsburg|S|||2026-12-05||||- - - - -|
-Regular|10|52|45|46|82 62 38 65 46|RC Celta|S|||2026-12-05||||45 82 16 67 14|
-Lesionado|4|37|47|41|0 0 0 0 0|Arsenal FC|S||42|2026-12-06|Hamstring|2026-11-16|2026-12-14|- - - - -|No juega
-Titular|9|47|46|46|32 60 27 55 0|Real Racing Club de Santander|S|||2026-12-05||||90 90 90 90 -|
-Titular|9|53|50|53|47 86 59 51 0|Rayo Vallecano|S|||2026-12-05||||90 90 90 90 -|
-No juega|0|0|0|0|0 0 0 0 0|Atlético de Madrid|S||7|2026-12-06||||0 0 0 - -|
-Lesionado|8|39|44|44|0 0 34 38 44|Elche CF|S|||2026-12-06|Illness|2026-12-06||- 0 9 21 22|Suplente
-Titular|10|55|47|50|85 44 61 53 42|Real Racing Club de Santander|S|||2026-12-05||||90 61 76 73 90|
-Suplente|5|34|39|48|38 34 33 0 0|Málaga CF|H|||2026-12-07||||20 14 7 - -|
-Lesionado|8|48|40|41|0 71 34 43 43|Levante UD|H|||2026-12-05|Thigh Injury|2026-11-28|2027-01-18|- 50 78 45 19|Regular
-Suplente|5|35|40|39|0 33 35 0 0|Athletic Club|S|||2026-12-06||||0 18 6 0 0|
-Regular|10|34|37|48|32 27 36 38 28|Málaga CF|H|||2026-12-07||||90 45 14 90 30|
-Lesionado|7|59|51|51|0 0 49 74 51|FC Barcelona|S||50|2026-12-05|Calf Injury|2026-11-30|2027-01-10|- - 65 64 90|Regular
-No juega|3|24|37|36|0 0 0 0 7|Sevilla FC|S|||2026-12-07||||0 0 0 - 63|
-Regular|8|51|49|49|39 59 57 38 0|Real Betis|S||47|2026-12-06||||90 90 45 90 0|
+Lesionado|3|61|54|45|0 0 0 63 59|Athletic Club|S|||2026-12-06|Calf Injury|2026-11-11|2026-12-14|- - - 90 90|Regular
+No juega|1|43|44|44|0 43 0 0 0|CA Osasuna|S|||2026-12-06||||0 90 0 - -|
+Regular|7|47|44|46|27 38 0 77 45|Brentford FC|S||46|2026-12-05||||23 25 - 74 90|
+Titular|8|74|59|54|84 62 100 65 59|Paris FC|S|||2026-12-05||||90 90 90 90 90|
+Suplente|5|33|40|45|0 0 31 0 35|Stade Rennais F.C.|S|||2026-12-06||||0 0 8 0 15|
+Titular|7|42|40|54|38 70 39 32 33|1. FC Union Berlin|S|||2026-12-05||||11 76 61 45 61|
+Titular|10|45|43|41|34 48 59 45 38|Newcastle United FC|S|||2026-12-06||||90 90 90 90 1|
+Titular|9|48|50|51|56 55 0 33 64|Manchester United FC|S||52|2026-12-08||||15 76 - 90 90|
+Lesionado|2|0|61|53|0 0 0 0 0|FC Augsburg|S|||2026-12-05|LCL Knee Injury|2026-10-01|2026-12-13|- - - - -|No juega
+Regular|10|59|48|47|82 62 38 65 46|RC Celta|S|||2026-12-05||||45 82 16 67 14|
+Lesionado|4|0|44|41|0 0 0 0 0|Arsenal FC|S||42|2026-12-06|Hamstring|2026-11-16|2026-12-14|- - - - -|No juega
+Titular|9|43|46|45|32 60 27 55 0|Real Racing Club de Santander|S|||2026-12-05||||90 90 90 90 -|
+Regular|9|61|51|52|47 86 59 51 0|Rayo Vallecano|S|||2026-12-05||||90 90 90 90 -|
+No juega|0|0|0|0|0 0 0 0 0|Atlético de Madrid|S|||2026-12-06||||0 0 0 - -|
+Lesionado|8|39|44|44|0 0 34 38 44|Elche CF|S|||2026-12-06|Illness|2026-12-06|2026-12-12|- 0 9 21 22|Suplente
+Titular|10|57|49|52|85 44 61 53 42|Real Racing Club de Santander|S|||2026-12-05||||90 61 76 73 90|
+Suplente|5|35|40|48|38 34 33 0 0|Málaga CF|H|||2026-12-07||||20 14 7 - -|
+Lesionado|8|48|41|41|0 71 34 43 43|Levante UD|H|||2026-12-05|Thigh Injury|2026-11-28|2027-01-18|- 50 78 45 19|Regular
+Suplente|5|34|36|39|0 33 35 0 0|Athletic Club|S|||2026-12-06||||0 18 6 0 0|
+Regular|10|32|35|47|32 27 36 38 28|Málaga CF|H|||2026-12-07||||90 45 14 90 30|
+Lesionado|6|58|51|51|0 0 0 49 74|FC Barcelona|S|||2026-12-08|Calf Injury|2026-11-30|2027-01-10|- - - 65 64|Suplente
+No juega|3|7|37|36|0 0 0 0 7|Sevilla FC|S|||2026-12-07||||0 0 0 - 63|
+Regular|8|48|49|49|39 59 57 38 0|Real Betis|S|||2026-12-06||||90 90 45 90 0|
 No juega|0|0|0|0|0 0 0 0 0|Málaga CF|H|||2026-12-07||||0 0 0 0 0|
-Titular|10|48|48|53|42 74 40 54 28|Málaga CF|H|||2026-12-07||||90 90 83 66 60|
-Regular|7|53|55|51|48 13 67 67 63|Atlético de Madrid|H||51|2026-12-06||||34 73 34 68 90|
-Regular|10|58|55|51|32 45 52 62 100|Real Sociedad|S|||2026-12-05||||89 31 90 68 90|
-No juega|4|52|56|46|0 0 68 0 0|Real Betis|S||46|2026-12-06||||0 0 90 0 0|
+Regular|10|48|46|53|42 74 40 54 28|Málaga CF|H|||2026-12-07||||90 90 83 66 60|
+Regular|7|52|55|51|48 13 67 67 63|Atlético de Madrid|H|||2026-12-06||||34 73 34 68 90|
+Regular|10|58|55|49|32 45 52 62 100|Real Sociedad|S|||2026-12-05||||89 31 90 68 90|
+No juega|4|68|58|47|0 0 68 0 0|Real Betis|S|||2026-12-06||||0 0 90 0 0|
 No juega|0|0|0|35|0 0 0 0 0|Le Mans FC|H|||2026-12-05||||- - - - -|
-Titular|6|65|49|42|7 70 0 0 42|Getafe CF|H|||2026-12-06||||90 90 - - 90|
+Sancionado|6|40|47|41|7 70 0 0 42|Getafe CF|H|||2026-12-06||||90 90 - - 90|Regular
 Regular|9|53|52|51|42 51 0 52 67|RC Celta|H|||2026-12-05||||90 90 0 90 90|
-Regular|10|34|36|42|24 9 60 33 43|RC Celta|S|||2026-12-05||||90 67 67 14 45|
-Titular|9|55|54|54|19 39 73 40 81|RC Celta|S|||2026-12-05||||45 90 90 90 90|
+Regular|10|34|34|41|24 9 60 33 43|RC Celta|S|||2026-12-05||||90 67 67 14 45|
+Titular|9|50|51|53|19 39 73 40 81|RC Celta|S|||2026-12-05||||45 90 90 90 90|
 No juega|0|0|34|30|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05||||0 0 0 0 0|
-Titular|9|46|40|40|70 73 35 39 42|CA Osasuna|S|||2026-12-06||||80 90 25 68 69|
-Suplente|9|36|39|41|35 0 38 36 35|Real Club Deportivo de La Coruña|H|||2026-12-05||||1 0 45 1 1|
-Regular|10|40|45|49|37 23 42 48 37|Málaga CF|S|||2026-12-07||||20 45 30 82 90|
-Suplente|6|35|44|48|44 35 0 0 0|Villarreal CF|H||49|2026-12-05||||22 4 - - -|
-Lesionado|6|44|49|39|0 0 0 44 44|Elche CF|S|||2026-12-06|Groin Injury|2026-11-20|2026-12-21|- - - 90 22|Suplente
-Súper suplente|6|39|39|39|33 39 48 32 39|Athletic Club|H|||2026-12-06||||45 18 69 4 13|
-No juega|0|0|34|35|0 0 0 0 0|FC Barcelona|S||38|2026-12-05||||- - - - -|
-Lesionado|4|40|40|39|0 0 36 0 23|D. Alavés|S|||2026-12-04|Hamstring|2026-11-22|2026-12-21|- - 12 0 16|Suplente
-Suplente|6|43|39|37|0 30 0 34 36|D. Alavés|S|||2026-12-04||||0 13 0 5 35|
-No juega|1|34|37|40|0 34 0 0 0|RC Celta|S|||2026-12-05||||0 8 - - -|
-No juega|2|0|58|45|0 0 0 0 0|Villarreal CF|S||51|2026-12-05||||- - - - -|
+Titular|9|52|43|42|70 73 35 39 42|CA Osasuna|S|||2026-12-06||||80 90 25 68 69|
+Suplente|9|36|39|40|35 0 38 36 35|Real Club Deportivo de La Coruña|H|||2026-12-05||||1 0 45 1 1|
+Regular|10|38|43|48|37 23 42 48 37|Málaga CF|S|||2026-12-07||||20 45 30 82 90|
+Suplente|6|39|45|48|74 44 35 0 0|Villarreal CF|H|||2026-12-08||||63 22 4 - -|
+Lesionado|6|44|45|39|0 0 0 44 44|Elche CF|S|||2026-12-06|Groin Injury|2026-11-20|2026-12-21|- - - 90 22|Suplente
+Súper suplente|6|38|38|38|33 39 48 32 39|Athletic Club|H|||2026-12-06||||45 18 69 4 13|
+Lesionado|0|0|34|35|0 0 0 0 0|FC Barcelona|S|||2026-12-08|Thigh Injury|2026-11-22|2026-12-20|- - - - -|No juega
+Lesionado|4|30|46|39|0 0 36 0 23|D. Alavés|S|||2026-12-04|Hamstring|2026-11-22|2026-12-21|- - 12 0 16|Suplente
+Suplente|6|33|39|37|0 30 0 34 36|D. Alavés|S|||2026-12-04||||0 13 0 5 35|
+No juega|1|34|38|40|0 34 0 0 0|RC Celta|S|||2026-12-05||||0 8 - - -|
+No juega|1|0|58|45|0 0 0 0 0|Villarreal CF|S|||2026-12-08||||0 - - - -|
 Lesionado|0|0|35|39|0 0 0 0 0|Málaga CF|S|||2026-12-07|ACL Knee Injury|2026-09-04|2027-05-31|- - - - -|No juega
-No juega|0|0|44|49|0 0 0 0 0|Valencia CF|H|||2026-12-06||||0 - 0 - 0|
-Titular|9|39|46|44|37 41 44 32 47|Villarreal CF|S||47|2026-12-05||||68 90 75 25 64|
-Titular|10|42|48|46|33 31 40 37 42|Elche CF|H|||2026-12-06||||90 85 90 69 90|
-Titular|5|83|78|61|58 80 83 0 84|Villarreal CF|S||64|2026-12-05||||90 90 90 0 90|
-No juega|2|0|37|39|32 0 0 0 0|D. Alavés|H|||2026-12-04||||4 0 0 0 0|
-No juega|6|31|32|34|0 0 0 0 32|CA Osasuna|S|||2026-12-06||||0 0 0 0 12|
-Lesionado|6|38|39|53|0 0 0 32 0|RCD Espanyol de Barcelona|S|||2026-12-04|ACL Knee Injury|2026-11-18|2027-05-31|- - - 63 -|No juega
-Regular|6|39|43|43|0 0 46 0 58|Getafe CF|S|||2026-12-06||||- - 90 90 90|
-Titular|9|50|44|42|33 41 52 0 63|Getafe CF|S|||2026-12-06||||90 90 90 - 90|
+No juega|0|0|33|49|0 0 0 0 0|Valencia CF|H|||2026-12-06||||0 - 0 - 0|
+Titular|9|40|45|44|37 37 41 44 32|Villarreal CF|S|||2026-12-08||||27 68 90 75 25|
+Regular|10|36|47|46|33 31 40 37 42|Elche CF|H|||2026-12-06||||90 85 90 69 90|
+Titular|5|77|74|61|39 58 80 83 0|Villarreal CF|S|||2026-12-08||||90 90 90 90 0|
+No juega|2|32|35|38|32 0 0 0 0|D. Alavés|H|||2026-12-04||||4 0 0 0 0|
+No juega|6|32|32|34|0 0 0 0 32|CA Osasuna|S|||2026-12-06||||0 0 0 0 12|
+Lesionado|6|32|37|54|0 0 0 32 0|RCD Espanyol de Barcelona|S|||2026-12-04|ACL Knee Injury|2026-11-18|2027-05-31|- - - 63 -|No juega
+Lesionado|6|34|44|43|0 0 46 0 58|Getafe CF|S|||2026-12-06|Leg Injury|2026-12-03|2026-12-11|- - 90 90 90|Regular
+Regular|9|47|43|42|33 41 52 0 63|Getafe CF|S|||2026-12-06||||90 90 90 - 90|
 No juega|0|0|0|0|0 0 0 0 0|RC Celta|H|||2026-12-05||||- - - - 0|
-Titular|8|39|42|44|24 53 0 31 50|Getafe CF|S|||2026-12-06||||83 90 0 90 90|
-Regular|7|62|63|57|11 49 0 46 92|Real Betis|S||54|2026-12-06||||90 90 0 90 90|
-Titular|5|47|44|46|29 42 43 0 55|RCD Espanyol de Barcelona|H|||2026-12-04||||7 74 65 0 61|
-Lesionado|0|0|0|38|0 0 0 0 0|Real Madrid|S||32|2026-12-06|ACL Knee Injury|2026-03-03|2026-12-21|- - - - -|No juega
-No juega|1|72|66|43|0 0 72 0 0|Villarreal CF|S||49|2026-12-05||||0 0 90 0 0|
-Lesionado|0|0|51|44|0 0 0 0 0|D. Alavés|H|||2026-12-04|ACL Knee Injury|2026-09-03|2027-05-31|- - - - -|No juega
-Suplente|5|41|48|45|0 0 53 32 38|Athletic Club|S|||2026-12-06||||0 0 90 1 1|
+Regular|8|40|41|44|24 53 0 31 50|Getafe CF|S|||2026-12-06||||83 90 0 90 90|
+Regular|7|49|55|55|11 49 0 46 92|Real Betis|S|||2026-12-06||||90 90 0 90 90|
+Titular|5|42|42|45|29 42 43 0 55|RCD Espanyol de Barcelona|H|||2026-12-04||||7 74 65 0 61|
+Lesionado|0|0|0|38|0 0 0 0 0|Real Madrid|S|||2026-12-06|ACL Knee Injury|2026-03-03|2026-12-21|- - - - -|No juega
+Regular|2|72|66|43|46 0 0 72 0|Villarreal CF|S|||2026-12-08||||90 0 0 90 0|
+Lesionado|0|0|56|44|0 0 0 0 0|D. Alavés|H|||2026-12-04|ACL Knee Injury|2026-09-03|2027-05-31|- - - - -|No juega
+Suplente|5|41|46|45|0 0 53 32 38|Athletic Club|S|||2026-12-06||||0 0 90 1 1|
 Lesionado|0|0|0|42|0 0 0 0 0|Elche CF|S|||2026-12-06|Unknown|2026-11-19|2026-12-12|- - - - -|No juega
-Titular|10|50|53|57|54 30 21 48 91|Real Club Deportivo de La Coruña|S|||2026-12-05||||89 34 60 72 89|
-Regular|8|51|57|51|27 55 0 34 62|Real Betis|S||50|2026-12-06||||90 90 0 90 90|
-Lesionado|7|44|52|51|0 0 0 41 43|Málaga CF|S|||2026-12-07|Hamstring|2026-11-08|2027-03-15|- - - 24 90|Suplente
-Súper suplente|3|40|50|48|18 31 49 0 0|RC Celta|H|||2026-12-05||||45 90 23 0 -|
-Lesionado|0|0|18|45|0 0 0 0 0|Málaga CF|H|||2026-12-07|Knee Injury|2026-07-26|2027-02-01|- - - - -|No juega
+Titular|10|49|54|57|54 30 21 48 91|Real Club Deportivo de La Coruña|S|||2026-12-05||||89 34 60 72 89|
+Regular|8|45|56|50|27 55 0 34 62|Real Betis|S|||2026-12-06||||90 90 0 90 90|
+Lesionado|7|42|51|50|0 0 0 41 43|Málaga CF|S|||2026-12-07|Hamstring|2026-11-08|2027-03-15|- - - 24 90|Suplente
+Súper suplente|3|33|45|46|18 31 49 0 0|RC Celta|H|||2026-12-05||||45 90 23 0 -|
+Lesionado|0|0|0|46|0 0 0 0 0|Málaga CF|H|||2026-12-07|Knee Injury|2026-07-26|2027-02-01|- - - - -|No juega
 No juega|0|0|0|39|0 0 0 0 0|Elche CF|H|||2026-12-06||||- - - 0 -|
-Regular|6|34|42|46|0 29 0 41 30|RC Celta|S|||2026-12-05||||45 90 0 76 45|
-Titular|10|54|50|47|69 78 21 50 54|Sevilla FC|S|||2026-12-07||||84 90 90 90 90|
-Suplente|4|35|45|52|45 35 0 0 0|Levante UD|S|||2026-12-05||||9 40 0 0 -|
-No juega|3|30|34|36|0 0 0 0 0|Rayo Vallecano|F|||2026-12-05||||0 0 0 0 0|
-No juega|4|0|44|48|36 0 0 0 0|Elche CF|S|||2026-12-06||||7 0 - - -|
-Regular|7|36|54|50|94 0 32 0 0|Atlético de Madrid|S||49|2026-12-06||||90 - 90 0 -|
+Regular|6|25|37|44|0 29 0 41 30|RC Celta|S|||2026-12-05||||45 90 0 76 45|
+Titular|10|54|51|48|69 78 21 50 54|Sevilla FC|S|||2026-12-07||||84 90 90 90 90|
+Suplente|4|40|45|51|45 35 0 0 0|Levante UD|S|||2026-12-05||||9 40 0 0 -|
+No juega|3|0|30|36|0 0 0 0 0|Rayo Vallecano|F|||2026-12-05||||0 0 0 0 0|
+No juega|4|36|43|48|36 0 0 0 0|Elche CF|S|||2026-12-06||||7 0 - - -|
+Regular|7|63|58|51|94 0 32 0 0|Atlético de Madrid|S|||2026-12-06||||90 - 90 0 -|
 ?
-Lesionado|8|50|51|50|0 0 51 71 41|Málaga CF|S|||2026-12-07|Hamstring|2026-12-04|2026-12-21|- 0 90 82 80|Regular
-No juega|3|35|43|48|26 0 0 0 0|Málaga CF|H|||2026-12-07||||10 0 0 0 0|
-Titular|9|46|42|42|34 54 28 56 24|Levante UD|S|||2026-12-05||||90 90 68 77 81|
-Regular|9|47|45|41|29 37 36 62 36|RC Celta|S|||2026-12-05||||73 24 74 76 90|
-Regular|4|59|58|50|66 42 76 0 0|Real Betis|S||50|2026-12-06||||70 63 63 0 -|
-Suplente|7|63|52|47|60 0 0 0 80|Real Betis|S||46|2026-12-06||||32 - - - 21|
+Lesionado|8|55|51|51|0 0 51 71 41|Málaga CF|S|||2026-12-07|Hamstring|2026-12-04|2026-12-21|- 0 90 82 80|Regular
+No juega|3|26|39|47|26 0 0 0 0|Málaga CF|H|||2026-12-07||||10 0 0 0 0|
+Titular|9|39|42|41|34 54 28 56 24|Levante UD|S|||2026-12-05||||90 90 68 77 81|
+Regular|9|40|44|40|29 37 36 62 36|RC Celta|S|||2026-12-05||||73 24 74 76 90|
+Regular|4|61|59|51|66 42 76 0 0|Real Betis|S|||2026-12-06||||70 63 63 0 -|
+Suplente|7|70|52|48|60 0 0 0 80|Real Betis|S|||2026-12-06||||32 - - - 21|
 Regular|9|31|37|38|33 31 27 31 35|D. Alavés|H|||2026-12-04||||23 31 14 60 90|
-Titular|10|46|40|43|51 37 68 76 16|Real Club Deportivo de La Coruña|H|||2026-12-05||||90 90 90 90 90|
-Titular|9|40|43|45|43 44 35 24 47|Real Racing Club de Santander|S|||2026-12-05||||89 90 90 45 82|
-Regular|9|58|60|53|30 60 80 31 0|Real Sociedad|S|||2026-12-05||||62 90 90 71 0|
-Regular|6|51|57|54|33 42 0 0 60|RC Celta|S|||2026-12-05||||90 90 0 0 90|
-Titular|10|46|50|48|39 48 39 39 57|D. Alavés|S|||2026-12-04||||90 90 90 45 90|
-No juega|0|0|0|43|0 0 0 0 0|Real Betis|S||35|2026-12-06||||- - - - 0|
-Titular|6|45|44|44|33 73 50 20 37|Athletic Club|S|||2026-12-06||||70 62 85 25 1|
-Regular|8|40|45|43|22 39 39 0 0|Málaga CF|S|||2026-12-07||||56 90 90 0 -|
-No juega|3|40|34|39|0 0 36 0 0|Real Betis|S||38|2026-12-06||||0 0 45 0 -|
-Súper suplente|7|37|37|39|39 40 36 39 34|Atlético de Madrid|H||40|2026-12-06||||34 17 20 19 23|
-No juega|4|38|47|42|0 0 41 0 0|RCD Espanyol de Barcelona|S|||2026-12-04||||0 0 5 0 0|
-Suplente|6|36|40|38|0 0 38 36 0|Getafe CF|S|||2026-12-06||||0 0 63 23 -|
-Regular|9|51|59|53|55 32 71 38 79|Real Betis|H||51|2026-12-06||||90 45 90 90 90|
-Titular|10|46|48|47|44 42 38 49 39|Elche CF|S|||2026-12-06||||59 76 81 69 68|
+Titular|10|49|41|43|51 37 68 76 16|Real Club Deportivo de La Coruña|H|||2026-12-05||||90 90 90 90 90|
+Titular|9|39|44|44|43 44 35 24 47|Real Racing Club de Santander|S|||2026-12-05||||89 90 90 45 82|
+Regular|9|50|58|53|30 60 80 31 0|Real Sociedad|S|||2026-12-05||||62 90 90 71 0|
+Regular|6|45|54|53|33 42 0 0 60|RC Celta|S|||2026-12-05||||90 90 0 0 90|
+Titular|10|44|52|48|39 48 39 39 57|D. Alavés|S|||2026-12-04||||90 90 90 45 90|
+No juega|0|0|0|42|0 0 0 0 0|Real Betis|S|||2026-12-06||||- - - - 0|
+Titular|6|43|43|44|33 73 50 20 37|Athletic Club|S|||2026-12-06||||70 62 85 25 1|
+Regular|8|34|43|42|22 39 39 0 0|Málaga CF|S|||2026-12-07||||56 90 90 0 -|
+No juega|3|36|35|40|0 0 36 0 0|Real Betis|S|||2026-12-06||||0 0 45 0 -|
+Súper suplente|7|37|37|40|39 40 36 39 34|Atlético de Madrid|H|||2026-12-06||||34 17 20 19 23|
+No juega|4|41|48|42|0 0 41 0 0|RCD Espanyol de Barcelona|S|||2026-12-04||||0 0 5 0 0|
+Suplente|6|37|40|38|0 0 38 36 0|Getafe CF|S|||2026-12-06||||0 0 63 23 -|
+Regular|9|55|59|53|55 32 71 38 79|Real Betis|H|||2026-12-06||||90 45 90 90 90|
+Regular|10|42|48|46|44 42 38 49 39|Elche CF|S|||2026-12-06||||59 76 81 69 68|
 No juega|3|60|52|55|0 0 0 60 0|Real Sociedad|S|||2026-12-05||||0 0 0 90 0|
-Regular|8|53|53|48|67 44 75 35 57|Real Sociedad|S|||2026-12-05||||90 90 90 3 90|
-Titular|10|55|49|48|51 88 65 61 26|Levante UD|S|||2026-12-05||||90 90 90 90 90|
+Regular|8|55|54|48|67 44 75 35 57|Real Sociedad|S|||2026-12-05||||90 90 90 3 90|
+Titular|10|58|49|48|51 88 65 61 26|Levante UD|S|||2026-12-05||||90 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|Levante UD|O|||2026-12-05||||0 0 0 0 0|
-Súper suplente|4|37|41|38|21 29 45 38 0|Rayo Vallecano|H|||2026-12-05||||28 17 62 10 0|
-No juega|3|0|43|50|0 0 0 0 0|Villarreal CF|H||51|2026-12-05||||- - - - -|
-Titular|10|44|44|42|32 38 45 44 62|Rayo Vallecano|H|||2026-12-05||||62 17 28 90 90|
+Súper suplente|4|33|32|37|21 29 45 38 0|Rayo Vallecano|H|||2026-12-05||||28 17 62 10 0|
+No juega|2|0|43|50|0 0 0 0 0|Villarreal CF|H|||2026-12-08||||0 - - - -|
+Regular|10|44|43|42|32 38 45 44 62|Rayo Vallecano|H|||2026-12-05||||62 17 28 90 90|
 Lesionado|0|0|0|0|0 0 0 0 0|Athletic Club|H|||2026-12-06|ACL Knee Injury|2026-05-14|2027-01-04|- - - - -|No juega
 Titular|9|54|47|51|37 39 81 58 0|D. Alavés|S|||2026-12-04||||86 90 90 90 0|
-Suplente|8|41|44|48|37 39 31 0 60|Real Madrid|S||46|2026-12-06||||2 7 30 0 11|
-Suplente|8|45|40|41|30 66 35 0 0|Valencia CF|S|||2026-12-06||||6 22 7 0 0|
-Regular|7|37|40|43|47 40 11 0 19|Real Sociedad|S|||2026-12-05||||90 90 90 0 90|
-Súper suplente|10|48|50|46|63 32 66 36 70|Villarreal CF|H||49|2026-12-05||||5 4 75 14 27|
-Regular|5|41|40|41|70 0 42 40 0|RCD Espanyol de Barcelona|H|||2026-12-04||||70 0 57 78 0|
-No juega|2|38|45|42|0 38 0 0 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||0 9 - - -|
-Suplente|8|37|43|45|0 46 33 32 0|RC Celta|S|||2026-12-05||||0 66 16 45 0|
-Titular|9|36|43|48|47 44 0 8 51|Valencia CF|S|||2026-12-06||||90 90 - 79 90|
-Regular|8|40|48|45|95 61 28 40 0|Atlético de Madrid|S||47|2026-12-06||||90 37 34 33 0|
-Súper suplente|9|42|52|48|37 0 36 33 25|Real Sociedad|S|||2026-12-05||||15 - 45 22 78|
-Titular|8|62|53|48|23 56 97 55 0|RCD Espanyol de Barcelona|S|||2026-12-04||||7 90 85 90 0|
-Lesionado|1|0|37|47|0 0 0 0 0|Athletic Club|H|||2026-12-06|ACL Knee Injury|2026-10-18|2027-05-31|- - - - -|No juega
-Titular|10|50|49|47|36 47 33 69 38|D. Alavés|S|||2026-12-04||||67 64 76 90 35|
-Regular|7|47|47|43|0 53 42 0 46|RCD Espanyol de Barcelona|S|||2026-12-04||||- 83 65 - 61|
-Titular|6|49|38|41|64 36 59 51 59|Real Racing Club de Santander|S|||2026-12-05||||90 61 90 90 61|
-Titular|9|42|46|45|38 43 0 51 66|Villarreal CF|H||47|2026-12-05||||90 90 0 90 90|
+Suplente|8|42|43|49|37 39 31 0 60|Real Madrid|S|||2026-12-06||||2 7 30 0 11|
+Suplente|8|44|40|41|30 66 35 0 0|Valencia CF|S|||2026-12-06||||6 22 7 0 0|
+Regular|7|29|40|43|47 40 11 0 19|Real Sociedad|S|||2026-12-05||||90 90 90 0 90|
+Súper suplente|10|53|50|46|89 63 32 66 36|Villarreal CF|H|||2026-12-08||||63 5 4 75 14|
+Regular|5|50|40|42|70 0 42 40 0|RCD Espanyol de Barcelona|H|||2026-12-04||||70 0 57 78 0|
+No juega|2|38|41|42|0 38 0 0 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||0 9 - - -|
+Suplente|8|37|43|44|0 46 33 32 0|RC Celta|S|||2026-12-05||||0 66 16 45 0|
+Titular|9|38|43|49|47 44 0 8 51|Valencia CF|S|||2026-12-06||||90 90 - 79 90|
+Regular|8|56|50|47|95 61 28 40 0|Atlético de Madrid|S|||2026-12-06||||90 37 34 33 0|
+Súper suplente|9|33|52|49|37 0 36 33 25|Real Sociedad|S|||2026-12-05||||15 - 45 22 78|
+Titular|8|58|50|47|23 56 97 55 0|RCD Espanyol de Barcelona|S|||2026-12-04||||7 90 85 90 0|
+Lesionado|1|0|39|48|0 0 0 0 0|Athletic Club|H|||2026-12-06|ACL Knee Injury|2026-10-18|2027-05-31|- - - - -|No juega
+Titular|10|44|48|47|36 47 33 69 38|D. Alavés|S|||2026-12-04||||67 64 76 90 35|
+Regular|7|47|47|42|0 53 42 0 46|RCD Espanyol de Barcelona|S|||2026-12-04||||- 83 65 - 61|
+Titular|6|54|42|43|64 36 59 51 59|Real Racing Club de Santander|S|||2026-12-05||||90 61 90 90 61|
+Regular|8|49|45|45|0 38 43 0 51|Villarreal CF|H|||2026-12-08||||0 90 90 0 90|
 Titular|8|44|49|53|47 42 37 51 46|Athletic Club|S|||2026-12-06||||45 72 21 65 90|
-Suplente|6|48|47|52|0 0 39 63 0|Real Madrid|S||49|2026-12-06||||0 0 45 10 0|
-Regular|7|40|51|51|0 31 50 15 48|Real Sociedad|H|||2026-12-05||||0 90 73 23 68|
-Titular|8|51|48|44|36 47 39 0 0|Sevilla FC|H|||2026-12-07||||90 90 90 0 0|
-Suplente|6|45|45|45|0 0 38 33 65|Real Betis|S||44|2026-12-06||||0 0 3 10 12|
-Titular|8|48|42|44|68 26 68 71 37|Real Racing Club de Santander|S|||2026-12-05||||59 79 90 88 90|
+Suplente|6|51|47|53|0 0 39 63 0|Real Madrid|S|||2026-12-06||||0 0 45 10 0|
+Titular|7|36|51|51|0 31 50 15 48|Real Sociedad|H|||2026-12-05||||0 90 73 23 68|
+Titular|8|41|44|44|36 47 39 0 0|Sevilla FC|H|||2026-12-07||||90 90 90 0 0|
+Suplente|6|45|43|45|0 0 38 33 65|Real Betis|S|||2026-12-06||||0 0 3 10 12|
+Titular|8|54|45|46|68 26 68 71 37|Real Racing Club de Santander|S|||2026-12-05||||59 79 90 88 90|
 No juega|0|0|0|0|0 0 0 0 0|Getafe CF|H|||2026-12-06||||0 0 0 0 0|
-Suplente|3|39|47|46|45 39 0 0 0|Elche CF|S|||2026-12-06||||7 14 0 0 0|
-Lesionado|8|47|44|48|0 0 52 34 62|Rayo Vallecano|H|||2026-12-05|Unknown|2026-12-05||- 0 70 79 90|Regular
-Lesionado|8|46|45|42|0 74 43 35 43|Real Racing Club de Santander|S|||2026-12-05|Hamstring|2026-12-02|2027-01-04|- 29 14 45 30|Suplente
-No juega|2|0|32|35|0 0 0 0 0|Getafe CF|S|||2026-12-06||||- 0 - 0 0|
-Súper suplente|6|50|54|49|34 34 0 66 0|FC Barcelona|S||50|2026-12-05||||56 4 0 90 0|
-No juega|1|0|38|42|0 0 0 0 0|Málaga CF|S|||2026-12-07||||- - - - 0|
-No juega|0|0|39|50|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05||||0 - 0 0 0|
-Regular|10|51|48|49|60 36 36 41 95|Real Betis|S||47|2026-12-06||||20 27 27 28 90|
-Sancionado|4|42|39|37|0 0 0 37 28|Elche CF|S|||2026-12-06||||- 0 0 21 66|Suplente
-Lesionado|0|0|0|48|0 0 0 0 0|Getafe CF|S|||2026-12-06|Knee Injury|2026-02-21|2026-12-14|- - - - -|No juega
+Suplente|3|42|46|46|45 39 0 0 0|Elche CF|S|||2026-12-06||||7 14 0 0 0|
+Regular|8|49|44|48|0 0 52 34 62|Rayo Vallecano|H|||2026-12-05|Unknown|2026-12-05|2026-12-10|- 0 70 79 90|
+Lesionado|8|49|45|42|0 74 43 35 43|Real Racing Club de Santander|S|||2026-12-05|Hamstring|2026-12-02|2027-01-04|- 29 14 45 30|Suplente
+Lesionado|2|0|32|35|0 0 0 0 0|Getafe CF|S|||2026-12-06|Muscle Injury|2026-12-06||- 0 - 0 0|No juega
+Suplente|7|45|52|49|36 34 34 0 66|FC Barcelona|S|||2026-12-08||||6 56 4 0 90|
+No juega|1|0|38|43|0 0 0 0 0|Málaga CF|S|||2026-12-07||||- - - - 0|
+No juega|0|0|32|50|0 0 0 0 0|Rayo Vallecano|S|||2026-12-05||||0 - 0 0 0|
+Regular|10|53|45|49|60 36 36 41 95|Real Betis|S|||2026-12-06||||20 27 27 28 90|
+Sancionado|4|32|40|37|0 0 0 37 28|Elche CF|S|||2026-12-06||||- 0 0 21 66|Suplente
+Lesionado|0|0|0|37|0 0 0 0 0|Getafe CF|S|||2026-12-06|Knee Injury|2026-02-21|2026-12-14|- - - - -|No juega
 Lesionado|0|0|0|42|0 0 0 0 0|Real Sociedad|S|||2026-12-05|ACL Knee Injury|2026-02-22|2026-12-20|- - - - -|No juega
-Regular|8|36|49|47|31 32 42 33 0|Málaga CF|S|||2026-12-07||||90 45 76 8 -|
-Súper suplente|8|36|37|38|49 38 32 32 43|CA Osasuna|S|||2026-12-06||||45 4 14 16 90|
+Regular|8|34|49|46|31 32 42 33 0|Málaga CF|S|||2026-12-07||||90 45 76 8 -|
+Súper suplente|8|39|38|39|49 38 32 32 43|CA Osasuna|S|||2026-12-06||||45 4 14 16 90|
 No juega|3|32|32|41|0 0 0 0 32|Sevilla FC|S|||2026-12-07||||0 0 0 0 3|
-Regular|8|34|30|34|39 28 46 34 28|Getafe CF|S|||2026-12-06||||90 70 45 23 45|
-No juega|0|0|59|53|0 0 0 0 0|RC Celta|H|||2026-12-05||||- - - - -|
-Suplente|4|45|43|57|0 0 0 34 61|Villarreal CF|S||55|2026-12-05||||0 0 0 14 14|
-Titular|9|59|55|49|38 42 49 93 25|Real Racing Club de Santander|S|||2026-12-05||||59 90 90 82 60|
-Titular|9|42|46|47|60 38 72 0 34|CA Osasuna|S|||2026-12-06||||73 86 86 0 20|
+Regular|8|35|30|34|39 28 46 34 28|Getafe CF|S|||2026-12-06||||90 70 45 23 45|
+No juega|0|0|61|54|0 0 0 0 0|RC Celta|H|||2026-12-05||||- - - - -|
+Súper suplente|5|48|43|58|83 0 0 0 34|Villarreal CF|S|||2026-12-08||||88 0 0 0 14|
+Sancionado|9|49|54|48|38 42 49 93 25|Real Racing Club de Santander|S|||2026-12-05|Hamstring|2026-12-06|2026-12-20|59 90 90 82 60|Regular
+Titular|9|51|48|48|60 38 72 0 34|CA Osasuna|S|||2026-12-06||||73 86 86 0 20|
 Lesionado|0|0|0|36|0 0 0 0 0|D. Alavés|S|||2026-12-04|ACL Knee Injury|2026-09-08|2027-04-05|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Levante UD|O|||2026-12-05||||0 0 - - -|
-No juega|0|0|0|0|0 0 0 0 0|AFC Bournemouth|H|||2026-12-05||||- - - - -|
-No juega|5|35|31|30|0 0 0 35 0|Getafe CF|S|||2026-12-06||||- 0 0 45 0|
-Lesionado|3|42|36|41|0 0 36 48 0|Eintracht Frankfurt|S|||2026-12-05|Ankle Injury|2026-12-03|2026-12-13|- - 26 45 -|Suplente
-Regular|5|35|45|53|73 45 22 39 0|RC Lens|S||51|2026-12-05||||90 16 90 18 -|
-Lesionado|6|53|47|39|0 0 0 33 60|LOSC Lille|S||42|2026-12-05|Muscle Injury|2026-11-22||- - - 52 90|Suplente
-Titular|3|67|65|63|20 76 59 0 0|Málaga CF|S|||2026-12-07||||90 90 90 - -|
-Titular|10|35|37|40|95 28 35 42 39|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 56 90 90 56|
+No juega|0|0|0|0|0 0 0 0 0|AFC Bournemouth|H||8|2026-12-05||||- - - - -|
+Lesionado|5|35|31|30|0 0 0 35 0|Getafe CF|S|||2026-12-06|Knee Injury|2026-12-06||- 0 0 45 0|No juega
+Lesionado|3|42|35|41|0 0 36 48 0|Eintracht Frankfurt|S|||2026-12-05|Ankle Injury|2026-12-03|2026-12-13|- - 26 45 -|Suplente
+Regular|5|45|44|54|73 45 22 39 0|RC Lens|S|||2026-12-05||||90 16 90 18 -|
+Lesionado|6|46|47|39|0 0 0 33 60|LOSC Lille|S|||2026-12-05|Muscle Injury|2026-11-22||- - - 52 90|Suplente
+Titular|3|51|51|61|17 76 59 0 0|Málaga CF|S|||2026-12-07||||90 90 90 - -|
+Titular|10|48|40|42|95 28 35 42 39|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 56 90 90 56|
 No juega|0|0|0|43|0 0 0 0 0|Real Racing Club de Santander|S|||2026-12-05||||0 0 0 0 0|
-Titular|10|67|57|51|30 66 96 74 31|Real Racing Club de Santander|S|||2026-12-05||||90 89 86 90 60|
+Titular|10|60|55|49|30 66 96 74 31|Real Racing Club de Santander|S|||2026-12-05||||90 89 86 90 60|
 No juega|2|37|31|41|0 0 37 0 0|Real Racing Club de Santander|S|||2026-12-05||||0 0 1 0 0|
-No juega|0|0|0|39|0 0 0 0 0|Real Madrid|S||32|2026-12-06||||0 0 0 - -|
-Regular|10|45|50|48|41 50 46 35 49|RC Celta|S|||2026-12-05||||45 82 23 45 45|
+No juega|0|0|0|39|0 0 0 0 0|Real Madrid|S|||2026-12-06||||0 0 0 - -|
+Regular|10|44|49|48|41 50 46 35 49|RC Celta|S|||2026-12-05||||45 82 23 45 45|
 No juega|1|0|36|46|0 0 0 0 0|Real Racing Club de Santander|S|||2026-12-05||||0 0 0 0 0|
-Titular|10|68|57|53|84 74 71 71 56|Olympique de Marseille|S|||2026-12-06||||90 90 90 90 90|
-Titular|10|44|52|46|40 50 40 78 8|D. Alavés|S|||2026-12-04||||90 90 90 90 90|
-Titular|10|47|49|47|70 55 82 25 21|Valencia CF|S|||2026-12-06||||90 90 90 90 90|
-No juega|5|60|49|51|0 0 0 0 0|RC Lens|S||51|2026-12-05||||- - 0 0 0|
-Súper suplente|8|41|42|42|38 40 0 66 37|RC Lens|S||43|2026-12-05||||13 62 - 59 22|
-Titular|10|49|46|49|52 39 27 79 55|OGC Nice|S|||2026-12-06||||90 90 90 90 90|
-No juega|0|0|39|45|0 0 0 0 0|RC Celta|S|||2026-12-05||||0 0 - - -|
-No juega|1|34|33|34|0 34 0 0 0|RC Celta|H|||2026-12-05||||0 8 0 0 -|
+Titular|10|71|59|55|84 74 71 71 56|Olympique de Marseille|S|||2026-12-06||||90 90 90 90 90|
+Titular|10|43|51|46|40 50 40 78 8|D. Alavés|S|||2026-12-04||||90 90 90 90 90|
+Titular|10|50|49|48|70 55 82 25 21|Valencia CF|S|||2026-12-06||||90 90 90 90 90|
+No juega|5|0|49|51|0 0 0 0 0|RC Lens|S|||2026-12-05||||- - 0 0 0|
+Súper suplente|8|45|41|42|38 40 0 66 37|RC Lens|S|||2026-12-05||||13 62 - 59 22|
+Titular|10|50|46|49|52 39 27 79 55|OGC Nice|S|||2026-12-06||||90 90 90 90 90|
+No juega|0|0|39|44|0 0 0 0 0|RC Celta|S|||2026-12-05||||0 0 - - -|
+No juega|1|34|34|34|0 34 0 0 0|RC Celta|H|||2026-12-05||||0 8 0 0 -|
 No juega|0|0|0|50|0 0 0 0 0|AS Monaco|S|||2026-12-05||||- - - 0 0|
-Súper suplente|8|37|48|48|56 31 0 37 0|FC Schalke 04|S|||2026-12-06||||75 15 0 51 -|
-Regular|9|34|30|37|15 23 0 36 38|Levante UD|H|||2026-12-05||||64 75 0 34 19|
-Titular|9|51|51|47|64 73 0 34 63|Real Madrid|H||46|2026-12-06||||90 90 0 20 79|
-Titular|10|39|49|48|34 34 38 34 38|Getafe CF|H|||2026-12-06||||84 90 90 45 90|
+Súper suplente|8|41|49|48|56 31 0 37 0|FC Schalke 04|S|||2026-12-06||||75 15 0 51 -|
+Regular|9|28|29|36|15 23 0 36 38|Levante UD|H|||2026-12-05||||64 75 0 34 19|
+Regular|9|58|52|48|64 73 0 34 63|Real Madrid|H|||2026-12-06||||90 90 0 20 79|
+Regular|10|36|47|48|34 34 38 34 38|Getafe CF|H|||2026-12-06||||84 90 90 45 90|
 No juega|0|0|0|0|0 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||- - - - -|
-Titular|10|50|50|47|60 62 46 36 34|Sevilla FC|S|||2026-12-07||||90 89 90 90 72|
-Regular|8|51|45|43|45 43 76 0 36|D. Alavés|H|||2026-12-04||||90 59 90 0 55|
-Suplente|4|15|42|43|38 29 0 0 0|Real Madrid|F||42|2026-12-06||||19 10 0 0 0|
-Titular|8|41|48|54|41 35 60 24 44|1. FC Köln|S|||2026-12-05||||90 12 90 90 90|
-Titular|10|57|59|53|60 60 25 100 51|AS Monaco|H|||2026-12-05||||90 77 57 90 90|
-Suplente|4|38|38|45|34 0 42 0 34|Brighton & Hove Albion FC|S|||2026-12-05||||22 0 23 - 23|
+Titular|10|47|52|47|60 62 46 36 34|Sevilla FC|S|||2026-12-07||||90 89 90 90 72|
+Regular|8|50|45|43|45 43 76 0 36|D. Alavés|H|||2026-12-04||||90 59 90 0 55|
+Suplente|4|34|40|44|38 29 0 0 0|Real Madrid|F|||2026-12-06||||19 10 0 0 0|
+Titular|8|41|48|53|41 35 60 24 44|1. FC Köln|S|||2026-12-05||||90 12 90 90 90|
+Regular|10|59|58|53|60 60 25 100 51|AS Monaco|H|||2026-12-05||||90 77 57 90 90|
+Suplente|4|37|37|45|34 0 42 0 34|Brighton & Hove Albion FC|S||44|2026-12-05||||22 0 23 - 23|
 Regular|10|35|39|39|37 39 32 31 35|FC Lorient|H|||2026-12-05||||1 28 62 66 24|
-No juega|1|35|36|42|0 0 0 35 0|Levante UD|S|||2026-12-05||||0 0 0 45 0|
-Titular|10|63|52|52|68 92 35 77 38|Coventry City FC|S|||2026-12-05||||90 89 63 90 86|
-Titular|9|49|56|53|29 35 76 39 46|Leeds United FC|S|||2026-12-05||||90 90 90 90 90|
-No juega|5|69|43|42|0 0 0 69 0|FC Barcelona|S||43|2026-12-05||||0 0 - 64 0|
-Titular|10|36|39|48|24 30 31 49 32|Málaga CF|S|||2026-12-07||||90 90 90 90 90|
-Regular|10|51|53|58|66 38 75 78 40|FC Barcelona|S||56|2026-12-05||||72 86 84 76 22|
-Titular|10|54|50|49|42 84 36 37 66|Rayo Vallecano|H|||2026-12-05||||90 90 90 90 90|
-Titular|10|44|48|48|49 49 27 64 42|Real Racing Club de Santander|H|||2026-12-05||||90 90 90 90 90|
-Regular|9|44|44|48|73 38 36 68 44|FC Barcelona|S||48|2026-12-05||||90 28 6 90 68|
-Lesionado|5|47|43|47|0 0 0 0 38|FC Barcelona|S||46|2026-12-05|Hip Injury|2026-11-27|2026-12-13|- - - 0 89|No juega
-Titular|10|63|58|52|63 46 58 51 73|Rayo Vallecano|S|||2026-12-05||||90 90 80 79 79|
-Lesionado|2|0|52|52|0 0 0 0 0|FC Barcelona|S||51|2026-12-05|Ankle Injury|2026-10-26|2026-12-14|- - - - -|No juega
-Titular|8|83|73|73|63 81 96 80 100|RCD Espanyol de Barcelona|O|||2026-12-04||||90 90 90 90 90|
-Titular|8|54|52|59|42 37 58 76 56|Levante UD|O|||2026-12-05||||90 90 90 90 90|
-Titular|10|52|47|44|33 49 57 35 49|Tottenham Hotspur FC|O|||2026-12-06||||1 90 90 1 90|
+No juega|1|35|36|44|0 0 0 35 0|Levante UD|S|||2026-12-05||||0 0 0 45 0|
+Titular|10|62|53|53|68 92 35 77 38|Coventry City FC|S||51|2026-12-05||||90 89 63 90 86|
+Titular|9|45|53|52|29 35 76 39 46|Leeds United FC|S||51|2026-12-05||||90 90 90 90 90|
+Suplente|5|69|43|40|30 0 0 0 69|FC Barcelona|S|||2026-12-08||||6 0 0 - 64|
+Titular|10|33|37|47|24 30 31 49 32|Málaga CF|S|||2026-12-07||||90 90 90 90 90|
+Titular|10|59|54|58|38 66 38 75 78|FC Barcelona|S|||2026-12-08||||70 72 86 84 76|
+Titular|10|53|48|49|42 84 36 37 66|Rayo Vallecano|H|||2026-12-05||||90 90 90 90 90|
+Titular|10|46|48|49|49 49 27 64 42|Real Racing Club de Santander|H|||2026-12-05||||90 90 90 90 90|
+Titular|9|52|47|50|45 73 38 36 68|FC Barcelona|S|||2026-12-08||||84 90 28 6 90|
+No juega|5|38|40|48|34 0 0 0 0|FC Barcelona|S|||2026-12-08||||20 - - - 0|
+Titular|10|58|58|52|63 46 58 51 73|Rayo Vallecano|S|||2026-12-05||||90 90 80 79 79|
+Lesionado|1|0|53|52|0 0 0 0 0|FC Barcelona|S|||2026-12-08|Ankle Injury|2026-10-26|2026-12-14|- - - - -|No juega
+Titular|8|84|74|71|63 81 96 80 100|RCD Espanyol de Barcelona|O|||2026-12-04||||90 90 90 90 90|
+Titular|8|54|52|58|42 37 58 76 56|Levante UD|O|||2026-12-05||||90 90 90 90 90|
+Regular|10|45|46|44|33 49 57 35 49|Tottenham Hotspur FC|O|||2026-12-06||||1 90 90 1 90|
 No juega|0|0|0|0|0 0 0 0 0|Toulouse FC|H|||2026-12-04||||0 - 0 - -|
 No juega|0|0|0|0|0 0 0 0 0|OGC Nice|O|||2026-12-06||||0 0 0 0 0|
 Suplente|3|36|36|40|0 0 33 0 40|Hull City AFC|O|||2026-12-05||||0 - 3 - 15|
-No juega|2|30|30|46|0 0 0 0 0|FC Barcelona|O||43|2026-12-05||||0 0 0 0 0|
-Suplente|2|30|39|36|34 30 0 0 0|Elche CF|O|||2026-12-06||||17 5 0 0 0|
-No juega|3|0|37|42|0 0 0 0 0|Athletic Club|E|||2026-12-06||||0 0 0 0 0|
-No juega|4|43|44|45|0 0 0 0 0|1. FSV Mainz 05|O|||2026-12-05||||- 0 0 0 0|
-Titular|10|67|56|51|53 55 67 62 92|Elche CF|O|||2026-12-06||||90 90 90 90 90|
-Regular|5|54|54|45|60 40 77 60 39|Chelsea FC|S|||2026-12-05||||29 90 45 64 3|
-Titular|10|55|56|56|66 46 92 36 63|Borussia Dortmund|S||53|2026-12-06||||90 90 89 45 67|
-Titular|9|45|44|42|33 32 38 46 0|FC Schalke 04|S|||2026-12-06||||4 69 81 90 0|
-Titular|9|49|50|52|38 66 44 43 43|FC Schalke 04|S|||2026-12-06||||90 69 86 90 90|
-No juega|2|0|40|43|0 0 0 0 0|Borussia Mönchengladbach|H|||2026-12-05||||0 0 0 0 0|
-Regular|10|62|58|57|48 66 38 61 49|Brighton & Hove Albion FC|S|||2026-12-05||||90 90 90 72 90|
-Regular|6|50|51|54|39 38 43 36 46|Manchester United FC|S||54|2026-12-05||||21 45 70 26 65|
-No juega|0|0|43|49|0 0 0 0 0|Tottenham Hotspur FC|S|||2026-12-06||||- - - - -|
+No juega|2|0|29|45|0 0 0 0 0|FC Barcelona|O|||2026-12-08||||0 0 0 0 0|
+Suplente|2|32|38|36|34 30 0 0 0|Elche CF|O|||2026-12-06||||17 5 0 0 0|
+No juega|3|0|39|42|0 0 0 0 0|Athletic Club|E|||2026-12-06||||0 0 0 0 0|
+No juega|4|0|41|45|0 0 0 0 0|1. FSV Mainz 05|O|||2026-12-05||||- 0 0 0 0|
+Titular|10|66|57|52|53 55 67 62 92|Elche CF|O|||2026-12-06||||90 90 90 90 90|
+Regular|5|55|55|46|60 40 77 60 39|Chelsea FC|S||47|2026-12-05||||29 90 45 64 3|
+Titular|10|61|55|56|66 46 92 36 63|Borussia Dortmund|S|||2026-12-06||||90 90 89 45 67|
+Regular|9|37|41|41|33 32 38 46 0|FC Schalke 04|S|||2026-12-06||||4 69 81 90 0|
+Titular|9|47|49|52|38 66 44 43 43|FC Schalke 04|S|||2026-12-06||||90 69 86 90 90|
+No juega|2|0|39|44|0 0 0 0 0|Borussia Mönchengladbach|H|||2026-12-05||||0 0 0 0 0|
+Regular|10|52|59|57|48 66 38 61 49|Brighton & Hove Albion FC|S||56|2026-12-05||||90 90 90 72 90|
+Regular|7|41|48|51|39 39 38 43 36|Manchester United FC|S||51|2026-12-08||||37 21 45 70 26|
+No juega|0|0|30|50|0 0 0 0 0|Tottenham Hotspur FC|S|||2026-12-06||||- - - - -|
 No juega|0|0|0|35|0 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||- - - - -|
-Lesionado|0|0|35|36|0 0 0 0 0|Le Havre AC|H|||2026-12-05|Unknown|2026-09-10||- - - - -|No juega
+Lesionado|0|0|36|36|0 0 0 0 0|Le Havre AC|H|||2026-12-05|Unknown|2026-09-10||- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|FC Augsburg|S|||2026-12-05||||- - - - -|
-Súper suplente|2|33|38|44|63 0 33 0 0|Borussia Dortmund|S||42|2026-12-06||||89 0 1 0 -|
-Titular|8|47|44|43|82 42 0 65 33|Paris FC|F|||2026-12-05||||90 80 0 90 89|
-No juega|0|0|0|0|0 0 0 0 0|Paris Saint-Germain|H||11|2026-12-04||||0 0 0 0 0|
-Titular|10|49|48|48|33 66 69 31 37|1. FC Köln|H|||2026-12-05||||67 65 89 84 29|
+Súper suplente|2|48|48|46|63 0 33 0 0|Borussia Dortmund|S|||2026-12-06||||89 0 1 0 -|
+Titular|8|55|46|45|82 42 0 65 33|Paris FC|F|||2026-12-05||||90 80 0 90 89|
+No juega|0|0|0|0|0 0 0 0 0|Paris Saint-Germain|H|||2026-12-08||||0 0 0 0 0|
+Titular|10|47|45|47|33 66 69 31 37|1. FC Köln|H|||2026-12-05||||67 65 89 84 29|
 Titular|9|55|59|46|47 65 76 0 34|SV Werder Bremen|O|||2026-12-05||||90 90 90 0 16|
-Regular|5|50|40|39|34 73 18 60 0|SC Paderborn 07|S|||2026-12-04||||59 59 57 65 0|
-No juega|2|54|50|46|0 71 0 0 0|SC Paderborn 07|S|||2026-12-04||||- 9 - - -|
-Lesionado|0|0|54|57|0 0 0 0 0|AJ Auxerre|S|||2026-12-05|ACL Knee Injury|2026-05-11||- - - - -|No juega
-Suplente|6|36|35|46|34 35 35 0 0|SV Werder Bremen|S|||2026-12-05||||12 11 2 0 0|
-Regular|8|52|52|52|49 77 0 36 44|Aston Villa FC|H||49|2026-12-05||||90 45 0 8 60|
+Regular|5|46|41|38|34 73 18 60 0|SC Paderborn 07|S|||2026-12-04||||59 59 57 65 0|
+No juega|2|71|53|45|0 71 0 0 0|SC Paderborn 07|S|||2026-12-04||||- 9 - - -|
+Lesionado|0|0|67|57|0 0 0 0 0|AJ Auxerre|S|||2026-12-05|ACL Knee Injury|2026-05-11||- - - - -|No juega
+Suplente|6|35|35|45|34 35 35 0 0|SV Werder Bremen|S|||2026-12-05||||12 11 2 0 0|
+Súper suplente|8|51|50|52|40 49 77 0 36|Aston Villa FC|H||52|2026-12-08||||17 90 45 0 8|
 No juega|1|0|35|47|0 0 0 0 0|Stade Brestois 29|S|||2026-12-06||||- 0 0 0 0|
-Regular|3|52|48|51|32 71 32 0 0|Manchester United FC|H||50|2026-12-05||||45 90 45 0 -|
-No juega|3|0|54|49|0 0 0 0 0|AJ Auxerre|S|||2026-12-05||||0 0 0 0 0|
-No juega|0|0|0|35|0 0 0 0 0|AFC Bournemouth|S|||2026-12-05||||- - - - -|
-Titular|10|44|48|49|41 38 44 45 38|Athletic Club|S|||2026-12-06||||90 45 61 86 77|
-Titular|8|50|56|49|50 45 41 54 58|Chelsea FC|H|||2026-12-05||||90 76 90 90 76|
-Titular|9|40|44|40|39 42 37 44 40|Villarreal CF|S||44|2026-12-05||||85 86 90 90 76|
-Regular|7|67|59|55|50 76 42 0 75|Sunderland AFC|S|||2026-12-06||||90 89 90 0 90|
-Titular|10|54|52|51|74 70 74 43 44|Chelsea FC|S|||2026-12-05||||83 90 90 26 74|
-Regular|10|38|44|45|37 68 36 29 36|Villarreal CF|S||47|2026-12-05||||22 74 31 76 26|
-Regular|6|46|42|40|0 0 0 58 43|CA Osasuna|S|||2026-12-06||||- - - 90 90|
-Regular|8|32|39|43|34 19 10 0 33|AS Monaco|H|||2026-12-05||||45 90 64 - 2|
-Súper suplente|8|56|45|44|65 76 0 45 42|Chelsea FC|S|||2026-12-05||||7 28 0 64 45|
+Regular|4|45|45|51|65 32 71 32 0|Manchester United FC|H||51|2026-12-08||||53 45 90 45 0|
+No juega|3|0|55|50|0 0 0 0 0|AJ Auxerre|S|||2026-12-05||||0 0 0 0 0|
+No juega|0|0|0|35|0 0 0 0 0|AFC Bournemouth|S||28|2026-12-05||||- - - - -|
+Titular|10|41|47|49|41 38 44 45 38|Athletic Club|S|||2026-12-06||||90 45 61 86 77|
+Titular|8|50|56|49|50 45 41 54 58|Chelsea FC|H||48|2026-12-05||||90 76 90 90 76|
+Titular|9|40|44|40|34 39 42 37 44|Villarreal CF|S|||2026-12-08||||73 85 86 90 90|
+Regular|7|61|62|55|50 76 42 0 75|Sunderland AFC|S||57|2026-12-06||||90 89 90 0 90|
+Titular|10|61|55|52|74 70 74 43 44|Chelsea FC|S||50|2026-12-05||||83 90 90 26 74|
+Titular|10|41|43|45|50 37 68 36 29|Villarreal CF|S|||2026-12-08||||90 22 74 31 76|
+Regular|6|50|42|40|0 0 0 58 43|CA Osasuna|S|||2026-12-06||||- - - 90 90|
+Regular|8|24|39|43|34 19 10 0 33|AS Monaco|H|||2026-12-05||||45 90 64 - 2|
+Suplente|8|57|47|45|65 76 0 45 42|Chelsea FC|S||45|2026-12-05||||7 28 0 64 45|
 Regular|8|48|44|44|47 47 42 44 61|Rayo Vallecano|S|||2026-12-05||||85 86 10 11 26|
-Lesionado|5|32|36|36|0 0 0 37 26|Valencia CF|S|||2026-12-06|Groin Injury|2026-11-08|2026-12-14|- - - 8 2|Suplente
-Titular|9|43|53|47|35 39 47 39 0|Everton FC|S|||2026-12-06||||90 90 90 90 0|
-No juega|0|0|40|45|0 0 0 0 0|Leeds United FC|S|||2026-12-05||||0 0 0 0 0|
-Lesionado|3|40|44|48|0 0 0 0 40|Villarreal CF|S||49|2026-12-05|Ankle Injury|2026-11-20|2027-02-22|- - - - 6|No juega
-Titular|10|37|50|45|25 36 54 23 46|Everton FC|S|||2026-12-06||||90 90 90 90 90|
-Titular|10|57|57|56|47 40 85 59 57|ESTAC Troyes|S|||2026-12-06||||90 90 90 90 90|
-Súper suplente|7|44|45|41|37 38 38 54 47|Real Sociedad|S|||2026-12-05||||28 10 17 76 12|
-No juega|3|0|46|46|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||- - - - -|
-Suplente|4|40|45|45|0 0 0 24 32|Málaga CF|S|||2026-12-07||||0 0 0 71 90|
-No juega|4|19|35|37|0 0 0 0 0|Valencia CF|S|||2026-12-06||||0 0 0 0 -|
-Lesionado|5|33|51|45|0 0 0 0 0|Brighton & Hove Albion FC|H|||2026-12-05|Knee Injury|2026-11-22|2026-12-14|- - - - -|No juega
-Suplente|6|40|43|41|29 36 51 40 34|OGC Nice|S|||2026-12-06||||11 16 28 5 16|
-Regular|10|42|43|42|93 33 65 34 39|Real Betis|S||41|2026-12-06||||90 11 90 19 7|
-Titular|10|50|47|47|37 66 44 59 32|CA Osasuna|S|||2026-12-06||||73 32 76 80 21|
-Titular|7|46|43|47|79 69 44 0 0|Sevilla FC|S|||2026-12-07||||74 80 80 - -|
-Titular|10|41|44|42|57 43 44 40 41|RC Lens|S||43|2026-12-05||||77 84 85 31 68|
-Titular|10|45|50|48|76 41 85 35 33|Tottenham Hotspur FC|S|||2026-12-06||||90 17 89 11 90|
-Suplente|7|38|41|42|35 0 34 0 14|AJ Auxerre|S|||2026-12-05||||1 0 18 0 63|
-Suplente|7|35|38|42|0 0 40 35 38|Olympique Lyonnais|S|||2026-12-06||||- - 45 8 12|
-Titular|10|50|48|48|41 60 71 38 44|ESTAC Troyes|S|||2026-12-06||||61 78 89 62 45|
-Titular|10|70|56|55|67 87 69 54 69|Olympique de Marseille|S|||2026-12-06||||90 90 90 90 90|
-Titular|10|50|57|52|52 47 46 57 54|Paris FC|S|||2026-12-05||||90 73 90 90 90|
-No juega|0|0|29|46|0 0 0 0 0|Le Mans FC|H|||2026-12-05||||- - - - -|
-Titular|8|47|50|54|41 68 45 47 43|Toulouse FC|S|||2026-12-04||||90 90 89 89 90|
-Titular|9|57|57|48|51 67 0 57 54|Olympique de Marseille|S|||2026-12-06||||87 89 - 90 90|
+Lesionado|5|32|35|36|0 0 0 37 26|Valencia CF|S|||2026-12-06|Groin Injury|2026-11-08|2026-12-14|- - - 8 2|Suplente
+Titular|9|40|49|48|35 39 47 39 0|Everton FC|S||50|2026-12-06||||90 90 90 90 0|
+No juega|0|0|40|49|0 0 0 0 0|Leeds United FC|S||44|2026-12-05||||0 0 0 0 0|
+Lesionado|2|40|44|48|0 0 0 0 0|Villarreal CF|S|||2026-12-08|Ankle Injury|2026-11-20|2027-02-22|- - - - -|No juega
+Titular|10|37|50|44|25 36 54 23 46|Everton FC|S||43|2026-12-06||||90 90 90 90 90|
+Titular|10|57|56|55|47 40 85 59 57|ESTAC Troyes|S|||2026-12-06||||90 90 90 90 90|
+Súper suplente|7|43|45|41|37 38 38 54 47|Real Sociedad|S|||2026-12-05||||28 10 17 76 12|
+Lesionado|3|0|46|46|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05|Hamstring|2026-10-17|2026-12-14|- - - - -|No juega
+Suplente|4|28|45|45|0 0 0 24 32|Málaga CF|S|||2026-12-07||||0 0 0 71 90|
+No juega|4|0|35|37|0 0 0 0 0|Valencia CF|S|||2026-12-06||||0 0 0 0 -|
+Lesionado|5|0|52|46|0 0 0 0 0|Brighton & Hove Albion FC|H||48|2026-12-05|Knee Injury|2026-11-22|2027-01-03|- - - - -|No juega
+Suplente|6|38|39|41|29 36 51 40 34|OGC Nice|S|||2026-12-06||||11 16 28 5 16|
+Regular|10|53|46|43|93 33 65 34 39|Real Betis|S|||2026-12-06||||90 11 90 19 7|
+Titular|10|48|47|47|37 66 44 59 32|CA Osasuna|S|||2026-12-06||||73 32 76 80 21|
+Titular|7|53|48|48|79 69 44 0 0|Sevilla FC|S|||2026-12-07||||74 80 80 - -|
+Regular|10|45|45|43|57 43 44 40 41|RC Lens|S|||2026-12-05||||77 84 85 31 68|
+Regular|10|54|52|49|76 41 85 35 33|Tottenham Hotspur FC|S|||2026-12-06||||90 17 89 11 90|
+Suplente|7|28|41|42|35 0 34 0 14|AJ Auxerre|S|||2026-12-05||||1 0 18 0 63|
+Suplente|7|37|38|41|0 0 40 35 38|Olympique Lyonnais|S|||2026-12-06||||- - 45 8 12|
+Titular|10|51|49|48|41 60 71 38 44|ESTAC Troyes|S|||2026-12-06||||61 78 89 62 45|
+Titular|10|69|57|55|67 87 69 54 69|Olympique de Marseille|S|||2026-12-06||||90 90 90 90 90|
+Titular|10|51|57|52|52 47 46 57 54|Paris FC|S|||2026-12-05||||90 73 90 90 90|
+No juega|0|0|25|46|0 0 0 0 0|Le Mans FC|H|||2026-12-05||||- - - - -|
+Titular|8|49|51|54|41 68 45 47 43|Toulouse FC|S|||2026-12-04||||90 90 89 89 90|
+Regular|9|57|57|48|51 67 0 57 54|Olympique de Marseille|S|||2026-12-06||||87 89 - 90 90|
 No juega|0|0|0|29|0 0 0 0 0|Sunderland Under 21|S|||2026-08-30||||- - - - -|
-Titular|10|45|51|52|44 46 39 33 53|Fulham FC|S|||2026-12-06||||31 64 75 70 90|
-Titular|8|49|57|56|44 62 36 51 0|Coventry City FC|S|||2026-12-05||||90 90 90 90 -|
-Súper suplente|10|34|35|42|40 34 32 36 33|Chelsea FC|S|||2026-12-05||||61 14 45 26 28|
-Titular|5|51|52|54|85 80 35 37 0|Stade Rennais F.C.|S|||2026-12-06||||90 90 72 19 -|
+Regular|10|43|50|52|44 46 39 33 53|Fulham FC|S||51|2026-12-06||||31 64 75 70 90|
+Titular|8|48|56|55|44 62 36 51 0|Coventry City FC|S||53|2026-12-05||||90 90 90 90 -|
+Súper suplente|10|35|35|42|40 34 32 36 33|Chelsea FC|S||41|2026-12-05||||61 14 45 26 28|
+Titular|5|59|58|55|85 80 35 37 0|Stade Rennais F.C.|S|||2026-12-06||||90 90 72 19 -|
 Lesionado|2|0|41|40|0 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05|Muscle Injury|2026-10-18||- - - - -|No juega
-Suplente|7|38|36|41|0 0 40 40 35|Chelsea FC|S|||2026-12-05||||0 0 5 17 1|
-Lesionado|0|0|0|39|0 0 0 0 0|Real Madrid|H||32|2026-12-06|Leg Injury|2026-09-30|2027-02-08|- - - - -|No juega
-Titular|6|53|52|51|45 64 58 0 47|RC Strasbourg Alsace|S|||2026-12-05||||69 66 60 0 61|
-Lesionado|7|53|45|46|0 0 0 54 30|Hull City AFC|S|||2026-12-05|Hamstring|2026-11-23|2027-02-28|- - - 44 75|Suplente
-No juega|0|0|34|37|0 0 0 0 0|Liverpool FC|S||38|2026-12-05||||0 0 0 - 0|
-Titular|10|60|51|50|57 46 55 53 54|LOSC Lille|S||49|2026-12-05||||78 82 87 90 45|
-Titular|7|53|48|47|50 57 54 48 0|Everton FC|O|||2026-12-06||||90 90 89 45 -|
-Regular|9|58|52|50|25 83 79 35 0|Aston Villa FC|S||47|2026-12-05||||60 74 78 66 0|
-No juega|0|0|41|49|0 0 0 0 0|Fulham FC|S|||2026-12-06||||0 0 0 0 -|
-Regular|9|55|46|47|32 63 68 69 38|Manchester City FC|S||42|2026-12-05||||24 90 90 90 12|
-No juega|3|54|46|46|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||0 - - - 0|
-Titular|9|53|61|54|71 41 47 74 0|Hull City AFC|S|||2026-12-05||||26 76 84 90 -|
-Súper suplente|4|41|40|39|38 36 50 37 0|Newcastle United FC|S|||2026-12-06||||22 1 84 45 0|
-Titular|7|54|52|49|44 70 34 40 66|Coventry City FC|S|||2026-12-05||||90 77 13 71 86|
-Titular|9|40|44|48|46 75 25 38 21|Fulham FC|S|||2026-12-06||||90 90 30 20 90|
-Lesionado|0|0|0|47|0 0 0 0 0|Crystal Palace FC|H|||2026-12-05|ACL Knee Injury|2026-08-23|2027-05-31|- - - - -|No juega
-No juega|3|31|47|39|0 0 31 0 0|Coventry City FC|S|||2026-12-05||||0 0 27 0 0|
-Regular|10|49|47|42|66 36 44 51 52|Ipswich Town FC|S|||2026-12-05||||90 5 22 34 85|
-No juega|0|0|42|44|0 0 0 0 0|Ipswich Town FC|O|||2026-12-05||||- - - - -|
-Titular|9|58|55|54|39 39 51 86 36|Brentford FC|S|||2026-12-05||||85 90 70 90 62|
-Regular|7|45|45|46|53 34 34 67 0|Arsenal FC|S||43|2026-12-06||||29 90 45 90 0|
-No juega|2|0|41|46|0 0 0 0 0|Liverpool FC|S||45|2026-12-05||||- - - - -|
-No juega|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|S|||2026-12-05||||- - - - -|
-Súper suplente|7|35|33|39|43 0 0 35 35|Real Racing Club de Santander|S|||2026-12-05||||9 0 0 2 90|
-Regular|9|41|44|50|68 33 38 0 40|Rayo Vallecano|S|||2026-12-05||||62 65 20 - 45|
-Suplente|3|39|46|47|0 31 40 0 0|FC Barcelona|S||47|2026-12-05||||- 10 25 - -|
-Titular|10|67|54|48|44 83 45 49 71|Sevilla FC|S|||2026-12-07||||65 80 59 85 72|
-Suplente|4|47|46|44|63 64 30 0 0|Sevilla FC|S|||2026-12-07||||16 10 10 - 0|
-No juega|0|0|60|41|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||- - 0 - -|
-Titular|10|36|41|47|65 46 34 51 31|Nottingham Forest FC|S|||2026-12-05||||90 90 90 90 90|
+Suplente|7|38|36|41|0 0 40 40 35|Chelsea FC|S||40|2026-12-05||||0 0 5 17 1|
+Lesionado|0|0|0|39|0 0 0 0 0|Real Madrid|H|||2026-12-06|Leg Injury|2026-09-30|2027-02-08|- - - - -|No juega
+Titular|6|54|52|51|45 64 58 0 47|RC Strasbourg Alsace|S|||2026-12-05||||69 66 60 0 61|
+Lesionado|7|42|46|46|0 0 0 54 30|Hull City AFC|S|||2026-12-05|Hamstring|2026-11-23|2027-02-28|- - - 44 75|Suplente
+No juega|0|0|34|37|0 0 0 0 0|Liverpool FC|S||39|2026-12-05||||0 0 0 - 0|
+Regular|10|53|50|51|57 46 55 53 54|LOSC Lille|S|||2026-12-05||||78 82 87 90 45|
+Titular|7|52|48|47|50 57 54 48 0|Everton FC|O||44|2026-12-06||||90 90 89 45 -|
+Titular|9|55|48|49|32 25 83 79 35|Aston Villa FC|S||50|2026-12-08||||11 60 74 78 66|
+No juega|0|0|41|49|0 0 0 0 0|Fulham FC|S||48|2026-12-06||||0 0 0 0 -|
+Titular|9|54|46|46|78 32 63 68 69|Manchester City FC|S||46|2026-12-08||||90 24 90 90 90|
+No juega|3|0|47|46|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||0 - - - 0|
+Titular|9|58|59|54|71 41 47 74 0|Hull City AFC|S|||2026-12-05||||26 76 84 90 -|
+Lesionado|4|40|38|39|38 36 50 37 0|Newcastle United FC|S|||2026-12-06|Hamstring|2026-12-07|2026-12-27|22 1 84 45 0|Súper suplente
+Titular|7|51|49|49|44 70 34 40 66|Coventry City FC|S||48|2026-12-05||||90 77 13 71 86|
+Titular|9|41|43|48|46 75 25 38 21|Fulham FC|S||47|2026-12-06||||90 90 30 20 90|
+Lesionado|0|0|0|47|0 0 0 0 0|Crystal Palace FC|H||41|2026-12-05|ACL Knee Injury|2026-08-23|2027-05-31|- - - - -|No juega
+No juega|3|31|49|39|0 0 31 0 0|Coventry City FC|S||42|2026-12-05||||0 0 27 0 0|
+Regular|10|50|48|43|66 36 44 51 52|Ipswich Town FC|S|||2026-12-05||||90 5 22 34 85|
+No juega|0|0|45|44|0 0 0 0 0|Ipswich Town FC|O|||2026-12-05||||- - - - -|
+Titular|9|50|55|53|39 39 51 86 36|Brentford FC|S||52|2026-12-05||||85 90 70 90 62|
+Regular|7|47|45|46|53 34 34 67 0|Arsenal FC|S||45|2026-12-06||||29 90 45 90 0|
+Lesionado|2|0|41|46|0 0 0 0 0|Liverpool FC|S||45|2026-12-05|Heel Injury|2026-11-02|2026-12-13|- - - - -|No juega
+Lesionado|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|S||10|2026-12-05|Knee Injury|2026-12-08|2026-12-21|- - - - -|No juega
+Suplente|7|38|33|39|43 0 0 35 35|Real Racing Club de Santander|S|||2026-12-05||||9 0 0 2 90|
+Regular|9|45|47|50|68 33 38 0 40|Rayo Vallecano|S|||2026-12-05||||62 65 20 - 45|
+Lesionado|3|36|41|47|0 0 31 40 0|FC Barcelona|S|||2026-12-08|Muscle Injury|2026-12-03|2026-12-13|- - 10 25 -|Suplente
+Titular|10|58|54|48|44 83 45 49 71|Sevilla FC|S|||2026-12-07||||65 80 59 85 72|
+Suplente|4|52|50|45|63 64 30 0 0|Sevilla FC|S|||2026-12-07||||16 10 10 - 0|
+No juega|0|0|0|42|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||- - 0 - -|
+Titular|10|45|42|47|65 46 34 51 31|Nottingham Forest FC|S||50|2026-12-05||||90 90 90 90 90|
 No juega|2|44|42|36|0 0 44 0 0|Getafe CF|S|||2026-12-06||||0 0 90 0 0|
-Titular|9|40|49|48|63 61 31 31 0|Eintracht Frankfurt|S|||2026-12-05||||74 78 84 25 0|
-Súper suplente|9|37|41|50|45 41 34 0 36|AJ Auxerre|H|||2026-12-05||||71 13 9 0 27|
-Titular|10|45|49|50|61 63 47 26 39|Angers SCO|S|||2026-12-05||||82 82 90 83 84|
-Titular|9|48|46|47|29 46 38 58 44|Stade Rennais F.C.|S|||2026-12-06||||9 15 90 90 90|
-Lesionado|0|0|27|36|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06|Hip Injury|2026-09-23||- - - - -|No juega
-Titular|8|45|49|44|34 32 70 37 0|Fulham FC|S|||2026-12-06||||29 71 90 70 -|
-Titular|9|38|47|51|68 34 27 47 0|Nottingham Forest FC|S|||2026-12-05||||69 90 90 72 -|
-No juega|0|0|0|35|0 0 0 0 0|Manchester United FC|S||32|2026-12-05||||0 0 - - -|
-No juega|3|36|38|40|0 36 0 0 0|Hamburger SV|S|||2026-12-05||||0 26 0 - 0|
-Suplente|3|36|38|49|0 36 36 0 0|LOSC Lille|S||46|2026-12-05||||- 19 13 0 -|
-Lesionado|0|0|48|53|0 0 0 0 0|Le Havre AC|S|||2026-12-05|Achilles Tendon Rupture|2026-09-06||- - - - -|No juega
-Titular|8|59|50|47|47 86 64 43 0|Paris FC|S|||2026-12-05||||89 80 90 76 0|
-Titular|8|37|38|41|47 30 41 34 38|FC Lorient|S|||2026-12-05||||73 62 28 24 66|
-Titular|4|45|54|56|97 0 35 56 0|Le Havre AC|S|||2026-12-05||||90 0 87 90 0|
-No juega|0|0|0|0|0 0 0 0 0|Leeds United FC|S|||2026-12-05||||- - - - -|
-Titular|6|66|49|51|63 57 0 74 0|1. FSV Mainz 05|S|||2026-12-05||||90 90 0 90 0|
-No juega|0|0|0|0|0 0 0 0 0|Liverpool FC|S||8|2026-12-05||||- - - - -|
-Regular|6|51|42|41|37 26 60 60 70|Crystal Palace FC|S|||2026-12-05||||12 21 90 11 79|
-Regular|9|46|47|50|60 33 60 45 53|Atlético de Madrid|H||49|2026-12-06||||56 53 70 57 45|
-Regular|9|56|48|46|0 56 36 81 72|RCD Espanyol de Barcelona|H|||2026-12-04||||0 90 90 90 90|
-Regular|9|47|50|50|39 33 81 35 39|FC Augsburg|S|||2026-12-05||||19 57 73 45 90|
-Regular|7|52|50|48|0 36 65 44 62|CA Osasuna|S|||2026-12-06||||- 86 76 74 90|
-No juega|0|0|0|33|0 0 0 0 0|AFC Bournemouth|S|||2026-12-05||||- - - - -|
-No juega|1|0|37|37|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||- - - - 0|
-Titular|4|55|54|49|33 100 36 30 0|RC Lens|S||50|2026-12-05||||68 84 64 31 -|
-Titular|10|70|62|57|44 53 68 83 98|SV Werder Bremen|S|||2026-12-05||||90 90 90 90 90|
-No juega|4|33|34|45|0 33 0 0 0|Nottingham Forest FC|S|||2026-12-05||||0 17 0 0 0|
-No juega|0|0|70|50|0 0 0 0 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||- - - - -|
-No juega|1|0|46|42|0 0 0 0 0|1. FC Köln|S|||2026-12-05||||- - - - -|
-Súper suplente|7|35|47|41|40 0 0 30 38|1. FC Union Berlin|S|||2026-12-05||||11 - - 68 74|
-Regular|4|45|50|59|0 0 36 69 0|Brighton & Hove Albion FC|S|||2026-12-05||||0 0 90 90 0|
-Suplente|6|53|56|59|0 0 22 0 58|Brighton & Hove Albion FC|H|||2026-12-05||||0 - 45 - 67|
-Lesionado|4|0|40|48|0 0 0 0 0|FC Bayern München|S||49|2026-12-04|Hamstring|2026-11-01|2026-12-09|- - - - -|No juega
+Titular|9|46|47|48|63 61 31 31 0|Eintracht Frankfurt|S|||2026-12-05||||74 78 84 25 0|
+Súper suplente|9|39|39|48|45 41 34 0 36|AJ Auxerre|H|||2026-12-05||||71 13 9 0 27|
+Titular|10|47|51|50|61 63 47 26 39|Angers SCO|S|||2026-12-05||||82 82 90 83 84|
+Regular|9|43|45|47|29 46 38 58 44|Stade Rennais F.C.|S|||2026-12-06||||9 15 90 90 90|
+Lesionado|0|0|26|36|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06|Hip Injury|2026-09-23||- - - - -|No juega
+Lesionado|8|43|48|44|34 32 70 37 0|Fulham FC|S||45|2026-12-06|Ankle Injury|2026-12-07|2026-12-13|29 71 90 70 -|Regular
+Titular|9|44|49|51|68 34 27 47 0|Nottingham Forest FC|S||51|2026-12-05||||69 90 90 72 -|
+No juega|1|0|0|35|38 0 0 0 0|Manchester United FC|S||31|2026-12-08||||15 0 0 - -|
+No juega|3|36|39|40|0 36 0 0 0|Hamburger SV|S|||2026-12-05||||0 26 0 - 0|
+Suplente|3|36|38|48|0 36 36 0 0|LOSC Lille|S|||2026-12-05||||- 19 13 0 -|
+Lesionado|0|0|44|53|0 0 0 0 0|Le Havre AC|S|||2026-12-05|Achilles Tendon Rupture|2026-09-06||- - - - -|No juega
+Titular|8|60|51|47|47 86 64 43 0|Paris FC|S|||2026-12-05||||89 80 90 76 0|
+Titular|8|38|39|39|47 30 41 34 38|FC Lorient|S|||2026-12-05||||73 62 28 24 66|
+Titular|4|63|57|58|97 0 35 56 0|Le Havre AC|S|||2026-12-05||||90 0 87 90 0|
+No juega|0|0|0|0|0 0 0 0 0|Leeds United FC|S||8|2026-12-05||||- - - - -|
+Titular|6|65|47|52|63 57 0 74 0|1. FSV Mainz 05|S|||2026-12-05||||90 90 0 90 0|
+No juega|0|0|0|0|0 0 0 0 0|Liverpool FC|S||10|2026-12-05||||- - - - -|
+Regular|6|51|42|41|37 26 60 60 70|Crystal Palace FC|S||44|2026-12-05||||12 21 90 11 79|
+Regular|9|50|49|51|60 33 60 45 53|Atlético de Madrid|H|||2026-12-06||||56 53 70 57 45|
+Regular|9|61|50|45|0 56 36 81 72|RCD Espanyol de Barcelona|H|||2026-12-04||||0 90 90 90 90|
+Regular|9|45|50|50|39 33 81 35 39|FC Augsburg|S|||2026-12-05||||19 57 73 45 90|
+Lesionado|7|52|51|48|0 36 65 44 62|CA Osasuna|S|||2026-12-06|Muscle Injury|2026-12-05|2026-12-14|- 86 76 74 90|Regular
+No juega|0|0|0|33|0 0 0 0 0|AFC Bournemouth|S||27|2026-12-05||||- - - - -|
+No juega|1|0|37|36|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||- - - - 0|
+Regular|4|50|53|48|33 100 36 30 0|RC Lens|S|||2026-12-05||||68 84 64 31 -|
+Titular|10|69|62|57|44 53 68 83 98|SV Werder Bremen|S|||2026-12-05||||90 90 90 90 90|
+No juega|4|33|34|45|0 33 0 0 0|Nottingham Forest FC|S||43|2026-12-05||||0 17 0 0 0|
+No juega|0|0|0|52|0 0 0 0 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||- - - - -|
+Lesionado|1|0|48|42|0 0 0 0 0|1. FC Köln|S|||2026-12-05|Thigh Injury|2026-10-15|2026-12-13|- - - - -|No juega
+Súper suplente|7|36|47|42|40 0 0 30 38|1. FC Union Berlin|H|||2026-12-05||||11 - - 68 74|
+Regular|4|52|52|60|0 0 36 69 0|Brighton & Hove Albion FC|S||58|2026-12-05||||0 0 90 90 0|
+Suplente|6|40|56|59|0 0 22 0 58|Brighton & Hove Albion FC|H||58|2026-12-05||||0 - 45 - 67|
+Lesionado|3|0|40|49|0 0 0 0 0|FC Bayern München|S|||2026-12-08|Illness|2026-12-07|2026-12-14|- - - - -|No juega
 Lesionado|2|0|56|48|0 0 0 0 0|Le Mans FC|S|||2026-12-05|Ankle Injury|2026-10-08||- - - - -|No juega
-Suplente|7|36|47|47|37 28 32 0 28|Toulouse FC|S|||2026-12-04||||12 1 9 - 45|
+Suplente|7|31|42|47|37 28 32 0 28|Toulouse FC|S|||2026-12-04||||12 1 9 - 45|
 No juega|2|34|37|37|0 34 0 0 0|Le Havre AC|S|||2026-12-05||||0 4 0 0 0|
-Titular|6|45|42|47|28 36 71 38 34|Nottingham Forest FC|S|||2026-12-05||||79 73 72 45 3|
-Titular|9|54|59|54|47 37 59 57 32|AS Monaco|S|||2026-12-05||||63 90 90 90 23|
-No juega|1|0|26|35|0 0 0 0 0|Fulham FC|S|||2026-12-06||||0 0 0 0 0|
-Titular|10|42|49|46|50 43 35 48 38|Angers SCO|S|||2026-12-05||||82 17 76 90 84|
-Lesionado|7|55|53|47|0 0 0 63 42|Fulham FC|S|||2026-12-06|Groin Injury|2026-11-27|2027-01-03|- - - 77 13|Suplente
-Titular|9|39|40|40|36 42 0 35 38|Angers SCO|S|||2026-12-05||||18 89 0 83 69|
-No juega|0|0|0|0|0 0 0 0 0|RC Lens|O||9|2026-12-05||||- - 0 - -|
-Titular|10|42|43|39|48 43 37 51 64|Rayo Vallecano|S|||2026-12-05||||90 90 29 79 61|
-Regular|10|40|43|42|42 33 38 64 27|Crystal Palace FC|S|||2026-12-05||||21 86 72 33 89|
-Regular|10|49|49|51|37 45 36 39 82|Real Club Deportivo de La Coruña|S|||2026-12-05||||14 20 66 45 69|
-Titular|8|51|43|47|38 35 85 32 0|Newcastle United FC|S|||2026-12-06||||90 90 90 90 0|
-Súper suplente|6|64|46|46|60 0 64 0 0|Hamburger SV|S|||2026-12-05||||11 - 90 - -|
-Titular|9|37|40|46|39 0 64 13 39|Valencia CF|S|||2026-12-06||||84 0 90 63 61|
-Suplente|5|34|35|35|0 34 34 38 0|1. FC Köln|S|||2026-12-05||||0 12 5 15 0|
-Titular|10|44|54|50|37 26 37 43 43|1. FSV Mainz 05|H|||2026-12-05||||19 66 68 68 90|
-No juega|0|0|38|43|0 0 0 0 0|Crystal Palace FC|H|||2026-12-05||||- - - - -|
+Titular|6|42|41|47|28 36 71 38 34|Nottingham Forest FC|S||46|2026-12-05||||79 73 72 45 3|
+Regular|9|47|58|55|47 37 59 57 32|AS Monaco|S|||2026-12-05||||63 90 90 90 23|
+No juega|1|0|26|35|0 0 0 0 0|Fulham FC|S||36|2026-12-06||||0 0 0 0 0|
+Titular|10|43|49|46|50 43 35 48 38|Angers SCO|S|||2026-12-05||||82 17 76 90 84|
+Lesionado|7|53|54|48|0 0 0 63 42|Fulham FC|S||49|2026-12-06|Groin Injury|2026-11-27|2027-01-03|- - - 77 13|Suplente
+Titular|9|38|41|40|36 42 0 35 38|Angers SCO|S|||2026-12-05||||18 89 0 83 69|
+No juega|0|0|0|0|0 0 0 0 0|RC Lens|O|||2026-12-05||||- - 0 - -|
+Titular|10|49|44|39|48 43 37 51 64|Rayo Vallecano|S|||2026-12-05||||90 90 29 79 61|
+Regular|10|41|42|42|42 33 38 64 27|Crystal Palace FC|S||44|2026-12-05||||21 86 72 33 89|
+Regular|10|48|49|51|37 45 36 39 82|Real Club Deportivo de La Coruña|S|||2026-12-05||||14 20 66 45 69|
+Titular|8|48|43|47|38 35 85 32 0|Newcastle United FC|S|||2026-12-06||||90 90 90 90 0|
+Súper suplente|6|62|46|47|60 0 64 0 0|Hamburger SV|S|||2026-12-05||||11 - 90 - -|
+Regular|9|39|40|46|39 0 64 13 39|Valencia CF|S|||2026-12-06||||84 0 90 63 61|
+Suplente|5|35|35|35|0 34 34 38 0|1. FC Köln|S|||2026-12-05||||0 12 5 15 0|
+Titular|10|37|52|49|37 26 37 43 43|1. FSV Mainz 05|H|||2026-12-05||||19 66 68 68 90|
+No juega|0|0|32|43|0 0 0 0 0|Crystal Palace FC|H||45|2026-12-05||||- - - - -|
 No juega|0|0|0|46|0 0 0 0 0|RC Celta|S|||2026-12-05||||- - 0 0 0|
-Titular|10|42|46|48|82 63 35 54 37|Le Havre AC|S|||2026-12-05||||90 90 90 90 90|
-Titular|10|53|46|49|44 76 60 23 57|Nottingham Forest FC|S|||2026-12-05||||90 90 90 82 65|
-Titular|7|43|40|39|31 44 41 44 0|Le Mans FC|S|||2026-12-05||||90 82 90 74 0|
-No juega|0|0|0|0|0 0 0 0 0|RC Lens|S||9|2026-12-05||||- - - - -|
-Titular|10|41|42|41|5 45 48 39 27|AJ Auxerre|H|||2026-12-05||||90 90 90 74 73|
+Titular|10|54|50|50|82 63 35 54 37|Le Havre AC|S|||2026-12-05||||90 90 90 90 90|
+Titular|10|52|44|48|44 76 60 23 57|Nottingham Forest FC|S||48|2026-12-05||||90 90 90 82 65|
+Titular|7|40|39|38|31 44 41 44 0|Le Mans FC|S|||2026-12-05||||90 82 90 74 0|
+No juega|0|0|0|0|0 0 0 0 0|RC Lens|S|||2026-12-05||||- - - - -|
+Titular|10|33|39|39|5 45 48 39 27|AJ Auxerre|H|||2026-12-05||||90 90 90 74 73|
 Lesionado|2|0|52|47|0 0 0 0 0|Stade Brestois 29|S|||2026-12-06|Leg Injury|2026-09-24||- - - - -|No juega
-No juega|1|98|54|49|0 0 0 0 98|Aston Villa FC|S||45|2026-12-05||||0 - - 0 90|
-No juega|3|37|39|43|45 0 0 0 0|AJ Auxerre|S|||2026-12-05||||18 0 0 0 0|
-No juega|4|60|50|42|0 0 0 0 0|Sunderland AFC|S|||2026-12-06||||- - - - -|
-Regular|10|44|48|49|38 63 51 37 38|Manchester United FC|S||50|2026-12-05||||76 45 45 89 22|
-Regular|8|36|49|49|36 0 37 26 0|Nottingham Forest FC|S|||2026-12-05||||57 0 18 45 -|
-No juega|0|0|0|0|0 0 0 0 0|Arsenal FC|S||9|2026-12-06||||- - - 0 -|
-Titular|8|50|46|47|78 69 47 52 31|Fulham FC|S|||2026-12-06||||31 90 75 90 13|
-Suplente|6|37|46|45|58 38 35 0 0|Manchester City FC|S||43|2026-12-05||||55 15 13 0 0|
-Titular|10|49|52|49|76 45 56 27 55|Nottingham Forest FC|S|||2026-12-05||||90 90 90 90 90|
-No juega|0|0|0|0|0 0 0 0 0|Crystal Palace FC|H|||2026-12-05||||- - - - -|
-Titular|10|47|47|48|46 18 64 49 44|Sevilla FC|F|||2026-12-07||||90 90 90 16 90|
-Suplente|7|49|43|43|0 0 0 48 59|Levante UD|S|||2026-12-05||||0 0 0 45 90|
-Titular|10|75|60|53|68 71 80 80 84|Atlético de Madrid|S||54|2026-12-06||||34 90 90 57 75|
-No juega|0|0|46|48|0 0 0 0 0|Elche CF|S|||2026-12-06||||0 0 0 0 0|
-Suplente|6|50|45|46|35 37 0 0 63|Rayo Vallecano|S|||2026-12-05||||5 4 - - 64|
-No juega|0|0|38|36|0 0 0 0 0|Brentford FC|S|||2026-12-05||||0 0 0 - -|
-Titular|7|43|57|48|72 64 34 35 37|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 90 90 45 21|
-Suplente|5|46|47|47|0 0 52 0 38|Real Sociedad|S|||2026-12-05||||0 0 73 0 22|
-Titular|8|39|43|46|60 36 47 36 75|Villarreal CF|S||48|2026-12-05||||90 39 90 4 64|
-Lesionado|0|0|0|50|0 0 0 0 0|Aston Villa FC|S||37|2026-12-05|ACL Knee Injury|2026-07-08|2027-03-04|- - - - -|No juega
-Titular|4|54|52|51|60 65 60 35 0|LOSC Lille|S||50|2026-12-05||||85 90 77 45 -|
-No juega|3|56|52|58|0 0 0 0 56|Real Madrid|S||53|2026-12-06||||0 0 - 0 57|
+No juega|1|98|59|48|0 0 0 0 0|Aston Villa FC|S||53|2026-12-08||||0 0 - - 0|
+No juega|3|45|40|42|45 0 0 0 0|AJ Auxerre|S|||2026-12-05||||18 0 0 0 0|
+Lesionado|4|0|52|43|0 0 0 0 0|Sunderland AFC|S||46|2026-12-06|Thigh Injury|2026-11-09|2026-12-14|- - - - -|No juega
+Titular|10|45|45|49|39 38 63 51 37|Manchester United FC|S||49|2026-12-08||||90 76 45 45 89|
+Regular|8|37|49|49|36 0 37 26 0|Nottingham Forest FC|S||49|2026-12-05||||57 0 18 45 -|
+No juega|0|0|0|0|0 0 0 0 0|Arsenal FC|S||10|2026-12-06||||- - - 0 -|
+Titular|8|55|49|48|78 69 47 52 31|Fulham FC|S||48|2026-12-06||||31 90 75 90 13|
+Lesionado|6|44|49|46|0 58 38 35 0|Manchester City FC|S||47|2026-12-08|Thigh Injury|2026-12-06|2026-12-13|- 55 15 13 0|Suplente
+Titular|10|52|54|50|76 45 56 27 55|Nottingham Forest FC|S||51|2026-12-05||||90 90 90 90 90|
+No juega|0|0|0|0|0 0 0 0 0|Crystal Palace FC|H||13|2026-12-05||||- - - - -|
+Titular|10|44|47|48|46 18 64 49 44|Sevilla FC|F|||2026-12-07||||90 90 90 16 90|
+Suplente|7|53|44|43|0 0 0 48 59|Levante UD|S|||2026-12-05||||0 0 0 45 90|
+Titular|10|77|61|53|68 71 80 80 84|Atlético de Madrid|S|||2026-12-06||||34 90 90 57 75|
+No juega|0|0|41|48|0 0 0 0 0|Elche CF|S|||2026-12-06||||0 0 0 0 0|
+Suplente|6|45|43|46|35 37 0 0 63|Rayo Vallecano|S|||2026-12-05||||5 4 - - 64|
+No juega|0|0|0|36|0 0 0 0 0|Brentford FC|S||31|2026-12-05||||0 0 0 - -|
+Titular|7|48|58|49|72 64 34 35 37|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 90 90 45 21|
+Suplente|5|45|47|47|0 0 52 0 38|Real Sociedad|S|||2026-12-05||||0 0 73 0 22|
+Regular|9|51|45|46|36 60 36 47 36|Villarreal CF|S|||2026-12-08||||2 90 39 90 4|
+Lesionado|0|0|0|48|0 0 0 0 0|Aston Villa FC|S||40|2026-12-08|ACL Knee Injury|2026-07-08|2027-03-04|- - - - -|No juega
+Titular|4|55|52|51|60 65 60 35 0|LOSC Lille|S|||2026-12-05||||85 90 77 45 -|
+No juega|3|56|49|58|0 0 0 0 56|Real Madrid|S|||2026-12-06||||0 0 - 0 57|
 Lesionado|0|0|0|53|0 0 0 0 0|Tottenham Hotspur FC|H|||2026-12-06|ACL Knee Injury|2026-04-26|2026-12-20|- - - - -|No juega
-No juega|0|0|0|0|0 0 0 0 0|Nottingham Forest FC|S|||2026-12-05||||0 0 0 0 0|
-Suplente|9|35|42|45|43 0 35 30 40|Aston Villa FC|S||42|2026-12-05||||12 0 12 16 17|
-Suplente|9|35|37|38|0 33 35 34 34|Elche CF|S|||2026-12-06||||0 5 45 21 22|
-Titular|7|42|51|48|60 72 41 17 31|Rayo Vallecano|S|||2026-12-05||||90 90 90 64 81|
-Suplente|6|33|36|44|32 33 0 0 0|Real Racing Club de Santander|H|||2026-12-05||||31 11 0 0 0|
-Regular|8|45|46|47|0 37 50 39 39|Real Madrid|S||45|2026-12-06||||0 10 45 90 57|
-Regular|6|52|40|39|65 0 52 0 0|RCD Espanyol de Barcelona|S|||2026-12-04||||90 - 90 0 -|
-Titular|10|60|54|55|56 62 67 58 43|Elche CF|S|||2026-12-06||||90 90 90 69 68|
-Titular|10|62|56|51|68 65 42 44 60|Athletic Club|S|||2026-12-06||||86 72 90 89 90|
-Suplente|5|54|49|54|37 35 0 0 0|Ipswich Town FC|H|||2026-12-05||||15 4 0 0 0|
-No juega|5|44|49|46|35 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05||||4 - - - -|
-Suplente|2|36|37|40|34 36 0 0 0|RCD Espanyol de Barcelona|H|||2026-12-04||||20 16 0 - -|
-No juega|2|37|39|41|0 0 0 0 37|SV 07 Elversberg|S|||2026-12-06||||0 - - 0 2|
+No juega|0|0|0|0|0 0 0 0 0|Nottingham Forest FC|S||14|2026-12-05||||0 0 0 0 0|
+Suplente|8|37|42|45|0 43 0 35 30|Aston Villa FC|S||46|2026-12-08||||0 12 0 12 16|
+Suplente|9|34|37|38|0 33 35 34 34|Elche CF|S|||2026-12-06||||0 5 45 21 22|
+Titular|7|44|51|48|60 72 41 17 31|Rayo Vallecano|S|||2026-12-05||||90 90 90 64 81|
+Suplente|6|32|36|43|32 33 0 0 0|Real Racing Club de Santander|H|||2026-12-05||||31 11 0 0 0|
+Regular|8|41|46|46|0 37 50 39 39|Real Madrid|S|||2026-12-06||||0 10 45 90 57|
+Regular|6|59|43|40|65 0 52 0 0|RCD Espanyol de Barcelona|S|||2026-12-04||||90 - 90 0 -|
+Titular|10|57|55|55|56 62 67 58 43|Elche CF|S|||2026-12-06||||90 90 90 69 68|
+Titular|10|56|59|51|68 65 42 44 60|Athletic Club|S|||2026-12-06||||86 72 90 89 90|
+Suplente|5|36|47|53|37 35 0 0 0|Ipswich Town FC|H|||2026-12-05||||15 4 0 0 0|
+No juega|5|35|49|45|35 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05||||4 - - - -|
+Suplente|2|35|35|40|34 36 0 0 0|RCD Espanyol de Barcelona|H|||2026-12-04||||20 16 0 - -|
+No juega|2|37|40|41|0 0 0 0 37|SV 07 Elversberg|S|||2026-12-06||||0 - - 0 2|
 Titular|9|43|47|56|50 39 43 42 40|Hamburger SV|S|||2026-12-05||||90 90 90 63 80|
-Suplente|8|47|42|49|0 0 32 39 32|AS Monaco|S|||2026-12-05||||0 0 26 21 54|
-No juega|1|0|42|42|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05||||- - - - -|
-Titular|9|62|59|56|84 73 88 77 34|FC Bayern München|S||57|2026-12-04||||90 90 76 70 15|
-Titular|8|44|51|56|81 45 60 35 37|Levante UD|S|||2026-12-05||||90 90 90 45 19|
-No juega|0|0|45|45|0 0 0 0 0|D. Alavés|H|||2026-12-04||||0 0 0 0 0|
+Suplente|8|34|43|50|0 0 32 39 32|AS Monaco|S|||2026-12-05||||0 0 26 21 54|
+No juega|1|0|41|42|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05||||- - - - -|
+Titular|9|71|58|57|48 84 73 88 77|FC Bayern München|S|||2026-12-08||||45 90 90 76 70|
+Titular|8|52|53|57|81 45 60 35 37|Levante UD|S|||2026-12-05||||90 90 90 45 19|
+No juega|0|0|0|45|0 0 0 0 0|D. Alavés|H|||2026-12-04||||0 0 0 0 0|
 No juega|0|0|26|26|0 0 0 0 0|Athletic Club|S|||2026-12-06||||0 0 0 0 0|
-Suplente|10|33|37|37|30 37 29 34 36|CA Osasuna|S|||2026-12-06||||4 4 25 22 21|
-No juega|1|0|34|51|33 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||3 - - - -|
-Titular|8|48|47|47|37 61 34 37 60|Athletic Club|S|||2026-12-06||||76 90 69 90 90|
-No juega|0|0|0|48|0 0 0 0 0|Atlético de Madrid|S||36|2026-12-06||||0 0 0 0 0|
-Lesionado|5|37|42|45|0 0 31 40 40|Hamburger SV|S|||2026-12-05|Groin Injury|2026-11-28|2026-12-12|- - 53 10 10|Suplente
-Suplente|8|37|39|37|36 0 36 0 42|Levante UD|S|||2026-12-05||||26 - 12 0 19|
-Suplente|7|36|38|38|0 28 35 50 35|Málaga CF|S|||2026-12-07||||0 18 45 18 29|
-No juega|0|0|0|37|0 0 0 0 0|Chelsea FC|S|||2026-12-05||||- - - - 0|
-Suplente|6|44|42|42|65 64 40 0 35|Aston Villa FC|H||41|2026-12-05||||30 16 7 - 17|
-Regular|8|53|48|45|43 43 47 0 44|Brighton & Hove Albion FC|S|||2026-12-05||||79 79 67 - 80|
-Regular|8|45|41|45|60 41 34 35 68|Fulham FC|S|||2026-12-06||||30 19 30 20 90|
-Regular|10|46|48|52|69 34 49 36 68|Ipswich Town FC|H|||2026-12-05||||26 32 74 34 37|
-No juega|0|0|70|40|0 0 0 0 0|Levante UD|S|||2026-12-05||||0 0 0 0 0|
-Titular|10|50|48|44|55 32 80 60 36|Newcastle United FC|S|||2026-12-06||||63 66 71 83 29|
-Suplente|5|29|38|42|0 32 0 0 33|SV 07 Elversberg|S|||2026-12-06||||- 21 0 0 13|
-Titular|10|53|48|45|51 43 86 88 14|Brentford FC|S|||2026-12-05||||67 79 90 74 59|
-No juega|3|45|39|43|0 0 45 0 0|Real Betis|S||41|2026-12-06||||0 0 27 0 0|
-No juega|1|0|57|54|0 0 0 0 0|Real Madrid|H||54|2026-12-06||||0 0 0 0 0|
-Titular|9|46|50|47|45 9 55 38 57|Elche CF|S|||2026-12-06||||83 90 90 90 90|
-Súper suplente|5|35|39|41|58 36 36 0 0|1. FC Köln|S|||2026-12-05||||76 17 13 0 0|
-No juega|4|0|44|42|0 0 0 0 0|Cádiz CF|S|||2026-12-07||||0 - 0 0 0|
-Regular|4|63|63|52|0 52 65 73 60|1. FC Union Berlin|S|||2026-12-05||||0 90 90 90 90|
-No juega|3|30|35|43|0 0 0 24 0|Elche CF|S|||2026-12-06||||0 0 0 13 0|
-Titular|9|53|49|50|21 26 80 31 0|Elche CF|S|||2026-12-06||||90 85 81 37 0|
-Titular|4|58|52|52|26 58 51 66 0|Getafe CF|S|||2026-12-06||||90 90 45 90 -|
-Regular|10|42|46|44|37 41 36 32 53|Everton FC|S|||2026-12-06||||4 23 17 90 73|
-No juega|3|33|35|34|0 0 0 36 0|Eintracht Frankfurt|H|||2026-12-05||||- 0 - 5 -|
-Regular|9|46|50|48|31 16 89 0 35|Crystal Palace FC|S|||2026-12-05||||88 90 90 - 90|
-Titular|5|52|53|57|71 54 70 47 37|AFC Bournemouth|S|||2026-12-05||||63 68 30 65 21|
-Suplente|7|39|47|41|39 46 0 0 39|Borussia Dortmund|S||43|2026-12-06||||21 20 0 - 34|
+Suplente|10|33|37|36|30 37 29 34 36|CA Osasuna|S|||2026-12-06||||4 4 25 22 21|
+No juega|1|33|33|51|33 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||3 - - - -|
+Titular|8|46|46|47|37 61 34 37 60|Athletic Club|S|||2026-12-06||||76 90 69 90 90|
+No juega|0|0|0|46|0 0 0 0 0|Atlético de Madrid|S|||2026-12-06||||0 0 0 0 0|
+Lesionado|5|37|44|46|0 0 31 40 40|Hamburger SV|S|||2026-12-05|Groin Injury|2026-11-28|2026-12-12|- - 53 10 10|Suplente
+Suplente|8|38|39|35|36 0 36 0 42|Levante UD|S|||2026-12-05||||26 - 12 0 19|
+Suplente|7|37|38|39|0 28 35 50 35|Málaga CF|S|||2026-12-07||||0 18 45 18 29|
+Lesionado|0|0|0|37|0 0 0 0 0|Chelsea FC|S||30|2026-12-05|Thigh Injury|2026-12-04|2027-01-31|- - - - 0|No juega
+Suplente|6|51|46|46|0 65 64 40 0|Aston Villa FC|H||48|2026-12-08||||- 30 16 7 -|
+Regular|8|44|48|45|43 43 47 0 44|Brighton & Hove Albion FC|S||46|2026-12-05||||79 79 67 - 80|
+Lesionado|8|48|43|45|60 41 34 35 68|Fulham FC|S||45|2026-12-06|Muscle Injury|2026-12-07|2026-12-13|30 19 30 20 90|Regular
+Regular|10|51|47|52|69 34 49 36 68|Ipswich Town FC|H|||2026-12-05||||26 32 74 34 37|
+No juega|0|0|0|40|0 0 0 0 0|Levante UD|S|||2026-12-05||||0 0 0 0 0|
+Titular|10|52|47|44|55 32 80 60 36|Newcastle United FC|S|||2026-12-06||||63 66 71 83 29|
+Suplente|5|33|37|42|0 32 0 0 33|SV 07 Elversberg|S|||2026-12-06||||- 21 0 0 13|
+Titular|10|56|48|46|51 43 86 88 14|Brentford FC|S||46|2026-12-05||||67 79 90 74 59|
+No juega|3|45|39|43|0 0 45 0 0|Real Betis|S|||2026-12-06||||0 0 27 0 0|
+No juega|1|0|57|54|0 0 0 0 0|Real Madrid|H|||2026-12-06||||0 0 0 0 0|
+Regular|9|41|50|47|45 9 55 38 57|Elche CF|S|||2026-12-06||||83 90 90 90 90|
+Súper suplente|5|43|40|42|58 36 36 0 0|1. FC Köln|S|||2026-12-05||||76 17 13 0 0|
+No juega|4|0|44|40|0 0 0 0 0|Cádiz CF|S|||2026-12-07||||0 - 0 0 0|
+Regular|4|63|63|55|0 52 65 73 60|1. FC Union Berlin|S|||2026-12-05||||0 90 90 90 90|
+No juega|3|24|28|44|0 0 0 24 0|Elche CF|S|||2026-12-06||||0 0 0 13 0|
+Titular|9|39|47|49|21 26 80 31 0|Elche CF|S|||2026-12-06||||90 85 81 37 0|
+Regular|4|50|54|52|26 58 51 66 0|Getafe CF|S|||2026-12-06||||90 90 45 90 -|
+Regular|10|40|45|44|37 41 36 32 53|Everton FC|S||41|2026-12-06||||4 23 17 90 73|
+No juega|3|36|35|34|0 0 0 36 0|Eintracht Frankfurt|H|||2026-12-05||||- 0 - 5 -|
+Regular|9|43|49|48|31 16 89 0 35|Crystal Palace FC|S||49|2026-12-05||||88 90 90 - 90|
+Regular|5|56|55|58|71 54 70 47 37|AFC Bournemouth|S||51|2026-12-05||||63 68 30 65 21|
+Suplente|7|41|48|41|39 46 0 0 39|Borussia Dortmund|S|||2026-12-06||||21 20 0 - 34|
 No juega|0|0|0|0|0 0 0 0 0|Hamburger SV|S|||2026-12-05||||- - - - -|
-Suplente|7|34|45|49|0 27 0 0 39|FC Lorient|S|||2026-12-05||||- 28 0 - 66|
+Suplente|7|33|45|50|0 27 0 0 39|FC Lorient|S|||2026-12-05||||- 28 0 - 66|
 No juega|1|0|73|54|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-05||||0 0 0 0 0|
-Titular|9|47|49|48|64 0 91 41 33|D. Alavés|S|||2026-12-04||||20 0 90 85 74|
-Regular|8|46|46|46|36 0 35 42 60|1. FSV Mainz 05|S|||2026-12-05||||1 - 85 45 90|
-No juega|0|0|41|46|0 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||- - - - -|
-No juega|1|32|32|39|0 0 0 0 0|Real Madrid|S||37|2026-12-06||||0 0 0 0 0|
+Lesionado|9|57|51|49|64 0 91 41 33|D. Alavés|S|||2026-12-04|Groin Injury|2026-12-05|2026-12-21|20 0 90 85 74|Titular
+Regular|8|43|40|46|36 0 35 42 60|1. FSV Mainz 05|S|||2026-12-05||||1 - 85 45 90|
+No juega|0|0|34|47|0 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||- - - - -|
+No juega|1|0|32|40|0 0 0 0 0|Real Madrid|S|||2026-12-06||||0 0 0 0 0|
 Lesionado|4|34|35|37|0 0 0 34 0|Sevilla FC|S|||2026-12-07|ACL Knee Injury|2026-11-12|2027-05-31|- - - 5 0|No juega
-Titular|9|33|53|50|25 0 25 17 55|RC Celta|S|||2026-12-05||||90 0 74 90 45|
-No juega|0|0|0|50|0 0 0 0 0|Valencia CF|S|||2026-12-06||||0 0 0 0 -|
-Titular|8|58|49|40|55 95 43 0 29|FC Augsburg|S|||2026-12-05||||90 90 73 0 7|
-Súper suplente|10|35|43|45|36 37 36 40 31|Sunderland AFC|S|||2026-12-06||||27 16 14 90 13|
-Titular|6|40|41|39|43 0 40 0 41|Everton FC|S|||2026-12-06||||86 0 74 0 73|
-Titular|8|45|41|49|60 60 26 36 43|Borussia Mönchengladbach|S|||2026-12-05||||90 84 45 81 90|
-Titular|8|66|54|45|40 66 48 59 91|RC Lens|S||48|2026-12-05||||22 28 64 89 85|
-Suplente|7|36|42|44|43 38 28 0 40|Nottingham Forest FC|S|||2026-12-05||||33 8 6 0 11|
-Titular|8|41|43|39|40 33 35 43 56|Everton FC|S|||2026-12-06||||90 87 1 69 73|
-No juega|0|0|0|38|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05||||- - - - -|
+Titular|9|31|51|50|25 0 25 17 55|RC Celta|S|||2026-12-05||||90 0 74 90 45|
+No juega|0|0|0|51|0 0 0 0 0|Valencia CF|S|||2026-12-06||||0 0 0 0 -|
+Titular|8|56|51|41|55 95 43 0 29|FC Augsburg|S|||2026-12-05||||90 90 73 0 7|
+Súper suplente|10|36|43|44|36 37 36 40 31|Sunderland AFC|S||45|2026-12-06||||27 16 14 90 13|
+Regular|6|41|41|39|43 0 40 0 41|Everton FC|S||38|2026-12-06||||86 0 74 0 73|
+Titular|8|45|44|49|60 60 26 36 43|Borussia Mönchengladbach|S|||2026-12-05||||90 84 45 81 90|
+Regular|8|61|54|45|40 66 48 59 91|RC Lens|S|||2026-12-05||||22 28 64 89 85|
+Suplente|7|37|38|43|43 38 28 0 40|Nottingham Forest FC|S||42|2026-12-05||||33 8 6 0 11|
+Regular|8|41|40|39|40 33 35 43 56|Everton FC|S||37|2026-12-06||||90 87 1 69 73|
+Lesionado|0|0|0|38|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-05|Broken Leg|2026-03-13||- - - - -|No juega
 No juega|0|0|0|43|0 0 0 0 0|Liverpool FC|S||35|2026-12-05||||- - - - -|
-Lesionado|1|0|44|39|0 0 0 0 0|AFC Bournemouth|H|||2026-12-05|Hamstring|2026-10-23|2027-02-11|- - - - -|No juega
-Suplente|5|45|42|49|0 40 33 0 0|RC Lens|S||47|2026-12-05||||0 6 5 - -|
-Titular|10|40|43|51|68 60 31 32 36|D. Alavés|S|||2026-12-04||||90 90 76 74 45|
-Suplente|6|44|45|43|0 41 41 0 36|Valencia CF|H|||2026-12-06||||0 68 69 0 12|
-Lesionado|0|0|54|62|0 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05|ACL Knee Injury|2026-09-02|2027-05-23|- - - - -|No juega
-Regular|7|57|44|47|60 62 0 36 72|Real Betis|S||45|2026-12-06||||77 63 0 90 90|
-No juega|6|38|38|41|0 0 37 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||0 0 24 0 0|
-Titular|10|74|64|60|41 83 72 96 79|OGC Nice|S|||2026-12-06||||90 90 90 90 85|
+Lesionado|1|0|42|39|0 0 0 0 0|AFC Bournemouth|H||39|2026-12-05|Hamstring|2026-10-23|2027-02-11|- - - - -|No juega
+Suplente|5|45|42|48|0 40 33 0 0|RC Lens|S|||2026-12-05||||0 6 5 - -|
+Titular|10|45|43|52|68 60 31 32 36|D. Alavés|S|||2026-12-04||||90 90 76 74 45|
+Suplente|6|39|45|43|0 41 41 0 36|Valencia CF|H|||2026-12-06||||0 68 69 0 12|
+Lesionado|0|0|53|63|0 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05|ACL Knee Injury|2026-09-02|2027-05-23|- - - - -|No juega
+Regular|7|58|46|47|60 62 0 36 72|Real Betis|S|||2026-12-06||||77 63 0 90 90|
+No juega|6|37|38|41|0 0 37 0 0|Real Club Deportivo de La Coruña|H|||2026-12-05||||0 0 24 0 0|
+Titular|10|74|63|59|41 83 72 96 79|OGC Nice|S|||2026-12-06||||90 90 90 90 85|
 No juega|0|0|0|0|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05||||- - 0 - -|
-Suplente|5|57|56|52|0 66 0 44 0|Arsenal FC|S||49|2026-12-06||||0 61 0 65 0|
-Lesionado|4|0|42|43|0 0 0 0 0|Manchester United FC|S||45|2026-12-05|Hamstring|2026-11-04|2027-01-25|- - - - -|No juega
-Lesionado|5|12|42|52|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05|Hamstring|2026-10-25|2026-12-13|- - - - -|No juega
-Suplente|3|34|32|34|0 0 0 28 36|Rayo Vallecano|S|||2026-12-05||||0 0 0 10 29|
-No juega|0|0|38|46|0 0 0 0 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||0 0 90 0 0|
-No juega|0|0|55|42|0 0 0 0 0|RC Strasbourg Alsace|H|||2026-12-05||||- - - - -|
-Titular|10|35|37|45|56 38 14 8 44|Manchester United FC|S||45|2026-12-05||||90 90 90 90 90|
-Lesionado|2|0|45|42|0 0 0 0 0|Real Sociedad|S|||2026-12-05|Calf Injury|2026-11-18|2026-12-14|- - - - -|No juega
-Titular|10|51|54|55|88 57 32 38 71|Ipswich Town FC|S|||2026-12-05||||90 90 90 90 90|
-Titular|10|51|54|53|98 40 44 22 74|Everton FC|H|||2026-12-06||||90 90 89 69 90|
-No juega|0|0|0|0|0 0 0 0 0|Manchester City FC|S||9|2026-12-05||||- - - - -|
+Suplente|5|55|56|52|0 66 0 44 0|Arsenal FC|S||51|2026-12-06||||0 61 0 65 0|
+Lesionado|3|0|42|43|0 0 0 0 0|Manchester United FC|S||45|2026-12-08|Hamstring|2026-11-04|2027-01-25|- - - - -|No juega
+Lesionado|5|0|42|52|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05|Hamstring|2026-10-25|2026-12-13|- - - - -|No juega
+Suplente|3|32|32|34|0 0 0 28 36|Rayo Vallecano|S|||2026-12-05||||0 0 0 10 29|
+No juega|0|0|38|48|0 0 0 0 0|Real Club Deportivo de La Coruña|S|||2026-12-05||||0 0 90 0 0|
+No juega|0|0|45|41|0 0 0 0 0|RC Strasbourg Alsace|H|||2026-12-05||||- - - - -|
+Titular|10|32|38|45|54 56 38 14 8|Manchester United FC|S||46|2026-12-08||||90 90 90 90 90|
+Lesionado|2|0|47|42|0 0 0 0 0|Real Sociedad|S|||2026-12-05|Calf Injury|2026-11-18|2026-12-14|- - - - -|No juega
+Titular|10|57|57|55|88 57 32 38 71|Ipswich Town FC|S|||2026-12-05||||90 90 90 90 90|
+Titular|10|56|56|54|98 40 44 22 74|Everton FC|H||49|2026-12-06||||90 90 89 69 90|
+No juega|0|0|0|0|0 0 0 0 0|Manchester City FC|S||10|2026-12-08||||0 - - - -|
 No juega|0|0|0|0|0 0 0 0 0|SC Paderborn 07|S|||2026-12-04||||0 0 0 0 0|
-Titular|10|42|40|47|58 65 29 45 34|Coventry City FC|S|||2026-12-05||||90 90 90 90 90|
-Titular|7|59|54|47|68 77 41 48 71|Arsenal FC|H||46|2026-12-06||||90 90 32 25 70|
-Suplente|5|35|39|41|60 0 0 0 35|1. FC Union Berlin|S|||2026-12-05||||67 0 - 0 6|
-Lesionado|5|34|54|56|0 0 0 0 0|Sunderland AFC|S|||2026-12-06|Calf Injury|2026-11-09|2026-12-14|- - - - -|No juega
-Súper suplente|9|53|45|53|30 35 37 62 55|Leeds United FC|S|||2026-12-05||||14 45 20 1 90|
-Súper suplente|7|45|43|46|65 0 0 0 20|Brentford FC|S|||2026-12-05||||90 - - - 23|
-No juega|3|43|40|52|0 0 47 0 0|Brighton & Hove Albion FC|S|||2026-12-05||||0 - 33 - 0|
-Súper suplente|10|41|43|43|49 42 61 37 33|Arsenal FC|S||42|2026-12-06||||28 79 58 3 1|
+Titular|10|46|42|48|58 65 29 45 34|Coventry City FC|S||47|2026-12-05||||90 90 90 90 90|
+Titular|7|61|55|47|68 77 41 48 71|Arsenal FC|H||47|2026-12-06||||90 90 32 25 70|
+Suplente|5|48|44|42|60 0 0 0 35|1. FC Union Berlin|S|||2026-12-05||||67 0 - 0 6|
+Lesionado|5|0|54|56|0 0 0 0 0|Sunderland AFC|S||54|2026-12-06|Calf Injury|2026-11-09|2026-12-14|- - - - -|No juega
+Súper suplente|9|44|45|51|30 35 37 62 55|Leeds United FC|S||49|2026-12-05||||14 45 20 1 90|
+Súper suplente|7|42|45|45|65 0 0 0 20|Brentford FC|S||46|2026-12-05||||90 - - - 23|
+Lesionado|3|47|40|52|0 0 47 0 0|Brighton & Hove Albion FC|S||51|2026-12-05|Ankle Injury|2026-11-30|2026-12-14|0 - 33 - 0|No juega
+Súper suplente|10|44|41|43|49 42 61 37 33|Arsenal FC|S||42|2026-12-06||||28 79 58 3 1|
 No juega|4|0|35|39|0 0 0 0 0|Hull City AFC|S|||2026-12-05||||- - - 0 0|
-No juega|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|H|||2026-12-05||||- - - 0 -|
-Titular|8|30|38|39|0 26 37 23 31|Newcastle United FC|H|||2026-12-06||||23 90 6 45 90|
-Regular|9|49|51|54|0 56 38 56 47|Ipswich Town FC|S|||2026-12-05||||- 85 68 56 90|
-No juega|0|0|0|42|0 0 0 0 0|Liverpool FC|H||36|2026-12-05||||- - - 0 -|
-Titular|10|55|50|47|37 52 18 75 35|Ipswich Town FC|S|||2026-12-05||||88 85 90 56 90|
-No juega|1|0|39|48|0 0 0 0 0|Manchester United FC|S||47|2026-12-05||||- 0 - 0 -|
-Titular|10|38|48|48|40 48 41 21 44|Ipswich Town FC|S|||2026-12-05||||90 90 90 90 90|
-Regular|7|62|45|44|70 60 0 65 0|Crystal Palace FC|S|||2026-12-05||||78 69 - 88 -|
-Regular|9|37|37|38|0 3 64 20 74|Nottingham Forest FC|E|||2026-12-05||||- 60 84 90 87|
-No juega|0|0|0|39|0 0 0 0 0|Aston Villa FC|S||34|2026-12-05||||0 0 0 0 0|
-Lesionado|0|0|0|34|0 0 0 0 0|Brighton & Hove Albion FC|H|||2026-12-05|Hamstring|2026-11-14|2026-12-14|- - - - -|No juega
-Suplente|3|33|40|42|0 32 34 0 0|Newcastle United FC|S|||2026-12-06||||- 1 6 - -|
-Regular|9|47|52|51|46 29 34 90 36|Liverpool FC|S||50|2026-12-05||||64 90 90 86 85|
-Regular|9|47|52|56|43 43 52 46 27|Arsenal FC|S||52|2026-12-06||||81 61 90 25 70|
-Regular|8|56|65|56|80 0 49 40 50|Arsenal FC|S||53|2026-12-06||||90 0 90 90 90|
-Titular|10|65|69|63|39 52 100 60 29|Tottenham Hotspur FC|S|||2026-12-06||||90 45 90 90 90|
-Titular|9|39|49|54|84 34 22 79 0|Hull City AFC|E|||2026-12-05||||90 90 90 90 0|
-Titular|8|43|42|47|56 39 40 51 43|Newcastle United FC|S|||2026-12-06||||90 90 90 90 29|
-Súper suplente|8|67|59|55|33 0 0 64 44|Manchester City FC|S||51|2026-12-05||||13 0 - 90 20|
-Regular|8|52|49|44|28 41 71 48 59|Crystal Palace FC|S|||2026-12-05||||13 21 45 90 73|
-Titular|9|46|44|47|54 38 35 62 33|Coventry City FC|S|||2026-12-05||||90 90 64 90 86|
-Súper suplente|7|67|53|50|40 0 100 0 0|Real Betis|S||48|2026-12-06||||13 0 90 0 0|
-Suplente|9|34|36|36|35 35 35 0 38|Tottenham Hotspur FC|H|||2026-12-06||||1 6 14 0 25|
+No juega|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|H||13|2026-12-05||||- - - 0 -|
+Sancionado|8|23|37|37|0 26 37 23 31|Newcastle United FC|H|||2026-12-06||||23 90 6 45 90|Regular
+Lesionado|9|49|51|54|0 56 38 56 47|Ipswich Town FC|S|||2026-12-05|Hamstring|2026-12-02||- 85 68 56 90|Regular
+No juega|0|0|0|42|0 0 0 0 0|Liverpool FC|H||38|2026-12-05||||- - - 0 -|
+Titular|10|43|47|47|37 52 18 75 35|Ipswich Town FC|S|||2026-12-05||||88 85 90 56 90|
+No juega|0|0|35|38|0 0 0 0 0|Manchester United FC|S||41|2026-12-08||||0 - 0 - 0|
+Titular|10|39|46|49|40 48 41 21 44|Ipswich Town FC|S|||2026-12-05||||90 90 90 90 90|
+Regular|7|65|48|43|70 60 0 65 0|Crystal Palace FC|S||46|2026-12-05||||78 69 - 88 -|
+Titular|9|40|38|38|0 3 64 20 74|Nottingham Forest FC|E||40|2026-12-05||||- 60 84 90 87|
+No juega|0|0|0|39|0 0 0 0 0|Aston Villa FC|S||37|2026-12-08||||0 0 0 0 0|
+Lesionado|0|0|0|34|0 0 0 0 0|Brighton & Hove Albion FC|H||31|2026-12-05|Hamstring|2026-11-14|2026-12-14|- - - - -|No juega
+Suplente|3|33|42|42|0 32 34 0 0|Newcastle United FC|S|||2026-12-06||||- 1 6 - -|
+Regular|9|47|51|50|46 29 34 90 36|Liverpool FC|S||51|2026-12-05||||64 90 90 86 85|
+Regular|9|42|52|55|43 43 52 46 27|Arsenal FC|S||52|2026-12-06||||81 61 90 25 70|
+Regular|8|55|66|57|80 0 49 40 50|Arsenal FC|S||55|2026-12-06||||90 0 90 90 90|
+Titular|10|56|67|63|39 52 100 60 29|Tottenham Hotspur FC|S|||2026-12-06||||90 45 90 90 90|
+Titular|9|55|50|55|84 34 22 79 0|Hull City AFC|E|||2026-12-05||||90 90 90 90 0|
+Titular|8|46|43|47|56 39 40 51 43|Newcastle United FC|S|||2026-12-06||||90 90 90 90 29|
+Súper suplente|8|47|55|54|40 33 0 0 64|Manchester City FC|S||53|2026-12-08||||24 13 0 - 90|
+Regular|8|49|47|44|28 41 71 48 59|Crystal Palace FC|S||46|2026-12-05||||13 21 45 90 73|
+Titular|9|44|45|47|54 38 35 62 33|Coventry City FC|S||46|2026-12-05||||90 90 64 90 86|
+Súper suplente|7|70|51|50|40 0 100 0 0|Real Betis|S|||2026-12-06||||13 0 90 0 0|
+Suplente|9|36|36|36|35 35 35 0 38|Tottenham Hotspur FC|H|||2026-12-06||||1 6 14 0 25|
 Súper suplente|5|43|43|39|42 46 42 44 39|Elche CF|S|||2026-12-06||||31 28 1 45 12|
-Lesionado|6|54|54|52|0 0 39 43 88|Real Madrid|S||50|2026-12-06|Calf Injury|2026-12-01|2026-12-14|- - 90 45 90|Regular
-Titular|9|42|42|42|46 46 41 47 44|RCD Espanyol de Barcelona|S|||2026-12-04||||57 90 90 90 29|
-Titular|10|41|50|47|79 36 38 60 39|Villarreal CF|S||50|2026-12-05||||68 16 59 65 63|
-Lesionado|4|43|44|42|0 46 0 0 45|Leeds United FC|S|||2026-12-05|Hamstring|2026-12-03|2026-12-27|- 45 0 0 63|Suplente
-Súper suplente|9|46|41|51|66 0 38 36 35|Crystal Palace FC|H|||2026-12-05||||69 0 18 2 1|
-Súper suplente|7|38|39|42|34 0 42 43 35|CA Osasuna|S|||2026-12-06||||10 0 65 10 1|
-Regular|9|50|46|44|49 42 0 74 40|RC Strasbourg Alsace|S|||2026-12-05||||36 24 - 70 66|
-Titular|10|50|50|50|43 37 59 66 44|FC Lorient|S|||2026-12-05||||89 76 90 90 79|
-Regular|10|39|44|45|36 38 60 36 27|Brentford FC|S|||2026-12-05||||23 90 37 24 90|
-Lesionado|8|36|35|38|0 0 26 20 55|1. FC Union Berlin|S|||2026-12-05|Knock|2026-11-22|2026-12-13|- - 90 90 90|Regular
-Regular|7|30|38|41|38 28 28 33 0|AJ Auxerre|S|||2026-12-05||||72 31 72 16 -|
-Titular|10|56|55|53|46 76 36 58 25|1. FSV Mainz 05|S|||2026-12-05||||90 90 68 82 90|
-No juega|5|34|40|50|0 0 0 0 35|Real Madrid|S||47|2026-12-06||||0 - - - 19|
-Súper suplente|9|53|44|42|62 60 63 41 34|Sevilla FC|H|||2026-12-07||||25 29 21 74 27|
-Titular|10|40|46|49|35 42 41 43 48|VfB Stuttgart|H||49|2026-12-06||||68 90 27 60 65|
-Lesionado|3|36|41|38|0 0 0 0 0|Sevilla FC|S|||2026-12-07|Broken Leg|2026-11-17|2027-05-31|- - - 0 0|No juega
-No juega|0|0|0|20|0 0 0 0 0|Sevilla FC|S|||2026-12-07|Thigh Injury|2026-10-03|2026-12-08|- - - - -|
-No juega|0|0|48|44|0 0 0 0 0|Newcastle United FC|S|||2026-12-06||||0 0 0 0 0|
-Regular|8|52|38|47|0 49 39 70 51|Atlético de Madrid|S||44|2026-12-06||||0 90 5 90 90|
-No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S||10|2026-12-05||||- - - - -|
-Regular|8|36|35|38|59 34 43 37 21|Hull City AFC|H|||2026-12-05||||71 14 90 6 29|
-Suplente|5|34|36|37|0 33 34 0 34|Everton FC|S|||2026-12-06||||0 8 1 0 1|
+Regular|6|57|52|52|0 0 39 43 88|Real Madrid|S|||2026-12-06||||- - 90 45 90|
+Titular|9|45|42|42|46 46 41 47 44|RCD Espanyol de Barcelona|S|||2026-12-04||||57 90 90 90 29|
+Regular|9|50|52|47|0 79 36 38 60|Villarreal CF|S|||2026-12-08||||0 68 16 59 65|
+Lesionado|4|46|46|42|0 46 0 0 45|Leeds United FC|S||42|2026-12-05|Hamstring|2026-12-03|2026-12-27|- 45 0 0 63|Suplente
+Súper suplente|9|43|43|52|66 0 38 36 35|Crystal Palace FC|H||51|2026-12-05||||69 0 18 2 1|
+Suplente|7|39|39|42|34 0 42 43 35|CA Osasuna|S|||2026-12-06||||10 0 65 10 1|
+Regular|9|51|47|44|49 42 0 74 40|RC Strasbourg Alsace|S|||2026-12-05||||36 24 - 70 66|
+Titular|10|50|51|50|43 37 59 66 44|FC Lorient|S|||2026-12-05||||89 76 90 90 79|
+Regular|10|39|42|45|36 38 60 36 27|Brentford FC|S||45|2026-12-05||||23 90 37 24 90|
+Lesionado|8|34|35|38|0 0 26 20 55|1. FC Union Berlin|S|||2026-12-05|Knock|2026-11-22|2026-12-13|- - 90 90 90|Regular
+Regular|7|32|38|41|38 28 28 33 0|AJ Auxerre|S|||2026-12-05||||72 31 72 16 -|
+Titular|10|48|55|53|46 76 36 58 25|1. FSV Mainz 05|S|||2026-12-05||||90 90 68 82 90|
+No juega|5|35|40|51|0 0 0 0 35|Real Madrid|S|||2026-12-06||||0 - - - 19|
+Súper suplente|9|52|46|43|62 60 63 41 34|Sevilla FC|H|||2026-12-07||||25 29 21 74 27|
+Regular|10|42|46|49|35 42 41 43 48|VfB Stuttgart|H|||2026-12-06||||68 90 27 60 65|
+Lesionado|3|0|40|38|0 0 0 0 0|Sevilla FC|S|||2026-12-07|Broken Leg|2026-11-17|2027-05-31|- - - 0 0|No juega
+Lesionado|0|0|0|20|0 0 0 0 0|Sevilla FC|S|||2026-12-07|Thigh Injury|2026-10-03|2026-12-12|- - - - -|No juega
+No juega|0|0|40|44|0 0 0 0 0|Newcastle United FC|S|||2026-12-06||||0 0 0 0 0|
+Regular|8|52|38|47|0 49 39 70 51|Atlético de Madrid|S|||2026-12-06||||0 90 5 90 90|
+No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S|||2026-12-08||||- - - - -|
+Regular|8|39|36|38|59 34 43 37 21|Hull City AFC|H|||2026-12-05||||71 14 90 6 29|
+Suplente|5|34|36|37|0 33 34 0 34|Everton FC|S||35|2026-12-06||||0 8 1 0 1|
 No juega|0|0|0|0|0 0 0 0 0|Ipswich Town FC|S|||2026-12-05||||- - - - -|
-Regular|10|43|51|54|81 41 21 32 31|Brighton & Hove Albion FC|S|||2026-12-05||||90 90 44 28 90|
-No juega|0|0|42|45|0 0 0 0 0|Ipswich Town FC|S|||2026-12-05||||0 0 - - -|
-No juega|2|0|48|49|0 0 0 0 0|RCD Espanyol de Barcelona|S|||2026-12-04||||0 0 0 0 0|
-Suplente|4|32|36|40|41 0 32 0 0|Arsenal FC|H||40|2026-12-06||||20 0 10 0 -|
-Regular|9|63|51|47|36 52 34 72 95|Liverpool FC|S||47|2026-12-05||||7 63 59 48 78|
-No juega|4|38|50|51|0 38 0 0 0|Everton FC|S|||2026-12-06||||0 67 0 0 0|
-Titular|7|59|56|51|34 70 41 0 64|AFC Bournemouth|S|||2026-12-05||||90 90 90 0 90|
-Regular|7|58|53|52|59 80 50 100 24|Brighton & Hove Albion FC|S|||2026-12-05||||68 90 67 90 10|
-Súper suplente|6|24|35|40|51 29 0 36 0|Chelsea FC|S|||2026-12-05||||17 62 0 17 0|
+Regular|10|41|55|54|81 41 21 32 31|Brighton & Hove Albion FC|S||55|2026-12-05||||90 90 44 28 90|
+No juega|0|0|44|44|0 0 0 0 0|Ipswich Town FC|S|||2026-12-05||||0 0 - - -|
+No juega|2|0|48|48|0 0 0 0 0|RCD Espanyol de Barcelona|S|||2026-12-04||||0 0 0 0 0|
+Suplente|4|37|37|40|41 0 32 0 0|Arsenal FC|H||41|2026-12-06||||20 0 10 0 -|
+Regular|9|58|51|47|36 52 34 72 95|Liverpool FC|S||48|2026-12-05||||7 63 59 48 78|
+No juega|4|38|51|51|0 38 0 0 0|Everton FC|S||48|2026-12-06||||0 67 0 0 0|
+Regular|7|52|54|50|34 70 41 0 64|AFC Bournemouth|S||50|2026-12-05||||90 90 90 0 90|
+Regular|7|63|53|53|59 80 50 100 24|Brighton & Hove Albion FC|S||54|2026-12-05||||68 90 67 90 10|
+Súper suplente|6|39|37|40|51 29 0 36 0|Chelsea FC|S||39|2026-12-05||||17 62 0 17 0|
 Suplente|3|71|60|57|0 72 0 69 0|Tottenham Hotspur FC|S|||2026-12-06||||0 45 0 90 0|
-Titular|8|38|40|46|49 51 34 34 0|Hull City AFC|S|||2026-12-05||||90 70 13 68 -|
+Titular|8|42|39|45|49 51 34 34 0|Hull City AFC|S|||2026-12-05||||90 70 13 68 -|
 No juega|0|0|0|0|0 0 0 0 0|Hull City AFC|S|||2026-12-05||||- - - - -|
-Titular|8|51|44|55|18 31 0 94 29|Tottenham Hotspur FC|S|||2026-12-06||||90 45 0 90 70|
-No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|S||11|2026-12-05||||- - - 0 0|
+Regular|8|43|41|55|18 31 0 94 29|Tottenham Hotspur FC|S|||2026-12-06||||90 45 0 90 70|
+No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|S||11|2026-12-08||||0 - - - 0|
 Suplente|4|34|35|41|34 34 0 0 0|TSG Hoffenheim|S|||2026-12-05||||1 7 0 0 0|
 No juega|0|0|0|36|0 0 0 0 0|Toulouse FC|S|||2026-12-04||||- - - - -|
-Titular|10|51|44|50|40 60 40 71 44|Sport-Club Freiburg|H|||2026-12-05||||83 70 90 81 26|
-No juega|0|0|0|37|0 0 0 0 0|Chelsea FC|S|||2026-12-05||||0 - - - -|
+Regular|10|51|44|50|40 60 40 71 44|Sport-Club Freiburg|H|||2026-12-05||||83 70 90 81 26|
+No juega|0|0|0|36|0 0 0 0 0|Chelsea FC|S||30|2026-12-05||||0 - - - -|
 No juega|0|0|0|0|0 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||- - 0 - -|
-Suplente|5|35|35|34|0 35 35 0 41|RCD Espanyol de Barcelona|S|||2026-12-04||||0 62 5 0 13|
-Lesionado|7|59|56|51|0 0 0 47 84|RC Strasbourg Alsace|S|||2026-12-05|Unknown|2026-11-20||- - - 90 90|Regular
-Titular|7|27|33|39|38 36 11 25 35|Fulham FC|S|||2026-12-06||||14 84 60 83 13|
-Titular|10|49|51|47|63 42 42 45 39|Tottenham Hotspur FC|S|||2026-12-06||||89 45 76 90 83|
-Regular|9|52|43|44|61 0 41 38 64|RC Celta|H|||2026-12-05||||90 0 90 90 90|
-Titular|8|42|50|43|48 40 39 60 32|FC Augsburg|H|||2026-12-05||||71 90 89 87 76|
-No juega|0|0|0|40|0 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||- - - - -|
-Suplente|6|38|46|49|33 0 42 0 34|SV Werder Bremen|S|||2026-12-05||||1 0 12 0 1|
-Titular|9|50|53|46|55 60 47 52 47|Borussia Mönchengladbach|S|||2026-12-05||||90 75 90 90 77|
-Súper suplente|5|37|39|41|33 37 0 0 0|Málaga CF|S|||2026-12-07||||70 66 0 0 0|
-No juega|4|0|43|44|38 0 0 0 0|VfB Stuttgart|S||45|2026-12-06||||6 - 0 - -|
-Suplente|10|42|45|42|35 34 38 39 55|Everton FC|S|||2026-12-06||||4 3 16 45 89|
+Suplente|5|37|35|34|0 35 35 0 41|RCD Espanyol de Barcelona|S|||2026-12-04||||0 62 5 0 13|
+Lesionado|7|66|57|51|0 0 0 47 84|RC Strasbourg Alsace|S|||2026-12-05|Unknown|2026-11-20||- - - 90 90|Regular
+Lesionado|7|29|33|39|38 36 11 25 35|Fulham FC|S||40|2026-12-06|Hamstring|2026-12-07|2026-12-13|14 84 60 83 13|Regular
+Titular|10|46|52|48|63 42 42 45 39|Tottenham Hotspur FC|S|||2026-12-06||||89 45 76 90 83|
+Regular|9|51|45|45|61 0 41 38 64|RC Celta|H|||2026-12-05||||90 0 90 90 90|
+Titular|8|44|48|42|48 40 39 60 32|FC Augsburg|H|||2026-12-05||||71 90 89 87 76|
+No juega|0|0|0|38|0 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||- - - - -|
+Suplente|6|36|45|47|33 0 42 0 34|SV Werder Bremen|S|||2026-12-05||||1 0 12 0 1|
+Titular|9|52|53|47|55 60 47 52 47|Borussia Mönchengladbach|S|||2026-12-05||||90 75 90 90 77|
+Súper suplente|5|35|38|41|33 37 0 0 0|Málaga CF|S|||2026-12-07||||70 66 0 0 0|
+No juega|4|38|43|42|38 0 0 0 0|VfB Stuttgart|S|||2026-12-06||||6 - 0 - -|
+Suplente|10|40|44|42|35 34 38 39 55|Everton FC|S||40|2026-12-06||||4 3 16 45 89|
 Lesionado|1|0|48|43|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05|Leg Injury|2026-10-29|2027-05-23|- - - - -|No juega
-Lesionado|8|41|40|39|0 31 36 41 66|SV 07 Elversberg|S|||2026-12-06|Ankle Injury|2026-11-29|2026-12-13|- 30 74 23 13|Suplente
-Titular|9|55|45|43|52 63 65 44 27|LOSC Lille|S||44|2026-12-05||||90 19 89 10 62|
-Titular|7|65|50|49|42 0 86 43 0|Tottenham Hotspur FC|S|||2026-12-06||||71 - 71 64 0|
-Regular|10|39|48|48|54 33 60 40 43|Arsenal FC|H||45|2026-12-06||||90 29 90 25 90|
-Regular|9|41|45|43|31 0 36 51 26|Stade Brestois 29|S|||2026-12-06||||9 0 27 90 90|
+Lesionado|8|43|40|39|0 31 36 41 66|SV 07 Elversberg|S|||2026-12-06|Ankle Injury|2026-11-29|2026-12-20|- 30 74 23 13|Suplente
+Regular|9|50|46|43|52 63 65 44 27|LOSC Lille|S|||2026-12-05||||90 19 89 10 62|
+Regular|7|57|51|49|42 0 86 43 0|Tottenham Hotspur FC|S|||2026-12-06||||71 - 71 64 0|
+Regular|10|46|49|47|54 33 60 40 43|Arsenal FC|H||47|2026-12-06||||90 29 90 25 90|
+Regular|9|36|44|43|31 0 36 51 26|Stade Brestois 29|S|||2026-12-06||||9 0 27 90 90|
 Lesionado|7|37|43|43|0 36 36 42 36|Stade Brestois 29|H|||2026-12-06|Thigh Injury|2026-12-04||- 17 18 17 8|Suplente
 No juega|0|0|0|0|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05||||- - - - -|
-No juega|2|37|37|37|0 0 38 0 0|RC Strasbourg Alsace|S|||2026-12-05||||0 0 10 - 0|
-Titular|9|61|47|47|34 81 60 0 34|1. FC Köln|S|||2026-12-05||||90 78 85 0 4|
-Titular|10|57|42|47|58 78 48 40 68|RC Strasbourg Alsace|S|||2026-12-05||||90 90 80 90 90|
-Súper suplente|4|38|37|43|40 38 0 0 0|Le Havre AC|H|||2026-12-05||||84 69 0 - -|
-No juega|0|0|41|38|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06||||- - 0 - -|
-Titular|10|50|52|51|38 53 59 51 45|Le Mans FC|S|||2026-12-05||||89 90 90 90 74|
-Titular|8|55|49|47|40 34 81 65 44|Eintracht Frankfurt|S|||2026-12-05||||90 90 90 90 90|
-No juega|3|42|27|36|0 0 0 42 0|Sunderland AFC|S|||2026-12-06||||- - - 39 0|
-No juega|2|0|60|43|0 0 0 0 0|Manchester City FC|S||43|2026-12-05||||- - 0 0 0|
+No juega|2|38|37|37|0 0 38 0 0|RC Strasbourg Alsace|S|||2026-12-05||||0 0 10 - 0|
+Titular|9|52|45|47|34 81 60 0 34|1. FC Köln|S|||2026-12-05||||90 78 85 0 4|
+Titular|10|58|43|46|58 78 48 40 68|RC Strasbourg Alsace|S|||2026-12-05||||90 90 80 90 90|
+Súper suplente|4|39|37|41|40 38 0 0 0|Le Havre AC|H|||2026-12-05||||84 69 0 - -|
+No juega|0|0|43|38|0 0 0 0 0|Olympique de Marseille|S|||2026-12-06||||- - 0 - -|
+Titular|10|49|51|51|38 53 59 51 45|Le Mans FC|S|||2026-12-05||||89 90 90 90 74|
+Titular|8|53|48|46|40 34 81 65 44|Eintracht Frankfurt|S|||2026-12-05||||90 90 90 90 90|
+Lesionado|3|42|27|36|0 0 0 42 0|Sunderland AFC|S||38|2026-12-06|Illness|2026-11-27|2026-12-14|- - - 39 0|No juega
+No juega|2|0|60|42|41 0 0 0 0|Manchester City FC|S||47|2026-12-08||||24 - - 0 0|
 No juega|0|0|0|0|0 0 0 0 0|Stade Brestois 29|S|||2026-12-06||||0 - 0 - -|
-Titular|8|58|57|57|45 45 42 96 43|Brentford FC|S|||2026-12-05||||80 90 90 82 90|
+Titular|8|54|54|57|45 45 42 96 43|Brentford FC|S||54|2026-12-05||||80 90 90 82 90|
 No juega|2|33|34|38|0 0 33 0 0|Paris FC|S|||2026-12-05||||- 0 14 0 0|
-Titular|7|47|50|50|67 54 48 36 52|ESTAC Troyes|H|||2026-12-06||||83 66 78 72 89|
-Titular|10|50|47|45|60 86 22 70 38|OGC Nice|S|||2026-12-06||||90 74 90 90 90|
-Suplente|8|51|45|45|38 69 42 42 0|RC Strasbourg Alsace|S|||2026-12-05||||21 11 24 28 0|
-Titular|10|54|55|55|99 73 92 33 16|Stade Rennais F.C.|S|||2026-12-06||||89 90 82 71 87|
-No juega|0|0|0|0|0 0 0 0 0|Brentford FC|H|||2026-12-05||||- 0 0 0 -|
-Súper suplente|8|46|39|40|39 47 35 69 0|Leeds United FC|S|||2026-12-05||||44 12 20 17 0|
-Suplente|9|38|43|44|0 37 33 46 31|Tottenham Hotspur FC|S|||2026-12-06||||0 45 19 90 25|
-No juega|1|0|39|47|0 0 0 0 0|Arsenal FC|S||43|2026-12-06||||- - 0 0 0|
-No juega|1|0|39|43|0 0 0 0 0|Fulham FC|S|||2026-12-06||||- - - - -|
-Regular|8|36|45|42|0 40 29 31 44|Chelsea FC|S|||2026-12-05||||0 62 85 68 87|
-No juega|2|36|45|42|0 0 0 36 0|AFC Bournemouth|S|||2026-12-05||||0 0 0 68 0|
-Lesionado|0|0|0|37|0 0 0 0 0|Nottingham Forest FC|S|||2026-12-05|Knee Injury|2026-01-28|2026-12-14|- - - - -|No juega
-Titular|8|48|45|44|88 24 35 46 85|Sunderland AFC|S|||2026-12-06||||90 90 90 90 90|
-Titular|5|60|51|47|35 43 42 84 72|Ipswich Town FC|S|||2026-12-05||||75 86 90 90 90|
-Suplente|8|30|39|40|0 0 33 12 39|AFC Bournemouth|H|||2026-12-05||||0 0 13 23 3|
-Lesionado|0|0|49|48|0 0 0 0 0|Manchester United FC|S||50|2026-12-05|Leg Injury|2026-09-17|2027-01-03|- - - - -|No juega
-Regular|10|44|48|52|41 46 49 54 32|Crystal Palace FC|S|||2026-12-05||||90 90 72 90 90|
-Súper suplente|4|42|42|42|37 60 36 31 0|SC Paderborn 07|S|||2026-12-04||||69 31 33 43 0|
-No juega|0|0|33|33|0 0 0 0 0|FC Schalke 04|S|||2026-12-06||||- - - 0 -|
-Titular|7|65|49|55|54 67 70 58 0|Nottingham Forest FC|S|||2026-12-05||||90 90 90 90 0|
+Titular|7|51|51|51|67 54 48 36 52|ESTAC Troyes|H|||2026-12-06||||83 66 78 72 89|
+Titular|10|55|48|46|60 86 22 70 38|OGC Nice|S|||2026-12-06||||90 74 90 90 90|
+Suplente|8|48|44|45|38 69 42 42 0|RC Strasbourg Alsace|S|||2026-12-05||||21 11 24 28 0|
+Titular|10|62|56|56|99 73 92 33 16|Stade Rennais F.C.|S|||2026-12-06||||89 90 82 71 87|
+No juega|0|0|0|0|0 0 0 0 0|Brentford FC|H||10|2026-12-05||||- 0 0 0 -|
+Súper suplente|8|47|39|40|39 47 35 69 0|Leeds United FC|S||39|2026-12-05||||44 12 20 17 0|
+Suplente|9|37|43|45|0 37 33 46 31|Tottenham Hotspur FC|S|||2026-12-06||||0 45 19 90 25|
+No juega|1|0|39|46|0 0 0 0 0|Arsenal FC|S||45|2026-12-06||||- - 0 0 0|
+Lesionado|1|0|37|43|0 0 0 0 0|Fulham FC|S||43|2026-12-06|Hip Injury|2026-10-16|2026-12-13|- - - - -|No juega
+Regular|8|36|45|43|0 40 29 31 44|Chelsea FC|S||43|2026-12-05||||0 62 85 68 87|
+No juega|2|36|45|42|0 0 0 36 0|AFC Bournemouth|S||41|2026-12-05||||0 0 0 68 0|
+Lesionado|0|0|0|37|0 0 0 0 0|Nottingham Forest FC|S||33|2026-12-05|Knee Injury|2026-01-28|2026-12-14|- - - - -|No juega
+Titular|8|56|49|45|88 24 35 46 85|Sunderland AFC|S||50|2026-12-06||||90 90 90 90 90|
+Titular|5|55|51|46|35 43 42 84 72|Ipswich Town FC|S|||2026-12-05||||75 86 90 90 90|
+Suplente|8|28|39|40|0 0 33 12 39|AFC Bournemouth|H||38|2026-12-05||||0 0 13 23 3|
+Lesionado|0|0|37|49|0 0 0 0 0|Manchester United FC|S||48|2026-12-08|Leg Injury|2026-09-17|2027-01-03|- - - - -|No juega
+Regular|10|44|46|52|41 46 49 54 32|Crystal Palace FC|S||51|2026-12-05||||90 90 72 90 90|
+Súper suplente|4|41|41|41|37 60 36 31 0|SC Paderborn 07|S|||2026-12-04||||69 31 33 43 0|
+Lesionado|0|0|33|33|0 0 0 0 0|FC Schalke 04|S|||2026-12-06|Thigh Injury|2026-11-17|2026-12-12|- - - 0 -|No juega
+Titular|7|62|48|55|54 67 70 58 0|Nottingham Forest FC|S||51|2026-12-05||||90 90 90 90 0|
 No juega|0|0|0|0|0 0 0 0 0|TSG Hoffenheim|H|||2026-12-05||||- - 0 - -|
-Súper suplente|9|48|46|46|29 80 0 36 35|SC Paderborn 07|S|||2026-12-04||||31 81 0 2 38|
-Lesionado|2|0|43|42|0 0 0 0 0|1. FC Köln|S|||2026-12-05|ACL Knee Injury|2026-10-04|2027-05-23|- - - - -|No juega
-Suplente|7|39|41|49|0 0 45 32 0|RC Celta|S|||2026-12-05||||0 0 90 23 0|
-Regular|7|44|40|46|41 0 57 34 42|RC Celta|S|||2026-12-05||||45 0 67 23 76|
-Lesionado|3|0|47|48|0 0 0 0 0|Real Betis|S||46|2026-12-06|Knee Injury|2026-11-22|2027-01-04|- - - 0 -|No juega
-Titular|8|42|40|46|36 39 46 0 34|Rayo Vallecano|H|||2026-12-05||||28 25 61 - 63|
-Regular|7|63|48|46|0 100 42 62 77|1. FC Köln|S|||2026-12-05||||- 90 90 90 90|
+Súper suplente|9|45|44|46|29 80 0 36 35|SC Paderborn 07|S|||2026-12-04||||31 81 0 2 38|
+Lesionado|2|0|43|43|0 0 0 0 0|1. FC Köln|S|||2026-12-05|ACL Knee Injury|2026-10-04|2027-05-23|- - - - -|No juega
+Suplente|7|39|41|48|0 0 45 32 0|RC Celta|S|||2026-12-05||||0 0 90 23 0|
+Regular|7|44|40|45|41 0 57 34 42|RC Celta|S|||2026-12-05||||45 0 67 23 76|
+Lesionado|3|0|47|48|0 0 0 0 0|Real Betis|S|||2026-12-06|Knee Injury|2026-11-22|2027-01-04|- - - 0 -|No juega
+Regular|8|41|40|45|36 39 46 0 34|Rayo Vallecano|H|||2026-12-05||||28 25 61 - 63|
+Lesionado|7|70|48|46|0 100 42 62 77|1. FC Köln|S|||2026-12-05|Muscle Injury|2026-12-02|2027-01-10|- 90 90 90 90|Regular
 Titular|10|40|40|42|41 36 44 38 41|CA Osasuna|S|||2026-12-06||||90 86 90 68 78|
-Titular|10|52|45|47|67 52 55 29 57|Valencia CF|H|||2026-12-06||||82 90 90 90 90|
-Titular|8|47|41|51|62 9 0 80 43|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 90 0 90 90|
-Regular|5|53|61|51|41 75 0 32 0|Real Madrid|S||51|2026-12-06||||90 90 0 45 0|
-Titular|10|43|46|49|86 76 33 38 37|Villarreal CF|S||50|2026-12-05||||85 74 15 86 90|
-Suplente|6|34|42|47|34 0 33 0 36|Real Club Deportivo de La Coruña|H|||2026-12-05||||1 0 45 0 1|
-Titular|8|60|52|54|49 35 100 64 0|Brentford FC|S|||2026-12-05||||90 90 90 90 0|
-Súper suplente|8|57|52|47|44 0 37 0 45|Elche CF|H|||2026-12-06||||31 - 44 - 24|
+Titular|10|52|48|48|67 52 55 29 57|Valencia CF|H|||2026-12-06||||82 90 90 90 90|
+Regular|8|49|43|52|62 9 0 80 43|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 90 0 90 90|
+Regular|5|49|59|52|41 75 0 32 0|Real Madrid|S|||2026-12-06||||90 90 0 45 0|
+Titular|10|54|49|50|77 86 76 33 38|Villarreal CF|S|||2026-12-08||||27 85 74 15 86|
+Suplente|6|34|41|47|34 0 33 0 36|Real Club Deportivo de La Coruña|H|||2026-12-05||||1 0 45 0 1|
+Titular|8|62|53|55|49 35 100 64 0|Brentford FC|S||54|2026-12-05||||90 90 90 90 0|
+Súper suplente|8|42|52|47|44 0 37 0 45|Elche CF|H|||2026-12-06||||31 - 44 - 24|
 No juega|0|0|49|49|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-05||||- - - - -|
-No juega|0|0|78|48|0 0 0 0 0|Hull City AFC|H|||2026-12-05||||0 - - - -|
-Titular|8|42|50|46|74 82 43 19 31|FC Augsburg|S|||2026-12-05||||90 90 90 90 90|
-Titular|9|57|60|61|58 0 69 46 66|Paris Saint-Germain|S||59|2026-12-04||||90 0 90 90 90|
-Suplente|8|33|42|42|23 19 0 0 40|SV Werder Bremen|S|||2026-12-05||||45 18 - - 16|
-Titular|10|64|57|54|56 63 89 58 62|FC Lorient|S|||2026-12-05||||90 90 90 90 90|
-Suplente|6|50|40|40|36 39 61 0 0|SV Werder Bremen|H|||2026-12-05||||2 45 12 - -|
-Regular|7|43|49|51|35 0 35 0 52|Arsenal FC|S||47|2026-12-06||||61 0 45 0 90|
-Lesionado|9|61|55|50|0 41 51 79 69|OGC Nice|S|||2026-12-06|Knock|2026-12-04||- 74 62 71 68|Regular
-Súper suplente|2|35|47|48|56 35 0 0 0|Manchester City FC|S||47|2026-12-05||||66 28 - - -|
-Regular|10|42|47|45|31 70 34 34 36|Coventry City FC|S|||2026-12-05||||79 90 26 20 17|
-Titular|10|42|44|51|24 48 51 70 12|Ipswich Town FC|S|||2026-12-05||||90 90 90 90 90|
-No juega|0|0|25|49|0 0 0 0 0|Hull City AFC|S|||2026-12-05||||0 0 0 0 0|
-No juega|2|0|64|54|0 0 0 0 0|Brentford FC|S|||2026-12-05||||0 0 0 0 0|
-Regular|9|61|50|48|0 68 72 93 26|Hull City AFC|S|||2026-12-05||||- 90 84 90 58|
-Titular|10|49|51|50|50 50 55 66 36|AFC Bournemouth|S|||2026-12-05||||63 79 77 22 89|
-Regular|5|16|40|49|52 0 0 0 32|Manchester City FC|S||43|2026-12-05||||90 0 0 0 90|
-Titular|10|55|57|54|70 59 46 55 65|Fulham FC|S|||2026-12-06||||90 90 79 90 90|
-No juega|1|34|32|56|0 0 34 0 0|Crystal Palace FC|S|||2026-12-05||||0 - 8 - -|
-No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S||10|2026-12-05||||- - - - -|
+No juega|0|0|100|48|0 0 0 0 0|Hull City AFC|H|||2026-12-05||||0 - - - -|
+Titular|8|50|49|46|74 82 43 19 31|FC Augsburg|S|||2026-12-05||||90 90 90 90 90|
+Titular|9|60|61|60|64 58 0 69 46|Paris Saint-Germain|S|||2026-12-08||||90 90 0 90 90|
+Lesionado|8|27|40|40|23 19 0 0 40|SV Werder Bremen|S|||2026-12-05|Muscle Injury|2026-12-06|2027-01-11|45 18 - - 16|Suplente
+Titular|10|66|56|54|56 63 89 58 62|FC Lorient|S|||2026-12-05||||90 90 90 90 90|
+Suplente|6|45|40|40|36 39 61 0 0|SV Werder Bremen|H|||2026-12-05||||2 45 12 - -|
+Regular|7|41|46|50|35 0 35 0 52|Arsenal FC|S||49|2026-12-06||||61 0 45 0 90|
+Lesionado|9|60|55|51|0 41 51 79 69|OGC Nice|S|||2026-12-06|Knock|2026-12-04||- 74 62 71 68|Regular
+Súper suplente|3|45|49|48|43 56 35 0 0|Manchester City FC|S||49|2026-12-08||||24 66 28 - -|
+Regular|10|41|47|45|31 70 34 34 36|Coventry City FC|S||46|2026-12-05||||79 90 26 20 17|
+Titular|10|41|43|50|24 48 51 70 12|Ipswich Town FC|S|||2026-12-05||||90 90 90 90 90|
+No juega|0|0|10|48|0 0 0 0 0|Hull City AFC|S|||2026-12-05||||0 0 0 0 0|
+No juega|2|0|59|54|0 0 0 0 0|Brentford FC|S||55|2026-12-05||||0 0 0 0 0|
+Regular|9|65|51|48|0 68 72 93 26|Hull City AFC|S|||2026-12-05||||- 90 84 90 58|
+Regular|10|51|51|49|50 50 55 66 36|AFC Bournemouth|S||47|2026-12-05||||63 79 77 22 89|
+No juega|4|42|41|49|0 52 0 0 0|Manchester City FC|S||47|2026-12-08||||0 90 0 0 0|
+Titular|10|59|59|55|70 59 46 55 65|Fulham FC|S||54|2026-12-06||||90 90 79 90 90|
+No juega|1|34|34|56|0 0 34 0 0|Crystal Palace FC|S||51|2026-12-05||||0 - 8 - -|
+No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S|||2026-12-08||||- - - - -|
 No juega|0|0|0|0|0 0 0 0 0|SV 07 Elversberg|S|||2026-12-06||||- - - - -|
 No juega|2|0|34|34|0 0 0 0 0|AJ Auxerre|S|||2026-12-05||||- - - - -|
-Titular|8|41|49|45|50 41 39 43 41|LOSC Lille|S||46|2026-12-05||||78 62 77 28 73|
-No juega|0|0|0|38|0 0 0 0 0|Manchester United FC|S||34|2026-12-05||||- - - - -|
-Titular|6|37|46|46|44 45 49 43 0|Newcastle United FC|S|||2026-12-06||||80 65 84 45 -|
-Titular|10|60|55|53|35 82 68 51 45|Stade Brestois 29|H|||2026-12-06||||75 90 90 90 90|
-Titular|7|36|34|41|33 35 37 38 34|Hamburger SV|S|||2026-12-05||||74 76 72 90 27|
-Titular|10|55|54|49|43 37 45 78 68|VfB Stuttgart|S||51|2026-12-06||||90 67 90 90 90|
+Regular|8|43|50|46|50 41 39 43 41|LOSC Lille|S|||2026-12-05||||78 62 77 28 73|
+No juega|0|0|0|40|0 0 0 0 0|Manchester United FC|S||34|2026-12-08||||- - - - -|
+Titular|6|45|42|46|44 45 49 43 0|Newcastle United FC|S|||2026-12-06||||80 65 84 45 -|
+Titular|10|56|54|52|35 82 68 51 45|Stade Brestois 29|H|||2026-12-06||||75 90 90 90 90|
+Regular|7|36|35|41|33 35 37 38 34|Hamburger SV|S|||2026-12-05||||74 76 72 90 27|
+Regular|10|54|56|48|43 37 45 78 68|VfB Stuttgart|S|||2026-12-06||||90 67 90 90 90|
 Lesionado|0|0|0|0|0 0 0 0 0|1. FC Köln|S|||2026-12-05|Knee Injury|2025-10-26|2027-01-10|- - - - -|No juega
-Titular|10|64|61|59|72 71 64 68 46|Olympique de Marseille|S|||2026-12-06||||90 90 90 90 90|
-Titular|10|64|55|56|53 55 76 100 43|AS Monaco|S|||2026-12-05||||90 90 90 90 90|
-No juega|4|0|41|46|0 0 0 0 0|Atlético de Madrid|S||47|2026-12-06||||- - - - -|
-Titular|9|31|40|52|37 33 10 34 48|AFC Bournemouth|S|||2026-12-05||||90 90 90 22 90|
-Suplente|6|36|35|44|38 32 0 0 0|Manchester United FC|S||44|2026-12-05||||45 9 - 0 0|
-Regular|9|44|45|47|38 44 0 63 31|Brighton & Hove Albion FC|S|||2026-12-05||||11 80 0 90 23|
-Lesionado|8|36|40|43|0 0 31 32 22|AJ Auxerre|H|||2026-12-05|Knee Injury|2026-11-27|2027-01-15|- - 14 25 63|Suplente
-Regular|9|48|45|52|0 85 40 41 46|SC Paderborn 07|S|||2026-12-04||||- 31 57 45 90|
+Titular|10|64|63|59|72 71 64 68 46|Olympique de Marseille|S|||2026-12-06||||90 90 90 90 90|
+Titular|10|65|55|57|53 55 76 100 43|AS Monaco|S|||2026-12-05||||90 90 90 90 90|
+Lesionado|4|0|41|46|0 0 0 0 0|Atlético de Madrid|S|||2026-12-06|Knee Injury|2026-11-14|2027-01-18|- - - - -|No juega
+Regular|9|32|40|52|37 33 10 34 48|AFC Bournemouth|S||46|2026-12-05||||90 90 90 22 90|
+Súper suplente|7|35|36|42|35 38 32 0 0|Manchester United FC|S||44|2026-12-08||||90 45 9 - 0|
+Regular|9|44|44|47|38 44 0 63 31|Brighton & Hove Albion FC|S||47|2026-12-05||||11 80 0 90 23|
+Lesionado|8|28|39|42|0 0 31 32 22|AJ Auxerre|H|||2026-12-05|Knee Injury|2026-11-27|2027-01-15|- - 14 25 63|Suplente
+Lesionado|9|53|46|52|0 85 40 41 46|SC Paderborn 07|S|||2026-12-04|Leg Injury|2026-12-04|2026-12-13|- 31 57 45 90|Regular
 |0|0|0|0||SV Werder Bremen II|S||||||||
-No juega|3|31|47|44|0 31 0 0 0|Paris Saint-Germain|S||46|2026-12-04||||0 15 0 - 0|
-Titular|4|31|36|39|65 0 42 41 41|FC Schalke 04|S|||2026-12-06||||90 70 9 70 68|
+No juega|2|31|47|44|0 0 31 0 0|Paris Saint-Germain|S|||2026-12-08||||0 0 15 0 -|
+Titular|4|38|38|40|65 0 42 41 41|FC Schalke 04|S|||2026-12-06||||90 70 9 70 68|
 No juega|1|0|46|43|0 0 0 0 0|Tottenham Hotspur FC|S|||2026-12-06||||0 0 - - -|
-No juega|1|0|55|58|0 0 0 0 0|Manchester City FC|S||51|2026-12-05||||- - - 0 -|
-Titular|10|53|54|54|47 80 74 35 36|Eintracht Frankfurt|S|||2026-12-05||||33 90 90 90 90|
-Titular|10|58|57|54|92 85 16 62 46|SC Paderborn 07|S|||2026-12-04||||90 90 90 90 90|
-Regular|8|43|44|45|0 62 33 48 39|Borussia Dortmund|S||44|2026-12-06||||- 39 26 73 61|
-No juega|0|0|0|0|0 0 0 0 0|Borussia Dortmund|S||9|2026-12-06||||- - - - -|
+No juega|0|0|38|58|0 0 0 0 0|Manchester City FC|S||53|2026-12-08||||0 - - - 0|
+Lesionado|10|55|55|55|47 80 74 35 36|Eintracht Frankfurt|S|||2026-12-05|Calf Injury|2026-12-06|2027-01-10|33 90 90 90 90|Titular
+Titular|10|60|60|55|92 85 16 62 46|SC Paderborn 07|S|||2026-12-04||||90 90 90 90 90|
+Regular|8|45|45|45|0 62 33 48 39|Borussia Dortmund|S|||2026-12-06||||- 39 26 73 61|
+No juega|0|0|0|0|0 0 0 0 0|Borussia Dortmund|S|||2026-12-06||||- - - - -|
 No juega|1|0|34|34|0 0 0 0 0|Eintracht Frankfurt|S|||2026-12-05||||0 - 0 0 0|
-Suplente|2|48|42|42|67 48 0 0 0|Stade Rennais F.C.|S|||2026-12-06||||24 24 0 - -|
-Regular|5|35|33|37|56 30 41 0 0|Angers SCO|S|||2026-12-05||||90 73 14 0 0|
-Lesionado|9|36|37|42|0 37 38 29 35|ESTAC Troyes|S|||2026-12-06|Calf Injury|2026-11-30||- 66 78 28 11|Regular
-Lesionado|1|31|36|41|0 0 31 0 0|Olympique Lyonnais|S|||2026-12-06|Leg Injury|2026-12-04||- - 9 - -|No juega
-Regular|9|34|42|43|47 41 19 39 33|Stade Brestois 29|S|||2026-12-06||||45 17 18 66 76|
-Titular|8|39|41|47|44 10 35 56 39|Angers SCO|S|||2026-12-05||||90 90 90 90 90|
-Lesionado|4|35|37|37|0 0 0 0 24|ESTAC Troyes|S|||2026-12-06|Hamstring|2026-11-19||- - - 0 66|No juega
+Suplente|2|58|48|44|67 48 0 0 0|Stade Rennais F.C.|S|||2026-12-06||||24 24 0 - -|
+Súper suplente|5|42|36|39|56 30 41 0 0|Angers SCO|S|||2026-12-05||||90 73 14 0 0|
+Lesionado|9|35|38|42|0 37 38 29 35|ESTAC Troyes|S|||2026-12-06|Calf Injury|2026-11-30||- 66 78 28 11|Regular
+Lesionado|1|31|36|42|0 0 31 0 0|Olympique Lyonnais|S|||2026-12-06|Leg Injury|2026-12-04||- - 9 - -|No juega
+Regular|9|36|43|43|47 41 19 39 33|Stade Brestois 29|S|||2026-12-06||||45 17 18 66 76|
+Titular|8|37|42|47|44 10 35 56 39|Angers SCO|S|||2026-12-05||||90 90 90 90 90|
+Lesionado|4|24|37|37|0 0 0 0 24|ESTAC Troyes|S|||2026-12-06|Hamstring|2026-11-19||- - - 0 66|No juega
 No juega|0|0|38|36|0 0 0 0 0|OGC Nice|S|||2026-12-06||||- - - - -|
-Titular|10|38|40|47|31 60 48 38 23|RC Lens|S||47|2026-12-05||||68 90 73 31 88|
-Sancionado|9|35|41|43|0 4 53 42 34|AJ Auxerre|S|||2026-12-05||||- 45 90 90 90|Regular
+Regular|10|40|39|47|31 60 48 38 23|RC Lens|S|||2026-12-05||||68 90 73 31 88|
+Sancionado|9|33|41|43|0 4 53 42 34|AJ Auxerre|S|||2026-12-05||||- 45 90 90 90|Regular
 No juega|0|0|0|0|0 0 0 0 0|Sport-Club Freiburg|S|||2026-12-05||||0 0 0 0 0|
-No juega|6|24|48|52|0 0 0 15 0|Valencia CF|S|||2026-12-06||||0 0 0 45 0|
-Suplente|9|40|41|42|0 31 59 35 40|Olympique Lyonnais|S|||2026-12-06||||0 4 90 1 58|
-Suplente|7|40|35|36|0 37 34 0 35|Hamburger SV|S|||2026-12-05||||0 25 18 0 2|
-Lesionado|1|0|45|42|0 0 0 0 0|Olympique Lyonnais|H|||2026-12-06|Knee Injury|2026-10-25|2027-03-01|- - - - -|No juega
-Titular|8|53|47|47|38 82 30 61 39|Toulouse FC|S|||2026-12-04||||78 76 27 72 45|
-Regular|5|36|35|48|36 65 0 17 28|TSG Hoffenheim|S|||2026-12-05||||89 45 0 72 12|
-Lesionado|0|0|0|44|0 0 0 0 0|Brighton & Hove Albion FC|S|||2026-12-05|Ankle Injury|2026-01-29|2027-01-03|- - - - -|No juega
+No juega|6|15|46|53|0 0 0 15 0|Valencia CF|S|||2026-12-06||||0 0 0 45 0|
+Suplente|9|41|41|41|0 31 59 35 40|Olympique Lyonnais|S|||2026-12-06||||0 4 90 1 58|
+Suplente|7|35|35|36|0 37 34 0 35|Hamburger SV|S|||2026-12-05||||0 25 18 0 2|
+Lesionado|1|0|41|42|0 0 0 0 0|Olympique Lyonnais|H|||2026-12-06|Knee Injury|2026-10-25|2027-03-01|- - - - -|No juega
+Titular|8|50|46|46|38 82 30 61 39|Toulouse FC|S|||2026-12-04||||78 76 27 72 45|
+Lesionado|5|37|35|48|36 65 0 17 28|TSG Hoffenheim|S|||2026-12-05|Head Injury|2026-12-06|2026-12-14|89 45 0 72 12|Regular
+Lesionado|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|S||10|2026-12-05|Ankle Injury|2026-01-29|2027-01-03|- - - - -|No juega
 Lesionado|2|0|34|34|0 0 0 0 0|Borussia Mönchengladbach|S|||2026-12-05|Knee Injury|2026-10-16|2026-12-13|- - - - -|No juega
-Regular|9|56|50|50|0 50 61 69 62|Sport-Club Freiburg|S|||2026-12-05||||- 83 22 71 90|
-Titular|9|56|51|51|60 50 70 67 35|Paris FC|S|||2026-12-05||||90 90 90 90 90|
-Suplente|7|41|39|46|0 37 44 42 0|Coventry City FC|S|||2026-12-05||||0 13 63 19 -|
-Titular|8|50|50|45|37 23 33 65 80|SV 07 Elversberg|S|||2026-12-06||||87 69 90 90 90|
-Titular|9|53|45|45|36 76 0 38 74|VfB Stuttgart|S||46|2026-12-06||||56 90 0 90 90|
-Regular|9|60|54|52|0 28 44 93 65|FC Lorient|S|||2026-12-05||||0 71 71 90 90|
-Titular|10|50|53|52|33 69 60 47 45|Le Mans FC|S|||2026-12-05||||81 82 83 74 74|
-Suplente|9|38|36|37|40 39 34 48 32|Sport-Club Freiburg|F|||2026-12-05||||3 20 22 71 5|
-No juega|4|0|39|40|0 0 0 0 0|FC Schalke 04|H|||2026-12-06||||- - - - -|
-No juega|0|0|0|44|0 0 0 0 0|1. FC Köln|S|||2026-12-05||||- - - - -|
-Lesionado|9|40|43|42|0 39 47 24 55|Eintracht Frankfurt|S|||2026-12-05|Ankle Injury|2026-11-29||- 78 90 64 90|Regular
-Titular|10|47|49|47|42 59 44 37 45|AFC Bournemouth|S|||2026-12-05||||63 90 90 45 69|
-Lesionado|2|36|46|48|0 0 32 40 0|ESTAC Troyes|S|||2026-12-06|Thigh Injury|2026-11-21||- - 45 17 0|Suplente
-No juega|0|0|0|0|0 0 0 0 0|Borussia Dortmund|S||9|2026-12-06||||0 - 0 0 0|
-Regular|9|47|53|51|0 59 49 31 66|Valencia CF|S|||2026-12-06||||- 68 83 63 90|
-Lesionado|4|0|43|56|0 0 0 0 0|FC Bayern München|S||54|2026-12-04|Ankle Injury|2026-11-01|2027-03-04|- - - - -|No juega
-Titular|9|42|45|48|45 56 37 39 0|SV 07 Elversberg|S|||2026-12-06||||90 90 90 9 0|
-Lesionado|0|0|47|45|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05|Illness|2026-12-01|2026-12-14|- 0 0 0 -|No juega
-Suplente|8|48|48|47|35 45 38 60 63|1. FSV Mainz 05|S|||2026-12-05||||1 24 22 22 27|
-Regular|9|54|51|46|39 0 59 49 64|Real Sociedad|S|||2026-12-05||||90 0 82 90 86|
-Regular|9|38|39|40|45 44 0 37 35|FC Augsburg|S|||2026-12-05||||71 33 0 73 14|
-Titular|9|53|49|56|48 52 0 100 27|Bayer 04 Leverkusen|S|||2026-12-05||||57 76 0 90 90|
+Lesionado|9|61|49|50|0 50 61 69 62|Sport-Club Freiburg|S|||2026-12-05|Ankle Injury|2026-12-05|2026-12-14|- 83 22 71 90|Regular
+Titular|9|56|52|51|60 50 70 67 35|Paris FC|S|||2026-12-05||||90 90 90 90 90|
+Suplente|7|41|39|46|0 37 44 42 0|Coventry City FC|S||44|2026-12-05||||0 13 63 19 -|
+Titular|8|47|49|44|37 23 33 65 80|SV 07 Elversberg|S|||2026-12-06||||87 69 90 90 90|
+Regular|9|56|43|45|36 76 0 38 74|VfB Stuttgart|S|||2026-12-06||||56 90 0 90 90|
+Regular|9|58|52|53|0 28 44 93 65|FC Lorient|S|||2026-12-05||||0 71 71 90 90|
+Titular|10|51|50|52|33 69 60 47 45|Le Mans FC|S|||2026-12-05||||81 82 83 74 74|
+Suplente|9|39|36|38|40 39 34 48 32|Sport-Club Freiburg|F|||2026-12-05||||3 20 22 71 5|
+Lesionado|4|0|39|40|0 0 0 0 0|FC Schalke 04|H|||2026-12-06|Thigh Injury|2026-10-20|2026-12-12|- - - - -|No juega
+Lesionado|0|0|0|43|0 0 0 0 0|1. FC Köln|S|||2026-12-05|Muscle Injury|2026-10-11|2026-12-13|- - - - -|No juega
+Lesionado|9|41|43|42|0 39 47 24 55|Eintracht Frankfurt|S|||2026-12-05|Ankle Injury|2026-11-29|2026-12-13|- 78 90 64 90|Regular
+Regular|10|45|49|47|42 59 44 37 45|AFC Bournemouth|S||44|2026-12-05||||63 90 90 45 69|
+Lesionado|2|36|47|48|0 0 32 40 0|ESTAC Troyes|S|||2026-12-06|Thigh Injury|2026-11-21||- - 45 17 0|Suplente
+No juega|0|0|0|0|0 0 0 0 0|Borussia Dortmund|S|||2026-12-06||||0 - 0 0 0|
+Titular|9|51|52|51|0 59 49 31 66|Valencia CF|S|||2026-12-06||||- 68 83 63 90|
+Lesionado|3|0|44|55|0 0 0 0 0|FC Bayern München|S|||2026-12-08|Ankle Injury|2026-11-01|2027-03-04|- - - - -|No juega
+Titular|9|44|46|48|45 56 37 39 0|SV 07 Elversberg|S|||2026-12-06||||90 90 90 9 0|
+Lesionado|0|0|0|45|0 0 0 0 0|SV Werder Bremen|S|||2026-12-05|Illness|2026-12-01|2026-12-14|- 0 0 0 -|No juega
+Suplente|8|48|47|47|35 45 38 60 63|1. FSV Mainz 05|S|||2026-12-05||||1 24 22 22 27|
+Regular|9|53|52|46|39 0 59 49 64|Real Sociedad|S|||2026-12-05||||90 0 82 90 86|
+Regular|9|40|40|40|45 44 0 37 35|FC Augsburg|S|||2026-12-05||||71 33 0 73 14|
+Regular|9|57|49|55|48 52 0 100 27|Bayer 04 Leverkusen|S|||2026-12-05||||57 76 0 90 90|
 No juega|1|28|31|42|0 0 28 0 0|Sport-Club Freiburg|S|||2026-12-05||||0 0 67 0 0|
-Titular|10|35|38|38|66 53 39 19 21|Toulouse FC|O|||2026-12-04||||90 90 90 90 90|
-Lesionado|0|0|41|39|0 0 0 0 0|RB Leipzig|S||43|2026-12-05|Shoulder Injury|2026-09-14|2027-01-10|- - - - -|No juega
-No juega|2|32|29|29|0 0 0 0 35|OGC Nice|S|||2026-12-06||||0 0 0 0 5|
+Titular|10|40|40|40|66 53 39 19 21|Toulouse FC|O|||2026-12-04||||90 90 90 90 90|
+Lesionado|0|0|41|39|0 0 0 0 0|RB Leipzig|S|||2026-12-08|Shoulder Injury|2026-09-14|2027-01-10|- - - - -|No juega
+No juega|2|35|29|29|0 0 0 0 35|OGC Nice|S|||2026-12-06||||0 0 0 0 5|
 No juega|0|0|35|42|0 0 0 0 0|FC Augsburg|S|||2026-12-05||||- 0 0 - -|
 No juega|0|0|0|35|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-05||||- - - - -|
-Regular|7|51|43|49|43 30 43 81 0|Bayer 04 Leverkusen|S|||2026-12-05||||33 61 28 60 -|
-No juega|0|0|0|0|0 0 0 0 0|Borussia Dortmund|S||9|2026-12-06||||- 0 0 - -|
-Titular|9|39|44|48|46 24 58 38 0|FC Schalke 04|S|||2026-12-06||||90 90 90 90 -|
-Titular|10|48|45|45|41 69 35 37 62|RC Strasbourg Alsace|S|||2026-12-05||||69 66 30 62 78|
-No juega|3|34|33|34|0 34 0 0 0|Sunderland AFC|S|||2026-12-06||||0 1 0 - 0|
-Súper suplente|10|32|37|37|34 36 30 30 33|RC Strasbourg Alsace|S|||2026-12-05||||21 24 60 28 12|
-Suplente|7|41|43|48|0 42 39 0 48|Ipswich Town FC|S|||2026-12-05||||0 58 16 0 53|
-Regular|8|35|38|41|33 35 35 38 30|Hull City AFC|H|||2026-12-05||||64 14 6 45 60|
+Regular|7|49|43|50|43 30 43 81 0|Bayer 04 Leverkusen|S|||2026-12-05||||33 61 28 60 -|
+No juega|0|0|0|0|0 0 0 0 0|Borussia Dortmund|S|||2026-12-06||||- 0 0 - -|
+Titular|9|41|44|48|46 24 58 38 0|FC Schalke 04|S|||2026-12-06||||90 90 90 90 -|
+Titular|10|48|45|43|41 69 35 37 62|RC Strasbourg Alsace|S|||2026-12-05||||69 66 30 62 78|
+No juega|3|34|33|34|0 34 0 0 0|Sunderland AFC|S||38|2026-12-06||||0 1 0 - 0|
+Súper suplente|10|33|37|37|34 36 30 30 33|RC Strasbourg Alsace|S|||2026-12-05||||21 24 60 28 12|
+Suplente|7|43|44|47|0 42 39 0 48|Ipswich Town FC|S|||2026-12-05||||0 58 16 0 53|
+Regular|8|34|38|41|33 35 35 38 30|Hull City AFC|H|||2026-12-05||||64 14 6 45 60|
 Regular|5|45|40|41|0 35 56 44 0|FC Lorient|S|||2026-12-05||||0 90 90 18 0|
-Súper suplente|3|58|55|47|33 71 45 0 0|TSG Hoffenheim|S|||2026-12-05||||67 61 30 0 -|
-Titular|5|62|54|51|91 34 91 0 0|ESTAC Troyes|S|||2026-12-06||||66 90 90 - -|
-Titular|9|73|57|49|31 84 88 0 44|Stade Brestois 29|S|||2026-12-06||||90 90 90 0 90|
-Suplente|2|47|47|37|38 47 0 0 0|Stade Rennais F.C.|S|||2026-12-06||||9 24 0 - -|
-Titular|10|58|55|53|44 71 51 70 59|Olympique de Marseille|S|||2026-12-06||||90 90 77 90 90|
-Titular|10|59|65|67|64 82 54 52 52|Real Racing Club de Santander|S|||2026-12-05||||90 90 89 73 82|
-Lesionado|0|0|0|50|0 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05|ACL Knee Injury|2026-03-27||- - - - -|No juega
-Suplente|5|29|32|39|35 0 0 37 21|Nottingham Forest FC|S|||2026-12-05||||21 0 0 18 25|
+Súper suplente|3|50|54|46|33 71 45 0 0|TSG Hoffenheim|S|||2026-12-05||||67 61 30 0 -|
+Titular|5|72|59|53|91 34 91 0 0|ESTAC Troyes|S|||2026-12-06||||66 90 90 - -|
+Titular|9|62|54|49|31 84 88 0 44|Stade Brestois 29|S|||2026-12-06||||90 90 90 0 90|
+Suplente|2|42|42|37|38 47 0 0 0|Stade Rennais F.C.|S|||2026-12-06||||9 24 0 - -|
+Titular|10|59|55|53|44 71 51 70 59|Olympique de Marseille|S|||2026-12-06||||90 90 77 90 90|
+Titular|10|61|62|66|64 82 54 52 52|Real Racing Club de Santander|S|||2026-12-05||||90 90 89 73 82|
+Lesionado|0|0|0|52|0 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-05|ACL Knee Injury|2026-03-27||- - - - -|No juega
+Suplente|5|31|33|36|35 0 0 37 21|Nottingham Forest FC|S||39|2026-12-05||||21 0 0 18 25|
 No juega|1|0|35|39|0 0 0 0 0|AS Monaco|O|||2026-12-05||||- 0 0 - -|
-Lesionado|0|0|60|45|0 0 0 0 0|Olympique Lyonnais|S|||2026-12-06|ACL Knee Injury|2026-10-08||- - - - -|No juega
-Regular|9|42|45|43|32 36 47 0 47|Brighton & Hove Albion FC|S|||2026-12-05||||79 27 90 0 67|
-Titular|10|53|53|48|73 54 47 39 46|Atlético de Madrid|S||50|2026-12-06||||87 90 85 33 90|
-Titular|7|46|43|50|51 75 37 35 40|Rayo Vallecano|S|||2026-12-05||||85 73 70 11 29|
-Titular|7|32|43|42|40 34 58 34 0|D. Alavés|H|||2026-12-04||||90 90 90 5 90|
-Titular|10|44|42|43|42 21 39 66 36|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 90 45 90 90|
-Regular|8|39|37|40|44 35 44 0 40|Toulouse FC|S|||2026-12-04||||90 45 45 0 1|
-No juega|0|0|0|0|0 0 0 0 0|Sunderland AFC|S|||2026-12-06||||- - - 0 -|
-No juega|0|0|32|54|0 0 0 0 0|RC Lens|S||50|2026-12-05||||- - 0 - -|
-Titular|8|60|51|50|42 59 66 50 58|TSG Hoffenheim|H|||2026-12-05||||90 90 90 90 90|
+Lesionado|0|0|60|46|0 0 0 0 0|Olympique Lyonnais|S|||2026-12-06|ACL Knee Injury|2026-10-08||- - - - -|No juega
+Regular|9|40|44|44|32 36 47 0 47|Brighton & Hove Albion FC|S||45|2026-12-05||||79 27 90 0 67|
+Titular|10|52|53|49|73 54 47 39 46|Atlético de Madrid|S|||2026-12-06||||87 90 85 33 90|
+Regular|7|48|44|49|51 75 37 35 40|Rayo Vallecano|S|||2026-12-05||||85 73 70 11 29|
+Titular|7|33|43|42|40 34 58 34 0|D. Alavés|H|||2026-12-04||||90 90 90 5 90|
+Titular|10|41|42|43|42 21 39 66 36|Real Club Deportivo de La Coruña|S|||2026-12-05||||90 90 45 90 90|
+Regular|8|41|37|40|44 35 44 0 40|Toulouse FC|S|||2026-12-04||||90 45 45 0 1|
+No juega|0|0|0|0|0 0 0 0 0|Sunderland AFC|S||13|2026-12-06||||- - - 0 -|
+No juega|0|0|31|54|0 0 0 0 0|RC Lens|S|||2026-12-05||||- - 0 - -|
+Titular|8|55|51|50|42 59 66 50 58|TSG Hoffenheim|H|||2026-12-05||||90 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|FC Lorient|S|||2026-12-05||||- - - - -|
-Titular|8|39|44|51|16 64 29 23 0|Borussia Mönchengladbach|S|||2026-12-05||||90 90 90 34 -|
-Suplente|6|36|37|41|0 38 0 40 31|Angers SCO|S|||2026-12-05||||0 8 0 4 6|
-Titular|10|67|53|46|38 64 60 68 79|OGC Nice|H|||2026-12-06||||79 61 67 90 90|
-Súper suplente|7|45|45|50|61 48 0 0 57|Le Havre AC|H|||2026-12-05||||83 21 - - 25|
-No juega|2|0|47|55|32 0 0 0 0|FC Lorient|S|||2026-12-05||||1 0 0 0 0|
-Titular|10|61|54|51|38 68 77 100 51|Stade Brestois 29|H|||2026-12-06||||81 90 90 90 90|
-Suplente|2|36|36|40|0 0 37 0 35|Crystal Palace FC|S|||2026-12-05||||- - 82 - 11|
-Súper suplente|5|34|48|54|35 33 36 0 0|FC Bayern München|S||54|2026-12-04||||31 45 14 - -|
-Regular|10|51|50|53|41 38 42 35 100|Real Sociedad|S|||2026-12-05||||90 31 90 14 86|`;/*DYN-END*/
+Titular|8|33|42|50|16 64 29 23 0|Borussia Mönchengladbach|S|||2026-12-05||||90 90 90 34 -|
+Suplente|6|36|36|40|0 38 0 40 31|Angers SCO|S|||2026-12-05||||0 8 0 4 6|
+Titular|10|62|53|45|38 64 60 68 79|OGC Nice|H|||2026-12-06||||79 61 67 90 90|
+Súper suplente|7|55|47|50|61 48 0 0 57|Le Havre AC|H|||2026-12-05||||83 21 - - 25|
+No juega|2|32|43|54|32 0 0 0 0|FC Lorient|S|||2026-12-05||||1 0 0 0 0|
+Lesionado|10|67|53|50|38 68 77 100 51|Stade Brestois 29|H|||2026-12-06|Knock|2026-12-07||81 90 90 90 90|Titular
+Suplente|2|36|36|40|0 0 37 0 35|Crystal Palace FC|S||42|2026-12-05||||- - 82 - 11|
+Regular|5|35|49|53|43 35 33 36 0|FC Bayern München|S|||2026-12-08||||90 31 45 14 -|
+Regular|10|51|50|53|41 38 42 35 100|Real Sociedad|S|||2026-12-05||||90 31 90 14 86|
+Titular|10|41|40|49|62 45 67 16 30|Manchester City FC|S||48|2026-12-08||||90 90 90 90 90|
+Titular|10|47|47|45|43 38 46 59 48|1. FC Köln|H|||2026-12-05||||90 25 13 90 71|
+No juega|3|45|36|34|45 0 0 0 0|FC Schalke 04|H|||2026-12-06||||9 0 0 - -|
+No juega|0|0|0|0|0 0 0 0 0|FC Schalke 04|S|||2026-12-06||||- - - - 0|
+Titular|10|56|55|51|51 67 39 78 48|Sport-Club Freiburg|S|||2026-12-05||||90 90 90 90 90|
+Regular|7|52|41|46|0 0 36 39 82|Nottingham Forest FC|S||46|2026-12-05||||0 - 90 90 90|
+Suplente|8|37|39|39|38 0 0 33 41|SC Paderborn 07|S|||2026-12-04||||12 0 0 16 5|
+Regular|9|44|47|45|38 47 50 42 46|Sport-Club Freiburg|S|||2026-12-05||||72 90 90 90 75|
+Titular|6|43|39|43|52 37 39 44 40|1. FC Union Berlin|S|||2026-12-05||||90 90 90 85 90|
+Titular|10|50|58|59|54 59 54 42 40|Borussia Dortmund|S|||2026-12-06||||90 90 90 30 90|
+No juega|0|0|0|0|0 0 0 0 0|VfB Stuttgart|S|||2026-12-06||||- - - - -|
+No juega|0|0|35|40|0 0 0 0 0|Eintracht Frankfurt|S|||2026-12-05||||- - - - -|
+Titular|8|49|41|43|52 54 49 49 45|1. FC Köln|S|||2026-12-05||||83 90 77 90 90|
+Titular|10|47|45|41|71 37 45 41 40|Borussia Mönchengladbach|S|||2026-12-05||||80 89 74 81 69|
+Titular|7|51|42|40|49 73 43 44 45|FC Augsburg|S|||2026-12-05||||90 90 90 90 88|
+Lesionado|1|0|56|57|0 0 0 0 0|Arsenal FC|S||55|2026-12-06|Thigh Injury|2026-10-22|2026-12-21|- - - - -|No juega
+Lesionado|0|0|0|36|0 0 0 0 0|Hull City AFC|H|||2026-12-05|ACL Knee Injury|2026-04-26|2027-02-21|- - - - -|No juega
+No juega|4|34|39|48|0 0 0 0 34|Newcastle United FC|S|||2026-12-06||||0 0 0 0 5|
+No juega|1|0|41|40|0 0 0 0 0|Aston Villa FC|S||44|2026-12-08||||0 - - - 0|
+No juega|0|0|0|50|0 0 0 0 0|Sunderland AFC|S||44|2026-12-06||||0 0 0 - 0|
+Regular|7|35|38|48|30 27 39 42 36|Everton FC|S||43|2026-12-06||||90 23 90 21 1|
+Lesionado|1|0|37|46|0 0 0 0 0|Nottingham Forest FC|S||44|2026-12-05|Hamstring|2026-10-23|2027-01-03|- - - - -|No juega
+Suplente|6|39|42|39|34 0 0 45 34|Manchester United FC|S||42|2026-12-08||||3 0 - 20 13|
+Regular|10|38|39|42|38 32 24 61 34|Newcastle United FC|S|||2026-12-06||||80 66 67 90 15|`;/*DYN-END*/
 /*FX-START*/const FX=`Stade Rennais F.C.|10/12,L,GNK Dinamo Zagreb,Europa League,2026-12-10T17:45Z;13/12,L,AS Monaco,Ligue 1,2026-12-13T16:15Z;02/01,V,ESTAC Troyes,Ligue 1,2027-01-02T20:00Z;16/01,L,RC Lens,Ligue 1,2027-01-16T19:45Z;21/01,L,AC Omonia Nicosia,Europa League,2027-01-21T20:00Z
 Borussia Mönchengladbach|12/12,L,Eintracht Frankfurt,Bundesliga,2026-12-12T17:30Z;20/12,V,FC Schalke 04,Bundesliga,2026-12-20T18:30Z;09/01,L,FC Bayern München,Bundesliga,2027-01-09T17:30Z;12/01,V,FC Augsburg,Bundesliga,2027-01-12T19:30Z;16/01,L,1. FC Union Berlin,Bundesliga,2027-01-16T14:30Z
-FC Bayern München|08/12,L,SK Slavia Praha,Champions,2026-12-08T20:00Z;13/12,V,TSG Hoffenheim,Bundesliga,2026-12-13T16:30Z;18/12,L,SV Werder Bremen,Bundesliga,2026-12-18T19:30Z;09/01,V,Borussia Mönchengladbach,Bundesliga,2027-01-09T17:30Z;13/01,L,Bayer 04 Leverkusen,Bundesliga,2027-01-13T19:30Z
+FC Bayern München|13/12,V,TSG Hoffenheim,Bundesliga,2026-12-13T16:30Z;18/12,L,SV Werder Bremen,Bundesliga,2026-12-18T19:30Z;09/01,V,Borussia Mönchengladbach,Bundesliga,2027-01-09T17:30Z;13/01,L,Bayer 04 Leverkusen,Bundesliga,2027-01-13T19:30Z;16/01,V,Eintracht Frankfurt,Bundesliga,2027-01-16T17:30Z
 Brentford FC|12/12,V,Fulham FC,Premier,2026-12-12T15:00Z;19/12,L,Newcastle United FC,Premier,2026-12-19T12:30Z;26/12,V,Ipswich Town FC,Premier,2026-12-26T15:00Z;30/12,V,Coventry City FC,Premier,2026-12-30T19:30Z;02/01,L,Crystal Palace FC,Premier,2027-01-02T15:00Z
 Bayer 04 Leverkusen|10/12,L,Beşiktaş Jimnastik Kulübü,Europa League,2026-12-10T20:00Z;13/12,V,SV Werder Bremen,Bundesliga,2026-12-13T18:30Z;19/12,L,Eintracht Frankfurt,Bundesliga,2026-12-19T14:30Z;10/01,V,Hamburger SV,Bundesliga,2027-01-10T16:30Z;13/01,V,FC Bayern München,Bundesliga,2027-01-13T19:30Z
 Hamburger SV|11/12,L,FC Schalke 04,Bundesliga,2026-12-11T19:30Z;19/12,V,SV 07 Elversberg,Bundesliga,2026-12-19T14:30Z;10/01,L,Bayer 04 Leverkusen,Bundesliga,2027-01-10T16:30Z;13/01,V,Sport-Club Freiburg,Bundesliga,2027-01-13T19:30Z;16/01,L,FC Augsburg,Bundesliga,2027-01-16T14:30Z
@@ -1225,7 +1249,7 @@ Eintracht Frankfurt|12/12,V,Borussia Mönchengladbach,Bundesliga,2026-12-12T17:3
 FC Augsburg|12/12,V,Borussia Dortmund,Bundesliga,2026-12-12T14:30Z;19/12,L,SC Paderborn 07,Bundesliga,2026-12-19T14:30Z;09/01,V,VfB Stuttgart,Bundesliga,2027-01-09T14:30Z;12/01,L,Borussia Mönchengladbach,Bundesliga,2027-01-12T19:30Z;16/01,V,Hamburger SV,Bundesliga,2027-01-16T14:30Z
 TSG Hoffenheim|10/12,V,RSC Anderlecht,Europa League,2026-12-10T17:45Z;13/12,L,FC Bayern München,Bundesliga,2026-12-13T16:30Z;20/12,V,1. FC Union Berlin,Bundesliga,2026-12-20T16:30Z;09/01,L,SV 07 Elversberg,Bundesliga,2027-01-09T14:30Z;12/01,V,1. FSV Mainz 05,Bundesliga,2027-01-12T19:30Z
 VfB Stuttgart|09/12,L,LOSC Lille,Champions,2026-12-09T20:00Z;12/12,L,1. FC Union Berlin,Bundesliga,2026-12-12T14:30Z;20/12,V,Sport-Club Freiburg,Bundesliga,2026-12-20T14:30Z;09/01,L,FC Augsburg,Bundesliga,2027-01-09T14:30Z;12/01,V,RB Leipzig,Bundesliga,2027-01-12T17:30Z
-Manchester United FC|08/12,L,RB Leipzig,Champions,2026-12-08T20:00Z;13/12,V,Crystal Palace FC,Premier,2026-12-13T19:00Z;20/12,V,Arsenal FC,Premier,2026-12-20T16:30Z;27/12,L,Nottingham Forest FC,Premier,2026-12-27T16:30Z;30/12,L,Sunderland AFC,Premier,2026-12-30T19:30Z
+Manchester United FC|13/12,V,Crystal Palace FC,Premier,2026-12-13T19:00Z;20/12,V,Arsenal FC,Premier,2026-12-20T16:30Z;27/12,L,Nottingham Forest FC,Premier,2026-12-27T16:30Z;30/12,L,Sunderland AFC,Premier,2026-12-30T19:30Z;02/01,V,Brighton & Hove Albion FC,Premier,2027-01-02T12:30Z
 RCD Espanyol de Barcelona|14/12,L,RC Celta,LaLiga,2026-12-14T20:00Z;19/12,V,Valencia CF,LaLiga,2026-12-19T15:15Z;02/01,L,FC Barcelona,LaLiga,2027-01-02T20:00Z;10/01,L,Real Betis,LaLiga,2027-01-10T00:00Z;17/01,V,Levante UD,LaLiga,2027-01-17T00:00Z
 Real Racing Club de Santander|12/12,V,Real Betis,LaLiga,2026-12-12T20:00Z;19/12,V,Sevilla FC,LaLiga,2026-12-19T13:00Z;03/01,L,Athletic Club,LaLiga,2027-01-03T17:30Z;10/01,V,Atlético de Madrid,LaLiga,2027-01-10T00:00Z;17/01,L,CA Osasuna,LaLiga,2027-01-17T00:00Z
 Elche CF|11/12,L,Sevilla FC,LaLiga,2026-12-11T20:00Z;20/12,V,D. Alavés,LaLiga,2026-12-20T17:30Z;03/01,V,Málaga CF,LaLiga,2027-01-03T17:30Z;10/01,L,Getafe CF,LaLiga,2027-01-10T00:00Z;17/01,V,FC Barcelona,LaLiga,2027-01-17T00:00Z
@@ -1242,7 +1266,7 @@ SV Werder Bremen|13/12,L,Bayer 04 Leverkusen,Bundesliga,2026-12-13T18:30Z;18/12,
 1. FC Union Berlin|12/12,V,VfB Stuttgart,Bundesliga,2026-12-12T14:30Z;20/12,L,TSG Hoffenheim,Bundesliga,2026-12-20T16:30Z;10/01,V,SV Werder Bremen,Bundesliga,2027-01-10T14:30Z;13/01,L,SC Paderborn 07,Bundesliga,2027-01-13T19:30Z;16/01,V,Borussia Mönchengladbach,Bundesliga,2027-01-16T14:30Z
 Nottingham Forest FC|13/12,V,Sunderland AFC,Premier,2026-12-13T14:00Z;20/12,L,Everton FC,Premier,2026-12-20T14:00Z;27/12,V,Manchester United FC,Premier,2026-12-27T16:30Z;30/12,V,Newcastle United FC,Premier,2026-12-30T19:30Z;02/01,L,Fulham FC,Premier,2027-01-02T15:00Z
 Sport-Club Freiburg|10/12,L,Panathinaikos FC,Conference,2026-12-10T17:45Z;13/12,V,1. FSV Mainz 05,Bundesliga,2026-12-13T14:30Z;17/12,V,FK Kauno Žalgiris,Conference,2026-12-17T20:00Z;20/12,L,VfB Stuttgart,Bundesliga,2026-12-20T14:30Z;09/01,V,1. FC Köln,Bundesliga,2027-01-09T14:30Z
-RB Leipzig|08/12,V,Manchester United FC,Champions,2026-12-08T20:00Z;12/12,V,1. FC Köln,Bundesliga,2026-12-12T14:30Z;19/12,L,Borussia Dortmund,Bundesliga,2026-12-19T17:30Z;09/01,V,SC Paderborn 07,Bundesliga,2027-01-09T14:30Z;12/01,L,VfB Stuttgart,Bundesliga,2027-01-12T17:30Z
+RB Leipzig|12/12,V,1. FC Köln,Bundesliga,2026-12-12T14:30Z;19/12,L,Borussia Dortmund,Bundesliga,2026-12-19T17:30Z;09/01,V,SC Paderborn 07,Bundesliga,2027-01-09T14:30Z;12/01,L,VfB Stuttgart,Bundesliga,2027-01-12T17:30Z;16/01,V,TSG Hoffenheim,Bundesliga,2027-01-16T14:30Z
 SC Paderborn 07|12/12,L,SV 07 Elversberg,Bundesliga,2026-12-12T14:30Z;19/12,V,FC Augsburg,Bundesliga,2026-12-19T14:30Z;09/01,L,RB Leipzig,Bundesliga,2027-01-09T14:30Z;13/01,V,1. FC Union Berlin,Bundesliga,2027-01-13T19:30Z;16/01,L,1. FC Köln,Bundesliga,2027-01-16T14:30Z
 SV 07 Elversberg|12/12,V,SC Paderborn 07,Bundesliga,2026-12-12T14:30Z;19/12,L,Hamburger SV,Bundesliga,2026-12-19T14:30Z;09/01,V,TSG Hoffenheim,Bundesliga,2027-01-09T14:30Z;13/01,L,Eintracht Frankfurt,Bundesliga,2027-01-13T17:30Z;17/01,V,SV Werder Bremen,Bundesliga,2027-01-17T14:30Z
 Levante UD|12/12,L,D. Alavés,LaLiga,2026-12-12T13:00Z;20/12,V,Getafe CF,LaLiga,2026-12-20T17:30Z;02/01,L,Valencia CF,LaLiga,2027-01-02T15:15Z;10/01,V,Real Madrid,LaLiga,2027-01-10T00:00Z;17/01,L,RCD Espanyol de Barcelona,LaLiga,2027-01-17T00:00Z
@@ -1252,11 +1276,11 @@ Atlético de Madrid|09/12,V,PSV Eindhoven,Champions,2026-12-09T20:00Z;13/12,L,Va
 RC Celta|10/12,V,Olympique de Marseille,Europa League,2026-12-10T17:45Z;14/12,V,RCD Espanyol de Barcelona,LaLiga,2026-12-14T20:00Z;20/12,L,Atlético de Madrid,LaLiga,2026-12-20T15:15Z;03/01,L,Real Club Deportivo de La Coruña,LaLiga,2027-01-03T20:00Z;10/01,V,Sevilla FC,LaLiga,2027-01-10T00:00Z
 Real Club Deportivo de La Coruña|13/12,L,Athletic Club,LaLiga,2026-12-13T15:15Z;20/12,L,Real Madrid,LaLiga,2026-12-20T20:00Z;03/01,V,RC Celta,LaLiga,2027-01-03T20:00Z;10/01,L,Rayo Vallecano,LaLiga,2027-01-10T00:00Z;17/01,V,Real Betis,LaLiga,2027-01-17T00:00Z
 Málaga CF|12/12,L,FC Barcelona,LaLiga,2026-12-12T17:30Z;20/12,V,Rayo Vallecano,LaLiga,2026-12-20T13:00Z;03/01,L,Elche CF,LaLiga,2027-01-03T17:30Z;10/01,V,Valencia CF,LaLiga,2027-01-10T00:00Z;17/01,L,Real Madrid,LaLiga,2027-01-17T00:00Z
-Villarreal CF|08/12,L,Sabah FK,Champions,2026-12-08T17:45Z;12/12,L,Rayo Vallecano,LaLiga,2026-12-12T15:15Z;19/12,V,CA Osasuna,LaLiga,2026-12-19T17:30Z;03/01,L,Sevilla FC,LaLiga,2027-01-03T13:00Z;10/01,V,Athletic Club,LaLiga,2027-01-10T00:00Z
+Villarreal CF|12/12,L,Rayo Vallecano,LaLiga,2026-12-12T15:15Z;19/12,V,CA Osasuna,LaLiga,2026-12-19T17:30Z;03/01,L,Sevilla FC,LaLiga,2027-01-03T13:00Z;10/01,V,Athletic Club,LaLiga,2027-01-10T00:00Z;17/01,L,D. Alavés,LaLiga,2027-01-17T00:00Z
 Real Betis|09/12,L,Calcio Como,Champions,2026-12-09T17:45Z;12/12,L,Real Racing Club de Santander,LaLiga,2026-12-12T20:00Z;21/12,V,Athletic Club,LaLiga,2026-12-21T20:00Z;04/01,L,D. Alavés,LaLiga,2027-01-04T20:00Z;10/01,V,RCD Espanyol de Barcelona,LaLiga,2027-01-10T00:00Z
 Sunderland AFC|10/12,V,AC Milan,Europa League,2026-12-10T20:00Z;13/12,L,Nottingham Forest FC,Premier,2026-12-13T14:00Z;20/12,L,Crystal Palace FC,Premier,2026-12-20T14:00Z;26/12,V,Everton FC,Premier,2026-12-26T15:00Z;30/12,V,Manchester United FC,Premier,2026-12-30T19:30Z
 Leeds United FC|12/12,V,Liverpool FC,Premier,2026-12-12T15:00Z;19/12,L,Fulham FC,Premier,2026-12-19T15:00Z;26/12,V,Aston Villa FC,Premier,2026-12-26T12:30Z;29/12,V,Hull City AFC,Premier,2026-12-29T19:30Z;01/01,L,Everton FC,Premier,2027-01-01T20:00Z
-Aston Villa FC|08/12,L,Paris Saint-Germain,Champions,2026-12-08T20:00Z;13/12,V,Coventry City FC,Premier,2026-12-13T16:30Z;21/12,V,Chelsea FC,Premier,2026-12-21T20:00Z;26/12,L,Leeds United FC,Premier,2026-12-26T12:30Z;30/12,L,Liverpool FC,Premier,2026-12-30T20:15Z
+Aston Villa FC|13/12,V,Coventry City FC,Premier,2026-12-13T16:30Z;21/12,V,Chelsea FC,Premier,2026-12-21T20:00Z;26/12,L,Leeds United FC,Premier,2026-12-26T12:30Z;30/12,L,Liverpool FC,Premier,2026-12-30T20:15Z;02/01,V,AFC Bournemouth,Premier,2027-01-02T17:30Z
 Newcastle United FC|12/12,V,Ipswich Town FC,Premier,2026-12-12T15:00Z;19/12,V,Brentford FC,Premier,2026-12-19T12:30Z;26/12,L,Manchester City FC,Premier,2026-12-26T20:00Z;30/12,L,Nottingham Forest FC,Premier,2026-12-30T19:30Z;03/01,V,Chelsea FC,Premier,2027-01-03T14:00Z
 Crystal Palace FC|10/12,V,SSA Jagiellonia Białystok,Europa League,2026-12-10T17:45Z;13/12,L,Manchester United FC,Premier,2026-12-13T19:00Z;20/12,V,Sunderland AFC,Premier,2026-12-20T14:00Z;27/12,L,Arsenal FC,Premier,2026-12-27T19:00Z;30/12,L,AFC Bournemouth,Premier,2026-12-30T19:30Z
 Fulham FC|12/12,L,Brentford FC,Premier,2026-12-12T15:00Z;19/12,V,Leeds United FC,Premier,2026-12-19T15:00Z;26/12,L,Brighton & Hove Albion FC,Premier,2026-12-26T15:00Z;30/12,L,Arsenal FC,Premier,2026-12-30T19:30Z;02/01,V,Nottingham Forest FC,Premier,2027-01-02T15:00Z
@@ -1274,7 +1298,7 @@ Arsenal FC|09/12,L,Real Madrid,Champions,2026-12-09T20:00Z;13/12,L,AFC Bournemou
 Paris FC|12/12,V,Paris Saint-Germain,Ligue 1,2026-12-12T16:15Z;03/01,L,Le Havre AC,Ligue 1,2027-01-03T16:15Z;17/01,L,Toulouse FC,Ligue 1,2027-01-17T14:00Z;23/01,V,LOSC Lille,Ligue 1,2027-01-23T16:15Z;30/01,L,AJ Auxerre,Ligue 1,2027-01-30T19:45Z
 Tottenham Hotspur FC|14/12,V,Hull City AFC,Premier,2026-12-14T20:00Z;19/12,V,Liverpool FC,Premier,2026-12-19T17:30Z;26/12,L,AFC Bournemouth,Premier,2026-12-26T15:00Z;29/12,L,Brighton & Hove Albion FC,Premier,2026-12-29T19:30Z;03/01,V,Manchester City FC,Premier,2027-01-03T16:30Z
 D. Alavés|12/12,V,Levante UD,LaLiga,2026-12-12T13:00Z;20/12,L,Elche CF,LaLiga,2026-12-20T17:30Z;04/01,V,Real Betis,LaLiga,2027-01-04T20:00Z;10/01,L,Real Sociedad,LaLiga,2027-01-10T00:00Z;17/01,V,Villarreal CF,LaLiga,2027-01-17T00:00Z
-FC Barcelona|08/12,L,Manchester City FC,Champions,2026-12-08T20:00Z;12/12,V,Málaga CF,LaLiga,2026-12-12T17:30Z;19/12,L,Real Sociedad,LaLiga,2026-12-19T20:00Z;02/01,V,RCD Espanyol de Barcelona,LaLiga,2027-01-02T20:00Z;10/01,V,CA Osasuna,LaLiga,2027-01-10T00:00Z
+FC Barcelona|12/12,V,Málaga CF,LaLiga,2026-12-12T17:30Z;19/12,L,Real Sociedad,LaLiga,2026-12-19T20:00Z;02/01,V,RCD Espanyol de Barcelona,LaLiga,2027-01-02T20:00Z;10/01,V,CA Osasuna,LaLiga,2027-01-10T00:00Z;17/01,L,Elche CF,LaLiga,2027-01-17T00:00Z
 Real Madrid|09/12,V,Arsenal FC,Champions,2026-12-09T20:00Z;13/12,L,CA Osasuna,LaLiga,2026-12-13T20:00Z;20/12,V,Real Club Deportivo de La Coruña,LaLiga,2026-12-20T20:00Z;03/01,L,Getafe CF,LaLiga,2027-01-03T15:15Z;10/01,L,Levante UD,LaLiga,2027-01-10T00:00Z
 1. FSV Mainz 05|13/12,L,Sport-Club Freiburg,Bundesliga,2026-12-13T14:30Z;19/12,L,1. FC Köln,Bundesliga,2026-12-19T14:30Z;08/01,V,Borussia Dortmund,Bundesliga,2027-01-08T19:30Z;12/01,L,TSG Hoffenheim,Bundesliga,2027-01-12T19:30Z;15/01,V,VfB Stuttgart,Bundesliga,2027-01-15T19:30Z
 Olympique Lyonnais|10/12,L,Royal Union Saint-Gilloise,Europa League,2026-12-10T20:00Z;13/12,L,Olympique de Marseille,Ligue 1,2026-12-13T19:45Z;03/01,V,Le Mans FC,Ligue 1,2027-01-03T14:00Z;17/01,L,FC Lorient,Ligue 1,2027-01-17T19:45Z;21/01,V,SSA Jagiellonia Białystok,Europa League,2027-01-21T17:45Z
@@ -1285,18 +1309,18 @@ AFC Bournemouth FC Under 21|
 Angers SCO|12/12,L,RC Strasbourg Alsace,Ligue 1,2026-12-12T19:45Z;02/01,V,Toulouse FC,Ligue 1,2027-01-02T20:00Z;16/01,L,Paris Saint-Germain,Ligue 1,2027-01-16T16:15Z;23/01,V,Le Mans FC,Ligue 1,2027-01-23T19:45Z;30/01,L,Le Havre AC,Ligue 1,2027-01-30T19:45Z
 Everton FC|13/12,V,Brighton & Hove Albion FC,Premier,2026-12-13T14:00Z;20/12,V,Nottingham Forest FC,Premier,2026-12-20T14:00Z;26/12,L,Sunderland AFC,Premier,2026-12-26T15:00Z;29/12,L,Manchester City FC,Premier,2026-12-29T20:15Z;01/01,V,Leeds United FC,Premier,2027-01-01T20:00Z
 Toulouse FC|11/12,V,AJ Auxerre,Ligue 1,2026-12-11T19:45Z;02/01,L,Angers SCO,Ligue 1,2027-01-02T20:00Z;17/01,V,Paris FC,Ligue 1,2027-01-17T14:00Z;23/01,L,OGC Nice,Ligue 1,2027-01-23T19:45Z;30/01,L,RC Lens,Ligue 1,2027-01-30T19:45Z
-Manchester City FC|08/12,V,FC Barcelona,Champions,2026-12-08T20:00Z;12/12,L,Chelsea FC,Premier,2026-12-12T17:30Z;19/12,L,Hull City AFC,Premier,2026-12-19T15:00Z;26/12,V,Newcastle United FC,Premier,2026-12-26T20:00Z;29/12,V,Everton FC,Premier,2026-12-29T20:15Z
+Manchester City FC|12/12,L,Chelsea FC,Premier,2026-12-12T17:30Z;19/12,L,Hull City AFC,Premier,2026-12-19T15:00Z;26/12,V,Newcastle United FC,Premier,2026-12-26T20:00Z;29/12,V,Everton FC,Premier,2026-12-29T20:15Z;03/01,L,Tottenham Hotspur FC,Premier,2027-01-03T16:30Z
 OGC Nice|12/12,L,RC Lens,Ligue 1,2026-12-12T19:45Z;02/01,V,AS Monaco,Ligue 1,2027-01-02T20:00Z;16/01,L,Le Havre AC,Ligue 1,2027-01-16T19:45Z;23/01,V,Toulouse FC,Ligue 1,2027-01-23T19:45Z;30/01,V,Le Mans FC,Ligue 1,2027-01-30T19:45Z
-Paris Saint-Germain|08/12,V,Aston Villa FC,Champions,2026-12-08T20:00Z;12/12,L,Paris FC,Ligue 1,2026-12-12T16:15Z;03/01,V,RC Lens,Ligue 1,2027-01-03T19:45Z;16/01,V,Angers SCO,Ligue 1,2027-01-16T16:15Z;20/01,V,Calcio Como,Champions,2027-01-20T20:00Z
+Paris Saint-Germain|12/12,L,Paris FC,Ligue 1,2026-12-12T16:15Z;03/01,V,RC Lens,Ligue 1,2027-01-03T19:45Z;16/01,V,Angers SCO,Ligue 1,2027-01-16T16:15Z;20/01,V,Calcio Como,Champions,2027-01-20T20:00Z;23/01,L,AJ Auxerre,Ligue 1,2027-01-23T19:45Z
 LOSC Lille|09/12,V,VfB Stuttgart,Champions,2026-12-09T20:00Z;13/12,V,FC Lorient,Ligue 1,2026-12-13T14:00Z;03/01,L,RC Strasbourg Alsace,Ligue 1,2027-01-03T16:15Z;15/01,V,Olympique de Marseille,Ligue 1,2027-01-15T19:45Z;19/01,L,ŠK Slovan Bratislava,Champions,2027-01-19T20:00Z
 Stade Brestois 29|12/12,L,ESTAC Troyes,Ligue 1,2026-12-12T19:45Z;02/01,L,Olympique de Marseille,Ligue 1,2027-01-02T16:00Z;17/01,V,AS Monaco,Ligue 1,2027-01-17T16:15Z;23/01,V,RC Lens,Ligue 1,2027-01-23T19:45Z;29/01,L,RC Strasbourg Alsace,Ligue 1,2027-01-29T19:45Z
 ESTAC Troyes|12/12,V,Stade Brestois 29,Ligue 1,2026-12-12T19:45Z;02/01,L,Stade Rennais F.C.,Ligue 1,2027-01-02T20:00Z;16/01,V,AJ Auxerre,Ligue 1,2027-01-16T19:45Z;22/01,L,AS Monaco,Ligue 1,2027-01-22T19:45Z;31/01,V,Olympique de Marseille,Ligue 1,2027-01-31T16:15Z
 FC Barcelona Under 19|
 Le Mans FC|12/12,V,Le Havre AC,Ligue 1,2026-12-12T19:45Z;03/01,L,Olympique Lyonnais,Ligue 1,2027-01-03T14:00Z;16/01,V,RC Strasbourg Alsace,Ligue 1,2027-01-16T19:45Z;23/01,L,Angers SCO,Ligue 1,2027-01-23T19:45Z;30/01,L,OGC Nice,Ligue 1,2027-01-30T19:45Z
 Sunderland Under 21|
-Cádiz CF|12/12,L,CE Sabadell FC,Segunda División,2026-12-12T15:15Z;20/12,V,FC Andorra,Segunda División,2026-12-20T17:30Z;03/01,L,Albacete Balompié,Segunda División,2027-01-03T00:00Z;10/01,V,CD Castellón,Segunda División,2027-01-10T00:00Z;17/01,L,RCD Mallorca,Segunda División,2027-01-17T00:00Z
+Cádiz CF|12/12,L,CE Sabadell FC,Segunda División,2026-12-12T15:15Z;20/12,V,FC Andorra,Segunda División,2026-12-20T17:30Z;03/01,L,Albacete Balompié,Segunda División,2027-01-03T15:15Z;10/01,V,CD Castellón,Segunda División,2027-01-10T00:00Z;17/01,L,RCD Mallorca,Segunda División,2027-01-17T00:00Z
 SV Werder Bremen II|`;/*FX-END*/
-/*UPD-START*/const UPDATED="2026-12-07T23:16:35.244Z";/*UPD-END*/
+/*UPD-START*/const UPDATED="2026-12-09T15:32:32.555Z";/*UPD-END*/
 const PNAME={POR:'Portero',DEF:'Defensa',MED:'Medio',DEL:'Delantero'};
 const LGN={LL:'LaLiga',PL:'Premier',BL:'Bundesliga',L1:'Ligue 1'};
 const EDC={S:'Estándar',H:'Shiny',O:'Holo',F:'Shiny Four Suits',E:'Holo Eclipse',L:'Legendary'};
