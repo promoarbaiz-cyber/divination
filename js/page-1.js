@@ -1572,6 +1572,9 @@ const pct=x=>Math.round(x*100)+'%';
 const pctP=x=>x>0.995?'>99%':x<0.005&&x>0?'<1%':Math.round(x*100)+'%';
 function erf(x){const t=1/(1+.3275911*Math.abs(x));const y=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x);return x>=0?y:-y}
 const ncdf=(x,m,s)=>s<=0?(x>=m?1:0):.5*(1+erf((x-m)/(s*Math.SQRT2)));
+// Compañeros de equipo puntúan juntos (si al equipo le va mal, les va mal a todos): correlación entre sus puntajes y máximo de jugadores por club en las alineaciones automáticas.
+const TEAM_RHO=0.3,MAX_CLUB=2;
+function teamCov(items){let s=0;for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++){const a=items[i],b=items[j];if(a&&b&&a.c.club&&a.c.club===b.c.club)s+=2*TEAM_RHO*Math.sqrt(Math.max(0,a.r.v))*Math.sqrt(Math.max(0,b.r.v))}return s}
 function base(c){const w=[[P.w5,c.l5],[P.w15,c.l15],[P.w40,c.l40]].filter(a=>a[1]>0);const sw=w.reduce((s,a)=>s+a[0],0);return sw?w.reduce((s,a)=>s+a[0]*a[1],0)/sw:0}
 function sd(c){const v=c.sc.filter(x=>x>0);if(v.length<2)return P.sdDef;const m=v.reduce((a,b)=>a+b,0)/v.length;return Math.max(P.sdMin,Math.sqrt(v.reduce((a,b)=>a+(b-m)**2,0)/(v.length-1)))}
 // ---------- Salud: lesiones, regreso y minutos (datos de Sorare) ----------
@@ -1694,11 +1697,11 @@ function renderPicker(){
   document.querySelectorAll('#plist .prow').forEach(b=>b.onclick=()=>{st.k=b.dataset.k;const c=BYKEY[st.k];if(useH&&c){st.mode='Club';st.fx=Math.max(0,fxInSlots(c));const ms=$('#mode-'+i);if(ms)ms.value='Club'}else st.fx=0;closePicker();calc()});
 }
 function calc(){
-  let tot=0,vr=0,no100=1;const keys=state.slots.map(s=>s.k);
+  let tot=0,vr=0,no100=1;const keys=state.slots.map(s=>s.k);const TC=[];
   state.slots.forEach((s,i)=>{
     const c=BYKEY[s.k];
     if(!c){$('#pn-'+i).textContent='Elige un jugador';$('#ini-'+i).textContent='?';$('#pt-'+i).style.background='var(--ink-soft)';$('#pb-'+i).textContent=SLOTS[i].id;$('#ch-'+i).innerHTML='';$('#meta-'+i).textContent='';['pp','m','e','h'].forEach(f=>$(`#${f}-${i}`).textContent='–');$('#sp-'+i).innerHTML='';$('#w-'+i).textContent='';return}
-    const r=proj(c,s);tot+=r.e;vr+=r.v;no100*=1-r.p100;
+    const r=proj(c,s);tot+=r.e;vr+=r.v;no100*=1-r.p100;TC.push({c,r});
     $('#pt-'+i).style.background=clubBg(c);$('#ini-'+i).textContent=initials(c.name);$('#pb-'+i).textContent=POSN[c.pos];
     $('#pn-'+i).textContent=c.name;$('#sp-'+i).innerHTML=sparkHtml(c);
     $('#ch-'+i).innerHTML=`<span class="chip ${c.st==='Titular'?'good':['Lesionado','Sancionado'].includes(c.st)?'bad':c.st==='No juega'?'warn':''}">${esc(c.st)}</span>`+(s.mode==='Selección'?callChip(c):'')+`<span class="chip gold">${esc(r.edn)} · bonus +${Math.round((r.mult-1)*100)}%${s.cap?' (C)':''}</span>`+(s.mode==='Club'&&(c.odds!=null||c.sproj!=null)?`<span class="chip good">Sorare: ${c.odds!=null?c.odds+'% titular':''}${c.odds!=null&&c.sproj!=null?' · ':''}${c.sproj!=null?'proy. '+c.sproj:''}</span>`:'');
@@ -1706,7 +1709,7 @@ function calc(){
     $('#pp-'+i).textContent=pct(r.pp);$('#m-'+i).textContent=fmt(r.m);$('#e-'+i).textContent=fmt(r.e,1);$('#h-'+i).textContent=pct(r.p100);
     $('#w-'+i).textContent=keys.filter(k=>k===s.k).length>1?'Jugador repetido':r.x.note?r.x.note:r.x.h&&r.x.h.tag?r.x.h.tag:r.x.rot&&s.ju==='Auto'?'Riesgo de rotación: su equipo juega otro partido a 3 días o menos':(['Lesionado','Sancionado'].includes(c.st)&&s.ju==='Auto')?c.st+': no jugará':r.pp<.5?'Riesgo: puede no jugar':'';
   });
-  const sdv=Math.sqrt(vr),t=+$('#target').value||0;const pr=sdv?1-ncdf(t,tot,sdv):0;
+  vr+=teamCov(TC);const sdv=Math.sqrt(vr),t=+$('#target').value||0;const pr=sdv?1-ncdf(t,tot,sdv):0;
   $('#tot').textContent=fmt(tot);$('#rng').textContent=`${fmt(Math.max(0,tot-1.2816*sdv))}–${fmt(tot+1.2816*sdv)}`;
   $('#p100').textContent=pct(1-no100);
   const L=Math.PI*90;const arc=$('#arc');arc.setAttribute('stroke-dasharray',`${(pr*L).toFixed(1)} 400`);arc.setAttribute('stroke',pr>=.6?'#5fd39a':pr>=.4?'#f2b84b':'#ff7a8a');
@@ -1755,7 +1758,7 @@ function nivelTxt(c){return Math.round(qv(c)*100)}
 function relv(r){return r.e-REL_K*Math.sqrt(Math.max(0,r.v))}
 function optimize(mode,target,opts={}){
   const N=opts.n||10,NX=opts.nx||16;
-  const fxFor=opts.fxFor||(()=>0);const cand=pos=>CARDS.filter(c=>pos.includes(c.pos)&&c.st!=='Retirado').map(c=>{const fx=fxFor(c);if(fx<0)return null;const o={mode,fx,ed:'Auto',dif:'Auto',lv:'Auto',ju:'Auto'};return{c,fx,q:qv(c),r:proj(c,o),rc:proj(c,{...o,cap:true})}}).filter(x=>x&&x.r.e>=0).sort((a,b)=>(relv(b.r)+QW*b.q)-(relv(a.r)+QW*a.q));
+  const fxFor=opts.fxFor||(()=>0);const EXC=opts.excl||opts.exclude||new Set();const cand=pos=>CARDS.filter(c=>pos.includes(c.pos)&&c.st!=='Retirado'&&!EXC.has(c.key)).map(c=>{const fx=fxFor(c);if(fx<0)return null;const o={mode,fx,ed:'Auto',dif:'Auto',lv:'Auto',ju:'Auto'};const r=proj(c,o),rc=proj(c,{...o,cap:true});return{c,fx,q:qv(c),r,rc,sd:Math.sqrt(Math.max(0,r.v)),sdc:Math.sqrt(Math.max(0,rc.v)),cl:c.club}}).filter(x=>x&&x.r.e>=0).sort((a,b)=>(relv(b.r)+QW*b.q)-(relv(a.r)+QW*a.q));
   const pos0=(l,k)=>{const p=l.filter(x=>x.r.e>0);return (p.length>=k?p:l).slice(0,Math.max(k,p.length))};const G=pos0(cand(['POR']),1).slice(0,N),D=pos0(cand(['DEF']),1).slice(0,N),M=pos0(cand(['MED']),1).slice(0,N),F=pos0(cand(['DEL']),1).slice(0,N),X=pos0(cand(['DEF','MED','DEL']),4).slice(0,NX);
   if(opts.fill){const E=p=>{const c={key:'__vacio_'+p,name:'Sin carta en estos partidos',pos:p==='EXTRA'?'MED':p,club:'',st:'Sin datos',apps:0,l5:0,l15:0,l40:0,sc:[],ed:'Estándar',fxs:[],odds:null,sproj:null,empty:true};const z={e:0,v:0,m:0,pp:0,x:{}};return{c,fx:-1,q:0,r:z,rc:z,empty:true}};
     if(!G.length)G.push(E('POR'));if(!D.length)D.push(E('DEF'));if(!M.length)M.push(E('MED'));if(!F.length)F.push(E('DEL'));X.push(E('EXTRA'));
@@ -1764,20 +1767,43 @@ function optimize(mode,target,opts={}){
   let best=null,risky=null,tried=0;
   const score=(m,v)=>target>0?(v>0?1-ncdf(target,m,Math.sqrt(v)):(m>=target?1:0)):m/1000;
   const rel=(m,v)=>m-REL_K*Math.sqrt(Math.max(0,v));
-  for(const g of G)for(const d of D)for(const md of M)for(const f of F){
-    const base=[g,d,md,f];const bm=g.r.e+d.r.e+md.r.e+f.r.e,bv=g.r.v+d.r.v+md.r.v+f.r.v,bq=g.q+d.q+md.q+f.q;
+  const same=(a,b)=>!a.empty&&!b.empty&&a.cl&&a.cl===b.cl;const cv=(a,b)=>same(a,b)?2*TEAM_RHO*a.sd*b.sd:0;
+  const over=arr=>{const n={};for(const a of arr){if(a.empty||!a.cl)continue;n[a.cl]=(n[a.cl]||0)+1;if(n[a.cl]>MAX_CLUB)return true}return false};
+  for(const g of G)for(const d of D){if(over([g,d]))continue;for(const md of M){if(over([g,d,md]))continue;for(const f of F){
+    const base=[g,d,md,f];if(over(base))continue;const bm=g.r.e+d.r.e+md.r.e+f.r.e,bq=g.q+d.q+md.q+f.q;
+    const bv=g.r.v+d.r.v+md.r.v+f.r.v+cv(g,d)+cv(g,md)+cv(g,f)+cv(d,md)+cv(d,f)+cv(md,f);
     for(const x of X){ if(x.c.key===d.c.key||x.c.key===md.c.key||x.c.key===f.c.key)continue;
-      const all=[g,d,md,f,x];const m0=bm+x.r.e,v0=bv+x.r.v,q0=QW*(bq+x.q);
-      for(let ci=0;ci<5;ci++){const a=all[ci];const m=m0-a.r.e+a.rc.e,v=v0-a.r.v+a.rc.v;tried++;
+      const all=[g,d,md,f,x];if(over(all))continue;const m0=bm+x.r.e,v0=bv+x.r.v+cv(x,g)+cv(x,d)+cv(x,md)+cv(x,f),q0=QW*(bq+x.q);
+      for(let ci=0;ci<5;ci++){const a=all[ci];let ca=0;for(const b of all)if(b!==a)ca+=cv(a,b);const m=m0-a.r.e+a.rc.e,v=v0-a.r.v+a.rc.v+(a.sd>0?ca*(a.sdc/a.sd-1):0);tried++;
         const sc=score(m,v),rk=rel(m,v)+q0;
         if(!best||rk>best.rk+1e-9||(Math.abs(rk-best.rk)<=1e-9&&sc>best.sc))best={sc,rk,m,v,all,ci};
         if(!risky||sc>risky.sc+1e-12||(Math.abs(sc-risky.sc)<=1e-12&&m>risky.m))risky={sc,rk,m,v,all,ci};}
-    }}
+    }}}}
+  if(!best)return null;
   best.tried=tried;best.rel=rel(best.m,best.v);
   if(target>0&&risky&&risky.sc>best.sc+0.03){const ks=new Set(best.all.map(x=>x.c.key));risky.diff=risky.all.filter(x=>!ks.has(x.c.key)&&!x.empty).map(x=>x.c.name);best.risky=risky}
   return best;
 }
 function riskyTxt(b){if(!b.risky||!b.risky.diff.length)return '';return ` Nota: una alineación más arriesgada (con ${b.risky.diff.join(', ')}) llegaría a ${pctP(b.risky.sc)} de superar el objetivo frente a ${pctP(b.sc)}, pero depende de jugadores irregulares o que quizá no jueguen. Si aun así la prefieres, cámbialos a mano.`}
+// ---------- Varias tiradas el mismo día ----------
+let MULTI=null;
+function runMulti(){
+  const mode=$('#omode').value,t=+$('#target').value||0,k=+$('#multiN').value;const btn=$('#mbtn');btn.disabled=true;btn.textContent='Buscando…';
+  const useH=mode==='Club'&&HSEL.size>0;
+  setTimeout(()=>{const used=new Set(),out=[];
+    for(let i=0;i<k;i++){const b=optimize(mode,t,useH?{fxFor:fxInSlots,n:12,nx:18,excl:used}:{excl:used});
+      if(!b||b.all.some(x=>x.empty))break; out.push(b); b.all.forEach(x=>used.add(x.c.key));}
+    MULTI={list:out,mode};btn.disabled=false;btn.textContent='Armar tiradas del día';
+    if(!out.length){$('#multiSum').textContent='No hay suficientes jugadores disponibles para armar una tirada en ese modo.';$('#multi').innerHTML='';return}
+    const pAll=t?1-out.reduce((a,b)=>a*(1-b.sc),1):null;
+    $('#multiSum').textContent=(out.length<k?`Solo alcanzan las cartas para ${out.length} tirada${out.length>1?'s':''} sin repetir. `:'')+(useH?`Solo con los partidos de ${hselTxt()}. `:'')+(t?`Probabilidad de que al menos una supere ${t}: ${pctP(pAll)} (si los resultados fueran independientes). `:'')+`Ninguna carta se repite y cada tirada lleva máximo ${MAX_CLUB} jugadores del mismo club, para repartir el riesgo entre partidos distintos.`+(mode==='Club'?(()=>{const gs=new Set();out.forEach(b=>b.all.forEach(x=>{const g=x.c.fxs&&x.c.fxs[x.fx||0];if(g)gs.add([x.c.club,g.opp].sort().join('|')+(g.ts||''))}));return ` Usan ${gs.size} partidos distintos.`})():'');
+    const PN={POR:'POR',DEF:'DEF',MED:'MED',DEL:'DEL'};
+    $('#multi').innerHTML=out.map((b,i)=>`<div class="sgcard"><div class="sghead"><h3 style="margin:0;font-family:var(--display);font-weight:400;font-size:1.2rem;color:var(--gold-2)">Tirada ${i+1}</h3><span class="${t?(b.sc>=.7?'good':b.sc>=.45?'warn':'bad'):''}" style="font-family:var(--mono);font-size:1.3rem">${t?pctP(b.sc):''}</span></div>
+      <div class="sgsum"><span>Esperados <b>${fmt(b.m)}</b></span><span>En 8 de cada 10 escenarios, al menos <b>${fmt(Math.max(0,b.rel))}</b></span><span>Capitán: <b>${esc(b.all[b.ci].c.name)}</b></span></div>
+      <div style="display:grid;gap:6px">${b.all.map((x,j)=>`<div class="sgrow"><span style="font-family:var(--display);font-size:.8rem;letter-spacing:.08em;background:var(--ink);color:var(--gold-2);border-radius:6px;padding:3px 7px">${j===4?'EXTRA':(PN[x.c.pos]||esc(x.c.pos))}</span><span><b>${esc(x.c.name)}</b>${j===b.ci?' <span style="color:#8a5a00;font-weight:800">(C)</span>':''}<small style="display:block;color:var(--ink-soft);font-size:.72rem">${esc(x.c.club||'')}${(()=>{const g=mode==='Club'&&x.c.fxs?x.c.fxs[x.fx||0]:null;return g?' · '+esc((g.lv==='Local'?'vs ':'@ ')+g.opp)+(g.ts&&!/T00:00Z$/.test(g.ts)?' · '+esc(tsFmt(g.ts)):''):''})()}</small></span><span style="font-family:var(--mono)">${fmt((j===b.ci?x.rc:x.r).e,1)}</span></div>`).join('')}</div>
+      <div class="sgbtns"><button type="button" data-usemulti="${i}">Usar esta tirada</button></div></div>`).join('');
+  },20);
+}
 function applyBest(best,mode){
   best.all.forEach((it,i)=>{state.slots[i]={k:it.c.key,ed:'Auto',cap:i===best.ci,dif:'Auto',lv:'Auto',ju:'Auto',mode,fx:it.fx||0};['ed','ju','dif','lv','mode'].forEach(f=>$(`#${f}-${i}`).value=state.slots[i][f]);$('#cap-'+i).checked=i===best.ci});
   calc();
@@ -1832,7 +1858,7 @@ function renderSaved(){try{renderSavedTab()}catch(e){}try{renderMine()}catch(e){
 function sgEval(slots,target){
   const sl=remapSlots(JSON.parse(JSON.stringify(slots||[])));let tot=0,vr=0;const rows=[];
   sl.forEach((s,i)=>{const c=BYKEY[s.k];if(!c){rows.push({i,s,c:null});return}const r=proj(c,s);tot+=r.e;vr+=r.v;rows.push({i,s,c,r})});
-  const sdv=Math.sqrt(vr);const pr=target&&sdv?1-ncdf(target,tot,sdv):0;return{rows,tot,pr}}
+  vr+=teamCov(rows.filter(x=>x.c));const sdv=Math.sqrt(vr);const pr=target&&sdv?1-ncdf(target,tot,sdv):0;return{rows,tot,pr}}
 function sgToday(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function sgCard(x,idx,isCur){
   const t=+x.target||(+$('#target').value||0);const ev=sgEval(x.slots,t);const today=sgToday();
@@ -2016,6 +2042,7 @@ function runHours(){const t=+$('#target').value||0;$('#htgt').textContent=t;cons
     const weak=rows.filter(x=>!x.it.empty&&x.r.pp<.5);if(weak.length)notes.unshift('Atención: en estos horarios no tienes '+weak.map(x=>SLOTS[x.i].id==='EXTRA'?'un extra':'un '+POSN[x.it.c.pos].toLowerCase()).join(' ni ')+' con titularidad probable ('+weak.map(x=>`${x.it.c.name}: juega ${pct(x.r.pp)}`).join(', ')+'). Esa posición puede quedar en cero: junta otro horario donde tengas uno.');
     const cap=rows[best.ci];notes.push(`Capitán: ${cap.it.c.name}. Con el +${Math.round(P.cap*100)}% es quien más puntos seguros suma a la alineación.`);
     notes.push(`Alineación fiable: prioriza a quien más seguro juega y más regular puntúa; si dos jugadores esperan casi lo mismo, gana el de mejor nivel futbolístico (nivel sostenido, minutos, regularidad, titularidad y fuerza del equipo). En 8 de cada 10 escenarios suma al menos ${fmt(Math.max(0,best.rel))} puntos.`);
+    notes.push(`Máximo ${MAX_CLUB} jugadores del mismo club: los compañeros suben o bajan juntos (si al equipo le va mal, les va mal a todos), así que la probabilidad ya descuenta ese riesgo y la alineación se reparte entre partidos distintos.`);
     {const rt=riskyTxt(best);if(rt)notes.push(rt.trim().replace(/^Nota: u/,'U'))}
     const subs=['POR','DEF','MED','DEL'].map(p=>{const a=alt([p]);return a?`${POSN[p]}: ${a.c.name} (${fmt(a.r.e,1)})`:''}).filter(Boolean);
     $('#hres').innerHTML=`<div class="hsum"><div><div class="label">Prob. de superar ${t}</div><div class="v ${best.sc>=.6?'good':best.sc>=.4?'warn':'bad'}">${pctP(best.sc)}</div></div><div><div class="label">Puntos esperados</div><div class="v">${fmt(best.m)}</div></div><div><div class="label">Rango probable (80%)</div><div class="v">${fmt(lo)}–${fmt(hi)}</div></div><div><div class="label">Cartas disponibles</div><div class="v">${pool.length}</div></div></div>
@@ -2182,6 +2209,8 @@ buildSlots();buildParams();renderHead();
 $('#tmode').addEventListener('change',e=>{state.tmode=e.target.value;calc()});
 $('#target').addEventListener('input',calc);
 $('#obtn').addEventListener('click',runOptimizer);
+$('#mbtn').addEventListener('click',runMulti);
+$('#multi').addEventListener('click',e=>{const b=e.target.closest('[data-usemulti]');if(!b||!MULTI)return;const x=MULTI.list[+b.dataset.usemulti];if(!x)return;$('#omode').value=MULTI.mode;applyBest(x,MULTI.mode);try{document.getElementById('slots').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}toast('Tirada '+(+b.dataset.usemulti+1)+' aplicada');});
 $('#pbtn').addEventListener('click',runPlanner);
 $('#sbtn').addEventListener('click',saveCurrent);
 renderSaved();savedSync();

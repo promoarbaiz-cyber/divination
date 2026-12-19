@@ -303,6 +303,11 @@ html,body{min-height:100%;background-color:var(--night)}
     <div class="spread" id="slots"></div>
     <div class="savebar"><input type="text" id="sname" placeholder="Nombre de la tirada (p. ej. Fecha FIFA)" aria-label="Nombre de la tirada"><button type="button" id="sbtn">Guardar tirada</button><div id="saved" class="saved"></div></div>
   </section>
+  <section style="display:grid;gap:12px">
+    <div class="deck-head"><h2>Varias tiradas el mismo día</h2><p class="note">Arma la mejor tirada, aparta esas 5 cartas y arma la mejor con las que quedan, y así sucesivamente. Ninguna carta se repite entre tiradas. Usa el mismo modo (club o selección) y, si marcaste horarios en Plan, los mismos horarios.</p></div>
+    <div class="optbar"><label class="mini2" for="multiN">Tiradas<select id="multiN"><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option></select></label><button type="button" id="mbtn" class="primary">Armar tiradas del día</button><p class="note" id="multiSum">Elige cuántas tiradas quieres hacer.</p></div>
+    <div id="multi" style="display:grid;gap:12px"></div>
+  </section>
   </div>
   <div class="tabpane" id="pane-guardadas" role="tabpanel" aria-labelledby="tab-guardadas" hidden>
   <section style="display:grid;gap:12px">
@@ -379,7 +384,7 @@ html,body{min-height:100%;background-color:var(--night)}
   <details>
     <summary>Parámetros del modelo y cómo se calcula</summary>
     <div class="params" id="params"></div>
-    <p class="note" style="margin-top:10px">Base si juega = promedio ponderado de L5, L15 y L40 (si uno vale 0 se reparte su peso). El rival suma o resta hasta el efecto indicado según su puesto en la liga (o la dificultad elegida) y la localía suma o resta su efecto. Probabilidad de jugar = promedio entre la probabilidad por estado (Titular 92%, Regular 75%, Súper suplente 50%, Suplente 40%, No juega 8%, Lesionado 0%) y los partidos jugados de los últimos 10; en selecciones, 80% de eso si la lista es preliminar y 50% si no está confirmada. Si el equipo juega otro partido (por ejemplo de Champions) a 3 días o menos, la probabilidad de jugar baja según la penalización por rotación. Cuando Sorare publica su probabilidad de titularidad y su proyección del próximo partido de club (suele hacerlo días antes de cada jornada), se combinan con el modelo según los pesos de arriba. La probabilidad de superar el objetivo usa la variabilidad de los últimos 5 puntajes. Salud (datos de Sorare, cada día): con fecha estimada de regreso, el jugador cuenta 0 antes de esa fecha y en su primera semana de vuelta juega con 55% de la probabilidad normal y 88% del rendimiento; si Sorare lo tiene lesionado pero jugó 30 minutos o más después de la lesión, se trata como posible recuperación (85%); un golpe sin fecha cuenta como duda (30%); quien vuelve tras dos partidos sin jugar con menos de 60 minutos, quien no jugó sus dos últimos partidos y quien promedia menos de 45 minutos también ven reducida su probabilidad. Es una estimación estadística: no conoce alineaciones del día ni rotaciones. Bonificaciones (se suman): edición de tu carta, detectada de Sorare (Estándar 0%, Shiny +5%, Holo +10%, Shiny Four Suits +15%, Holo Eclipse +20%, Legendary +30%) y capitán +50%, uno por tirada. Fuentes: SorareGOAT y SquadScout. El bonus de colección (hasta +5%) se ajusta en el parámetro de colección.</p>
+    <p class="note" style="margin-top:10px">Base si juega = promedio ponderado de L5, L15 y L40 (si uno vale 0 se reparte su peso). El rival suma o resta hasta el efecto indicado según su puesto en la liga (o la dificultad elegida) y la localía suma o resta su efecto. Probabilidad de jugar = promedio entre la probabilidad por estado (Titular 92%, Regular 75%, Súper suplente 50%, Suplente 40%, No juega 8%, Lesionado 0%) y los partidos jugados de los últimos 10; en selecciones, 80% de eso si la lista es preliminar y 50% si no está confirmada. Si el equipo juega otro partido (por ejemplo de Champions) a 3 días o menos, la probabilidad de jugar baja según la penalización por rotación. Cuando Sorare publica su probabilidad de titularidad y su proyección del próximo partido de club (suele hacerlo días antes de cada jornada), se combinan con el modelo según los pesos de arriba. La probabilidad de superar el objetivo usa la variabilidad de los últimos 5 puntajes. Los jugadores del mismo club se tratan como correlacionados (si al equipo le va mal, les va mal a todos), y las alineaciones automáticas llevan máximo 2 jugadores por club. Salud (datos de Sorare, cada día): con fecha estimada de regreso, el jugador cuenta 0 antes de esa fecha y en su primera semana de vuelta juega con 55% de la probabilidad normal y 88% del rendimiento; si Sorare lo tiene lesionado pero jugó 30 minutos o más después de la lesión, se trata como posible recuperación (85%); un golpe sin fecha cuenta como duda (30%); quien vuelve tras dos partidos sin jugar con menos de 60 minutos, quien no jugó sus dos últimos partidos y quien promedia menos de 45 minutos también ven reducida su probabilidad. Es una estimación estadística: no conoce alineaciones del día ni rotaciones. Bonificaciones (se suman): edición de tu carta, detectada de Sorare (Estándar 0%, Shiny +5%, Holo +10%, Shiny Four Suits +15%, Holo Eclipse +20%, Legendary +30%) y capitán +50%, uno por tirada. Fuentes: SorareGOAT y SquadScout. El bonus de colección (hasta +5%) se ajusta en el parámetro de colección.</p>
   </details>
   </div>
 </div>
@@ -400,7 +405,7 @@ html,body{min-height:100%;background-color:var(--night)}
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
-<script src="js/page-1.js?v=da27682f18"></script>
+<script src="js/page-1.js?v=f6369f9077"></script>
 <script src="js/page-2.js?v=4d40d0a42c"></script>
 
 <script src="js/loader.js?v=f673e4c02c"></script><script src="js/sw-register.js"></script><script src="app-extra.js"></script></body></html>
