@@ -1669,9 +1669,10 @@ function buildSlots(){
     </div>
     <div class="warnmsg" id="w-${i}"></div>`;
     host.appendChild(el);
+    // Los manejadores leen state.slots[i] en cada cambio: la tirada se reemplaza al armarla o cambiar jugador.
     const st=state.slots[i];
-    ['ed','ju','dif','lv','mode'].forEach(f=>{const x=$(`#${f}-${i}`);x.value=st[f];x.addEventListener('change',e=>{st[f]=e.target.value;if(f==='mode')st.fx=0;calc()})});
-    $('#cap-'+i).checked=st.cap;$('#cap-'+i).addEventListener('change',e=>{st.cap=e.target.checked;let prev='';if(st.cap)state.slots.forEach((o,j)=>{if(j!==i){if(o.cap&&BYKEY[o.k])prev=BYKEY[o.k].name;o.cap=false;$('#cap-'+j).checked=false}});calc();const me=BYKEY[st.k]?BYKEY[st.k].name:'este jugador';toast(st.cap?(prev?`Capitán: ${me}. ${prev} deja de serlo (solo hay un capitán por tirada).`:`Capitán: ${me} (+50%).`):'Tirada sin capitán: pierdes el +50%.')});
+    ['ed','ju','dif','lv','mode'].forEach(f=>{const x=$(`#${f}-${i}`);x.value=st[f];x.addEventListener('change',e=>{const st=state.slots[i];st[f]=e.target.value;if(f==='mode')st.fx=0;calc()})});
+    $('#cap-'+i).checked=st.cap;$('#cap-'+i).addEventListener('change',e=>{const st=state.slots[i];st.cap=e.target.checked;let prev='';if(st.cap)state.slots.forEach((o,j)=>{if(j!==i){if(o.cap&&BYKEY[o.k])prev=BYKEY[o.k].name;o.cap=false;$('#cap-'+j).checked=false}});calc();const me=BYKEY[st.k]?BYKEY[st.k].name:'este jugador';toast(st.cap?(prev?`Capitán: ${me}. ${prev} deja de serlo (solo hay un capitán por tirada).`:`Capitán: ${me} (+50%).`):'Tirada sin capitán: pierdes el +50%.')});
     $('#pt-'+i).addEventListener('click',()=>openPicker(i));
     $('#pn-'+i).addEventListener('click',()=>{const k=state.slots[i].k;if(BYKEY[k])openFicha(k)});
   });
