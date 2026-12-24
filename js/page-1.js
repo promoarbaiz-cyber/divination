@@ -1435,10 +1435,10 @@ Regular|10|45|45|45|43 36 46 43 57|Le Havre AC|S|||2026-12-12||||14 7 69 90 45|
 Titular|10|44|55|50|42 70 27 19 62|Liverpool FC|S|||2026-12-19||||90 90 5 90 27|
 Titular|9|47|39|39|50 52 56 49 28|RC Strasbourg Alsace|S|||2026-12-12||||90 90 90 90 90|
 Suplente|6|38|36|36|0 36 0 41 36|Angers SCO|S|||2026-12-12||||0 8 - 58 7|
-Titular|10|48|56|50|79 31 20 43 65|Angers SCO|S|||2026-12-12||||90 90 90 90 90|
-Regular|10|48|51|54|47 49 44 37 62|OGC Nice|S|||2026-12-12||||90 79 29 23 19|
-No juega|4|0|41|46|0 0 0 0 0|Olympique de Marseille|S|||2026-12-13||||0 0 0 - -|
-Suplente|7|36|37|37|0 0 35 37 0|ESTAC Troyes|S|||2026-12-12||||0 0 12 3 0|
+?
+?
+?
+?
 Lesionado|0|0|45|44|0 0 0 0 0|OGC Nice|S|||2026-12-12|ACL Knee Injury|2026-08-10|2027-02-13|- - - - -|No juega
 No juega|1|55|49|57|0 55 0 0 0|Olympique Lyonnais|S|||2026-12-13||||0 90 0 0 0|
 Titular|4|61|52|41|45 60 82 54 0|Stade Brestois 29|S|||2026-12-12||||74 90 90 63 0|
@@ -1583,8 +1583,6 @@ AS Monaco|02/01,L,OGC Nice,Ligue 1,2027-01-02T20:00Z;17/01,L,Stade Brestois 29,L
 Le Havre AC|03/01,V,Paris FC,Ligue 1,2027-01-03T16:15Z;16/01,V,OGC Nice,Ligue 1,2027-01-16T19:45Z;24/01,L,Stade Rennais F.C.,Ligue 1,2027-01-24T14:00Z;30/01,V,Angers SCO,Ligue 1,2027-01-30T19:45Z;06/02,L,Toulouse FC,Ligue 1,2027-02-06T00:00Z
 AJ Auxerre|02/01,V,FC Lorient,Ligue 1,2027-01-02T20:00Z;16/01,L,ESTAC Troyes,Ligue 1,2027-01-16T19:45Z;23/01,V,Paris Saint-Germain,Ligue 1,2027-01-23T19:45Z;30/01,V,Paris FC,Ligue 1,2027-01-30T19:45Z;06/02,L,AS Monaco,Ligue 1,2027-02-06T00:00Z
 Ipswich Town FC|26/12,L,Brentford FC,Premier,2026-12-26T15:00Z;30/12,L,Chelsea FC,Premier,2026-12-30T20:15Z;02/01,V,Arsenal FC,Premier,2027-01-02T15:00Z;06/01,L,Coventry City FC,Premier,2027-01-06T19:30Z;17/01,V,AFC Bournemouth,Premier,2027-01-17T14:00Z
-Getafe CF|03/01,V,Real Madrid,LaLiga,2027-01-03T15:15Z;08/01,V,Elche CF,LaLiga,2027-01-08T20:00Z;17/01,L,Athletic Club,LaLiga,2027-01-17T00:00Z;24/01,L,CA Osasuna,LaLiga,2027-01-24T00:00Z;31/01,V,RC Celta,LaLiga,2027-01-31T00:00Z
-RC Lens|03/01,L,Paris Saint-Germain,Ligue 1,2027-01-03T19:45Z;16/01,V,Stade Rennais F.C.,Ligue 1,2027-01-16T19:45Z;20/01,L,Manchester City FC,Champions,2027-01-20T20:00Z;23/01,L,Stade Brestois 29,Ligue 1,2027-01-23T19:45Z;27/01,V,Liverpool FC,Champions,2027-01-27T20:00Z
 Hull City AFC|26/12,L,Liverpool FC,Premier,2026-12-26T17:30Z;29/12,L,Leeds United FC,Premier,2026-12-29T19:30Z;02/01,V,Sunderland AFC,Premier,2027-01-02T15:00Z;05/01,V,Nottingham Forest FC,Premier,2027-01-05T19:30Z;16/01,L,Arsenal FC,Premier,2027-01-16T15:00Z
 Arsenal FC|27/12,V,Crystal Palace FC,Premier,2026-12-27T19:00Z;30/12,V,Fulham FC,Premier,2026-12-30T19:30Z;02/01,L,Ipswich Town FC,Premier,2027-01-02T15:00Z;05/01,L,Brentford FC,Premier,2027-01-05T19:30Z;16/01,V,Hull City AFC,Premier,2027-01-16T15:00Z
 Paris FC|03/01,L,Le Havre AC,Ligue 1,2027-01-03T16:15Z;17/01,L,Toulouse FC,Ligue 1,2027-01-17T14:00Z;23/01,V,LOSC Lille,Ligue 1,2027-01-23T16:15Z;30/01,L,AJ Auxerre,Ligue 1,2027-01-30T19:45Z;06/02,V,RC Strasbourg Alsace,Ligue 1,2027-02-06T00:00Z
@@ -1613,7 +1611,7 @@ Sunderland Under 21|
 Cádiz CF|03/01,L,Albacete Balompié,Segunda División,2027-01-03T15:15Z;10/01,V,CD Castellón,Segunda División,2027-01-10T00:00Z;17/01,L,RCD Mallorca,Segunda División,2027-01-17T00:00Z;24/01,L,CD Eldense,Segunda División,2027-01-24T00:00Z;31/01,V,Real Oviedo,Segunda División,2027-01-31T00:00Z
 Walsall FC|
 SV Werder Bremen II|`;/*FX-END*/
-/*UPD-START*/const UPDATED="2026-12-23T18:25:34.954Z";/*UPD-END*/
+/*UPD-START*/const UPDATED="2026-12-24T00:00:55.553Z";/*UPD-END*/
 const PNAME={POR:'Portero',DEF:'Defensa',MED:'Medio',DEL:'Delantero'};
 const LGN={LL:'LaLiga',PL:'Premier',BL:'Bundesliga',L1:'Ligue 1'};
 const EDC={S:'Estándar',H:'Shiny',O:'Holo',F:'Shiny Four Suits',E:'Holo Eclipse',L:'Legendary'};
