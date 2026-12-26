@@ -5,7 +5,7 @@ const STATIC=[["Abdelhamid Aït Boudlal","DEF","Stade Rennais F.C.","L1","Marrue
 /*RANK-START*/const RANKS={"LaLiga":["FC Barcelona","Real Madrid","Atlético de Madrid","Real Betis","Real Sociedad","Sevilla FC","Athletic Club","Villarreal CF","Real Club Deportivo de La Coruña","Real Racing Club de Santander","RC Celta","D. Alavés","RCD Espanyol de Barcelona","Rayo Vallecano","Getafe CF","CA Osasuna","Levante UD","Elche CF","Valencia CF","Málaga CF"],"Premier League":["Arsenal FC","Brighton & Hove Albion FC","Manchester City FC","Liverpool FC","Chelsea FC","Everton FC","AFC Bournemouth","Brentford FC","Leeds United FC","Aston Villa FC","Tottenham Hotspur FC","Newcastle United FC","Hull City AFC","Ipswich Town FC","Fulham FC","Nottingham Forest FC","Coventry City FC","Manchester United FC","Sunderland AFC","Crystal Palace FC"],"Bundesliga":["FC Bayern München","Borussia Dortmund","Sport-Club Freiburg","RB Leipzig","Bayer 04 Leverkusen","SV Werder Bremen","SV 07 Elversberg","VfB Stuttgart","TSG Hoffenheim","Eintracht Frankfurt","Hamburger SV","1. FSV Mainz 05","SC Paderborn 07","FC Augsburg","1. FC Köln","1. FC Union Berlin","FC Schalke 04","Borussia Mönchengladbach"],"Ligue 1":["Paris Saint-Germain","LOSC Lille","Paris FC","Olympique de Marseille","Olympique Lyonnais","OGC Nice","AS Monaco","Stade Rennais F.C.","Stade Brestois 29","FC Lorient","RC Lens","Toulouse FC","RC Strasbourg Alsace","AJ Auxerre","Le Mans FC","Angers SCO","ESTAC Troyes","Le Havre AC"]};/*RANK-END*/
 /*DYN-START*/const DYN=`Suplente|5|40|60|53|0 0 0 73 7|Stade Rennais F.C.|S|||2026-12-13||||- 0 0 90 82|
 Suplente|4|26|30|35|31 0 0 24 23|Borussia Mönchengladbach|S|||2026-12-20||||1 0 0 15 16|
-Titular|10|43|44|45|25 50 13 60 70|Brentford FC|S|||2026-12-19||||90 90 90 88 90|
+Titular|10|43|44|45|25 50 13 60 70|Brentford FC|S||49|2026-12-19||||90 90 90 88 90|
 Lesionado|2|0|32|48|0 0 0 0 0|FC Bayern München|S|||2026-12-18|Thigh Injury|2026-11-27|2027-02-07|- - - - -|No juega
 Titular|6|56|49|49|68 70 0 48 36|Bayer 04 Leverkusen|S|||2026-12-19||||71 66 0 90 29|
 No juega|3|0|33|33|0 0 0 0 0|Hamburger SV|H|||2026-12-19||||0 0 0 0 -|
@@ -31,7 +31,7 @@ No juega|5|34|36|43|0 0 34 0 0|1. FC Köln|S|||2026-12-19||||- 0 6 0 0|
 Súper suplente|9|47|43|42|36 54 61 0 35|FC Augsburg|S|||2026-12-19||||12 75 2 0 1|
 Lesionado|0|0|38|54|0 0 0 0 0|SV Werder Bremen|O|||2026-12-18|Groin Injury|2026-09-12|2027-01-11|- - - - -|No juega
 Titular|10|55|45|40|60 39 68 55 52|1. FC Köln|S|||2026-12-19||||90 90 84 73 85|
-Lesionado|2|0|58|58|0 0 0 0 0|Brighton & Hove Albion FC|S||58|2026-12-20|Hip Injury|2026-11-28|2026-12-27|- - - - -|No juega
+Lesionado|2|0|58|58|0 0 0 0 0|Brighton & Hove Albion FC|S||58|2026-12-20|Hip Injury|2026-11-28|2027-01-03|- - - - -|No juega
 No juega|2|0|36|49|0 0 0 0 0|Nottingham Forest FC|S||46|2026-12-20||||0 0 0 0 -|
 Titular|8|75|67|59|66 0 93 80 61|Olympique de Marseille|S|||2026-12-13||||90 - 90 90 90|
 Lesionado|0|0|0|45|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-20|Calf Injury|2026-07-14|2027-01-11|- - - - -|No juega
@@ -65,20 +65,20 @@ Lesionado|8|42|53|47|0 0 39 45 43|Villarreal CF|S|||2026-12-19|Hamstring|2026-12
 No juega|0|0|0|0|0 0 0 0 0|Real Betis|H|||2026-12-21||||0 0 0 0 0|
 Lesionado|7|39|48|45|0 0 0 40 38|RC Celta|S|||2026-12-20|Hamstring|2026-12-07|2027-01-18|- - - 17 19|Suplente
 Sancionado|10|38|44|45|20 39 32 62 39|Athletic Club|S|||2026-12-21||||44 77 90 90 90|Titular
-Lesionado|5|0|54|56|0 0 0 0 0|Sunderland AFC|S|||2026-12-20|Muscle Injury|2026-11-30|2026-12-27|- - - - -|No juega
+Lesionado|5|0|54|56|0 0 0 0 0|Sunderland AFC|S|||2026-12-20|Knee Injury|2026-11-30|2026-12-31|- - - - -|No juega
 Titular|10|40|52|55|50 37 43 24 44|Leeds United FC|H||56|2026-12-19||||62 90 76 45 90|
 Lesionado|0|0|0|46|0 0 0 0 0|Brighton & Hove Albion FC|H||37|2026-12-20|Hamstring|2026-05-10|2027-01-03|- - - - -|No juega
 No juega|0|0|0|47|0 0 0 0 0|Aston Villa FC|S||38|2026-12-21||||0 - - - -|
 Titular|9|55|46|47|82 37 0 38 66|Brighton & Hove Albion FC|S||47|2026-12-20||||90 90 - 90 90|
 No juega|0|0|0|65|0 0 0 0 0|Nottingham Forest FC|S||50|2026-12-20||||0 - - 0 -|
-Suplente|4|40|45|51|44 36 0 0 0|Newcastle United FC|S|||2026-12-19||||31 2 0 0 0|
-No juega|0|0|27|45|0 0 0 0 0|Crystal Palace FC|S||42|2026-12-20||||- - - 0 0|
+Suplente|4|40|45|51|44 36 0 0 0|Newcastle United FC|S||51|2026-12-19||||31 2 0 0 0|
+Lesionado|0|0|27|45|0 0 0 0 0|Crystal Palace FC|S||42|2026-12-20|Muscle Injury|2026-12-16|2026-12-28|- - - 0 0|No juega
 Titular|9|55|51|55|41 0 42 93 44|Fulham FC|S||50|2026-12-19||||90 - 90 90 90|
-Titular|9|46|49|50|48 73 26 43 38|Brentford FC|S|||2026-12-19||||90 90 67 79 87|
-Suplente|10|39|43|47|40 45 39 39 34|Brentford FC|S|||2026-12-19||||9 45 10 11 20|
+Titular|9|46|49|50|48 73 26 43 38|Brentford FC|S||51|2026-12-19||||90 90 67 79 87|
+Suplente|10|39|43|47|40 45 39 39 34|Brentford FC|S||48|2026-12-19||||9 45 10 11 20|
 No juega|2|0|55|51|0 0 0 0 0|Chelsea FC|S||56|2026-12-21||||0 0 - - -|
-Lesionado|7|41|48|49|0 0 33 39 51|Leeds United FC|S||50|2026-12-19|Groin Injury|2026-12-06|2026-12-30|- - 45 70 70|Regular
-Suplente|5|34|43|41|0 37 0 0 31|AFC Bournemouth|S|||2026-12-19||||0 8 - - 11|
+Regular|7|41|48|49|0 0 33 39 51|Leeds United FC|S||50|2026-12-19||||- - 45 70 70|
+Suplente|5|34|43|41|0 37 0 0 31|AFC Bournemouth|S||44|2026-12-19||||0 8 - - 11|
 Titular|10|43|40|44|36 29 29 86 34|Manchester United FC|H||46|2026-12-20||||90 87 37 90 15|
 Titular|10|45|41|47|53 4 37 70 60|Coventry City FC|H|||2026-12-19||||90 90 90 90 90|
 Súper suplente|2|36|38|45|33 39 0 0 0|Sunderland AFC|S|||2026-12-20||||77 13 - - -|
@@ -91,9 +91,9 @@ Regular|8|49|52|49|42 43 47 0 63|Brighton & Hove Albion FC|S||51|2026-12-20||||3
 Titular|10|43|49|52|38 68 44 42 23|Fulham FC|S||48|2026-12-19||||82 90 90 90 90|
 ?
 Titular|8|50|50|51|61 34 57 39 60|Nottingham Forest FC|S||48|2026-12-20||||78 90 90 90 84|
-Lesionado|4|0|34|39|0 0 0 0 0|Brentford FC|F|||2026-12-19|Hamstring|2026-11-17|2027-01-03|- - - - -|No juega
+Lesionado|4|0|34|39|0 0 0 0 0|Brentford FC|F||44|2026-12-19|Hamstring|2026-11-17|2027-01-03|- - - - -|No juega
 Regular|10|50|44|46|41 73 66 39 33|Brighton & Hove Albion FC|H||46|2026-12-20||||80 57 73 15 11|
-Titular|9|37|61|54|40 42 37 43 26|AFC Bournemouth|S|||2026-12-19||||65 72 16 90 79|
+Titular|9|37|61|54|40 42 37 43 26|AFC Bournemouth|S||56|2026-12-19||||65 72 16 90 79|
 Titular|10|36|43|47|15 35 26 33 72|Ipswich Town FC|S||44|2026-12-20||||80 73 64 90 90|
 Regular|10|49|49|49|37 40 35 80 51|Brighton & Hove Albion FC|S||49|2026-12-20||||16 90 17 90 90|
 No juega|0|0|0|0|0 0 0 0 0|AJ Auxerre|S|||2026-12-11||||- - - - -|
@@ -101,21 +101,21 @@ No juega|1|31|45|43|31 0 0 0 0|Ipswich Town FC|H||42|2026-12-20||||10 - - - -|
 Suplente|5|36|40|44|0 27 42 27 46|Brighton & Hove Albion FC|S||45|2026-12-20||||0 90 9 27 22|
 No juega|5|62|36|42|0 0 0 62 0|Leeds United FC|S||44|2026-12-19||||0 0 0 90 0|
 Regular|9|38|37|38|48 24 34 34 54|CA Osasuna|H|||2026-12-19||||19 90 45 19 14|
-Sancionado|10|59|56|54|17 87 62 47 83|Brentford FC|S|||2026-12-19||||31 90 90 90 90|Regular
+Sancionado|10|59|56|54|17 87 62 47 83|Brentford FC|S||57|2026-12-19||||31 90 90 90 90|Regular
 No juega|2|39|35|36|39 0 0 0 0|Sunderland AFC|H|||2026-12-20||||13 0 - 0 0|
 No juega|1|0|48|41|0 0 0 0 0|FC Schalke 04|S|||2026-12-20||||0 0 0 0 0|
-Titular|9|55|55|48|41 0 56 44 81|Brentford FC|H|||2026-12-19||||90 - 90 90 90|
-Lesionado|6|38|44|49|0 56 0 24 34|Crystal Palace FC|S||46|2026-12-20|Illness|2026-12-20||- 90 0 90 90|Regular
+Titular|9|55|55|48|41 0 56 44 81|Brentford FC|H||53|2026-12-19||||90 - 90 90 90|
+Regular|6|38|44|49|0 56 0 24 34|Crystal Palace FC|S||46|2026-12-20||||- 90 0 90 90|
 No juega|6|24|35|39|0 0 0 0 24|Getafe CF|S|||2026-12-20||||- - - - 90|
 Titular|9|69|49|49|98 81 0 63 36|RC Lens|S|||2026-12-12||||90 90 - 90 90|
-No juega|0|0|0|37|0 0 0 0 0|AFC Bournemouth|S|||2026-12-19||||- - - - -|
+No juega|0|0|0|37|0 0 0 0 0|AFC Bournemouth|S||33|2026-12-19||||- - - - -|
 No juega|0|0|0|40|0 0 0 0 0|Fulham FC|S||32|2026-12-19||||0 0 - - -|
 Titular|10|46|49|42|41 36 49 46 56|Nottingham Forest FC|S||44|2026-12-20||||90 90 90 90 90|
-No juega|2|35|36|47|35 0 0 0 0|Leeds United FC|S||47|2026-12-19||||1 0 - 0 -|
+Lesionado|2|35|36|47|35 0 0 0 0|Leeds United FC|S||47|2026-12-19|Groin Injury|2026-12-20|2026-12-27|1 0 - 0 -|No juega
 Lesionado|9|50|43|44|0 34 86 40 41|Aston Villa FC|S||44|2026-12-21|Hamstring|2026-12-14|2027-01-17|- 7 79 30 16|Suplente
 Suplente|5|38|37|48|31 40 42 0 0|Nottingham Forest FC|S||45|2026-12-20||||13 20 11 0 0|
 Lesionado|8|37|39|40|0 40 29 39 40|Sunderland AFC|S|||2026-12-20|Leg Injury|2026-12-17|2026-12-27|- 90 24 90 90|Regular
-Lesionado|6|65|49|49|0 0 0 0 65|Nottingham Forest FC|S||47|2026-12-20|Hamstring|2026-12-02|2027-01-03|- - - - 89|No juega
+No juega|6|65|49|49|0 0 0 0 65|Nottingham Forest FC|S||47|2026-12-20||||- - - - 89|
 Regular|9|46|53|52|0 29 67 34 53|Arsenal FC|S||52|2026-12-20||||0 8 90 29 85|
 No juega|0|0|0|40|0 0 0 0 0|Hull City AFC|H||31|2026-12-19||||- - - - -|
 No juega|1|0|40|41|0 0 0 0 0|Coventry City FC|S|||2026-12-19||||- - 0 - -|
@@ -184,11 +184,11 @@ Titular|10|46|53|53|50 28 35 40 76|SV Werder Bremen|S|||2026-12-18||||90 90 90 9
 Lesionado|0|0|0|37|0 0 0 0 0|SV Werder Bremen|S|||2026-12-18|ACL Knee Injury|2026-03-26|2027-01-11|- - - - -|No juega
 Súper suplente|4|48|47|49|45 76 36 35 0|1. FC Köln|S|||2026-12-19||||59 27 23 17 0|
 Lesionado|4|49|46|41|0 0 65 33 0|Olympique Lyonnais|H|||2026-12-13|Thigh Injury|2026-12-09||- - 45 17 0|Suplente
-No juega|3|32|63|61|32 0 0 0 0|Brentford FC|S|||2026-12-19||||57 0 0 0 0|
+No juega|3|32|63|61|32 0 0 0 0|Brentford FC|S||63|2026-12-19||||57 0 0 0 0|
 Titular|9|55|57|50|62 66 53 45 47|Bayer 04 Leverkusen|S|||2026-12-19||||90 84 74 90 88|
 Suplente|4|35|36|40|35 0 30 40 0|Eintracht Frankfurt|H|||2026-12-19||||16 0 16 12 0|
 No juega|1|40|44|42|0 40 0 0 0|Olympique de Marseille|S|||2026-12-13||||0 23 0 0 0|
-Titular|8|53|62|58|70 81 32 3 77|AFC Bournemouth|H|||2026-12-19||||90 90 27 90 90|
+Titular|8|53|62|58|70 81 32 3 77|AFC Bournemouth|H||59|2026-12-19||||90 90 27 90 90|
 Titular|7|42|40|46|37 39 47 24 66|FC Schalke 04|S|||2026-12-20||||70 76 81 90 90|
 No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S|||2026-12-19||||- - - - -|
 Titular|9|28|31|38|27 19 46 22 24|1. FSV Mainz 05|S|||2026-12-19||||26 72 89 78 22|
@@ -207,29 +207,29 @@ Suplente|8|38|44|50|37 35 37 39 45|Coventry City FC|S|||2026-12-19||||9 17 45 77
 No juega|3|0|38|39|0 0 0 0 0|RC Strasbourg Alsace|S|||2026-12-12||||- - - - -|
 Súper suplente|8|32|42|45|44 14 41 31 0|Real Club Deportivo de La Coruña|S|||2026-12-20||||76 18 14 19 0|
 No juega|1|36|36|36|0 36 0 0 0|RC Strasbourg Alsace|S|||2026-12-12||||0 6 0 - -|
-Regular|9|44|43|46|48 36 84 34 21|AFC Bournemouth|H|||2026-12-19||||25 26 63 27 62|
+Regular|9|44|43|46|48 36 84 34 21|AFC Bournemouth|H||47|2026-12-19||||25 26 63 27 62|
 Titular|10|33|39|39|28 33 32 39 31|Real Racing Club de Santander|S|||2026-12-19||||15 90 59 61 90|
 Lesionado|5|0|38|41|0 0 0 0 0|Coventry City FC|O|||2026-12-19|Ankle Injury|2026-11-22|2027-02-28|- - - - -|No juega
 Regular|7|53|51|48|78 43 66 35 45|Sevilla FC|S|||2026-12-19||||17 72 90 29 31|
 Titular|6|50|46|42|47 54 60 36 51|Real Club Deportivo de La Coruña|H|||2026-12-20||||20 67 76 70 90|
 Regular|7|28|45|43|0 0 38 27 20|Real Sociedad|S|||2026-12-19||||0 - 90 90 31|
-Lesionado|5|77|39|39|0 0 0 0 77|Brentford FC|S|||2026-12-19|Hamstring|2026-11-29|2027-01-03|- - - - 53|No juega
+Lesionado|5|77|39|39|0 0 0 0 77|Brentford FC|S||42|2026-12-19|Hamstring|2026-11-29|2027-01-03|- - - - 53|No juega
 Titular|9|44|45|46|69 36 33 44 39|Angers SCO|S|||2026-12-12||||90 90 90 90 90|
 Suplente|2|27|34|50|0 15 39 0 0|CA Osasuna|H|||2026-12-19||||- 32 17 0 0|
 Titular|9|63|59|55|53 61 64 51 86|Leeds United FC|S||57|2026-12-19||||90 90 90 90 90|
 Suplente|0|0|0|0||AFC Bournemouth FC Under 21|H||||||||
-Lesionado|2|0|29|41|0 0 0 0 0|Everton FC|H|||2026-12-20|Achilles Tendon Rupture|2026-11-28|2027-05-02|- - - - -|No juega
+Lesionado|2|0|29|41|0 0 0 0 0|Everton FC|H||39|2026-12-20|Achilles Tendon Rupture|2026-11-28|2027-04-11|- - - - -|No juega
 Suplente|6|51|48|45|35 45 0 75 0|Brighton & Hove Albion FC|S||46|2026-12-20||||3 57 - 75 -|
 No juega|0|0|24|42|0 0 0 0 0|Toulouse FC|S|||2026-12-11||||0 0 0 0 0|
 Lesionado|2|0|46|48|0 0 0 0 0|Real Sociedad|H|||2026-12-19|Hamstring|2026-11-09|2027-05-31|- - - - -|No juega
 Sancionado|9|49|53|52|37 61 63 41 46|Liverpool FC|H||51|2026-12-19||||90 90 90 83 85|Regular
-Sancionado|9|35|37|39|36 35 0 37 30|Newcastle United FC|O|||2026-12-19||||13 2 0 24 23|Suplente
-No juega|4|34|37|50|0 0 0 0 34|Manchester City FC|S|||2026-12-19||||0 0 0 0 8|
+Sancionado|9|35|37|39|36 35 0 37 30|Newcastle United FC|O||41|2026-12-19||||13 2 0 24 23|Suplente
+No juega|4|34|37|50|0 0 0 0 34|Manchester City FC|S||48|2026-12-19||||0 0 0 0 8|
 Suplente|4|32|40|48|31 32 0 0 0|Fulham FC|S||44|2026-12-19||||22 23 - - -|
 Suplente|7|39|38|34|33 39 57 28 0|Liverpool FC|S||37|2026-12-19||||2 80 90 7 0|
-Súper suplente|8|41|42|49|30 0 32 63 40|Leeds United FC|S||48|2026-12-19||||28 0 26 45 20|
-No juega|3|35|40|48|0 35 0 0 0|Newcastle United FC|H|||2026-12-19||||0 14 - 0 0|
-Lesionado|5|43|42|42|47 46 0 44 33|Crystal Palace FC|H||41|2026-12-20|Unknown|2026-12-21||80 90 - 77 40|Regular
+Lesionado|8|41|42|49|30 0 32 63 40|Leeds United FC|S||48|2026-12-19|Rib Injury|2026-12-20|2026-12-27|28 0 26 45 20|Súper suplente
+No juega|3|35|40|48|0 35 0 0 0|Newcastle United FC|H||47|2026-12-19||||0 14 - 0 0|
+Lesionado|5|43|42|42|47 46 0 44 33|Crystal Palace FC|H||41|2026-12-20|Calf Injury|2026-12-21|2026-12-31|80 90 - 77 40|Regular
 Sancionado|9|56|50|51|55 53 53 51 66|Leeds United FC|S||51|2026-12-19||||90 90 90 90 90|Titular
 Suplente|3|43|42|37|0 0 52 0 33|Crystal Palace FC|H||37|2026-12-20||||0 0 90 0 4|
 Titular|9|46|44|47|48 48 59 36 37|OGC Nice|S|||2026-12-12||||72 87 74 78 18|
@@ -241,17 +241,17 @@ Súper suplente|4|39|39|36|64 31 30 0 32|Hull City AFC|S||36|2026-12-19||||45 34
 Titular|10|46|46|50|50 42 34 35 68|Sunderland AFC|H|||2026-12-20||||90 90 66 90 90|
 Titular|7|48|48|44|50 45 68 42 34|Hull City AFC|S||42|2026-12-19||||90 90 64 20 77|
 Titular|9|52|49|57|56 61 48 45 53|Aston Villa FC|S||53|2026-12-21||||90 90 90 90 45|
-No juega|0|0|0|0|0 0 0 0 0|Brentford FC|S|||2026-12-19||||- 0 - - -|
-Titular|10|68|52|51|70 41 40 88 100|Brentford FC|S|||2026-12-19||||63 61 90 90 87|
+No juega|0|0|0|0|0 0 0 0 0|Brentford FC|S||11|2026-12-19||||- 0 - - -|
+Titular|10|68|52|51|70 41 40 88 100|Brentford FC|S||52|2026-12-19||||63 61 90 90 87|
 ?
 Suplente|3|49|48|42|43 55 0 0 0|Aston Villa FC|S||44|2026-12-21||||12 75 0 - 0|
 Suplente|4|40|41|47|26 0 33 60 0|Chelsea FC|S||48|2026-12-21||||10 0 7 6 0|
 Suplente|6|34|39|38|37 0 0 32 0|Ipswich Town FC|H||39|2026-12-20||||27 0 0 5 0|
-Lesionado|0|0|0|50|0 0 0 0 0|Newcastle United FC|H|||2026-12-19|Hamstring|2026-10-01|2026-12-31|- - - - -|No juega
+Lesionado|0|0|0|50|0 0 0 0 0|Newcastle United FC|H||43|2026-12-19|Hamstring|2026-10-01|2026-12-31|- - - - -|No juega
 Lesionado|5|48|44|48|0 0 0 34 62|Manchester United FC|H||49|2026-12-20|Hamstring|2026-12-06|2027-01-17|- - - 4 90|Suplente
 Lesionado|9|44|39|40|39 48 43 45 0|Hull City AFC|S||39|2026-12-19|Concussion|2026-12-20|2026-12-30|45 78 19 76 -|Regular
-Titular|9|41|55|55|49 39 0 44 34|AFC Bournemouth|S|||2026-12-19||||81 72 0 76 28|
-Lesionado|0|0|0|44|0 0 0 0 0|AFC Bournemouth|S|||2026-12-19|Ankle Injury|2026-11-03|2027-03-21|- - - - -|No juega
+Titular|9|41|55|55|49 39 0 44 34|AFC Bournemouth|S||54|2026-12-19||||81 72 0 76 28|
+Lesionado|0|0|0|44|0 0 0 0 0|AFC Bournemouth|S||38|2026-12-19|Ankle Injury|2026-11-03|2027-03-21|- - - - -|No juega
 Titular|9|64|59|52|55 67 51 74 74|Tottenham Hotspur FC|S||52|2026-12-19||||90 90 90 90 90|
 Súper suplente|6|39|41|48|25 0 54 39 0|Manchester United FC|S||49|2026-12-20||||89 0 75 14 -|
 Titular|8|43|48|50|46 0 38 37 49|Tottenham Hotspur FC|S||47|2026-12-19||||90 - 89 90 89|
@@ -281,7 +281,7 @@ Lesionado|8|58|52|47|0 0 62 82 30|1. FC Köln|S|||2026-12-19|Back Injury|2026-12
 Suplente|3|36|37|43|0 34 38 0 0|Bayer 04 Leverkusen|S|||2026-12-19||||0 1 6 - 0|
 No juega|3|0|40|40|0 0 0 0 0|SV 07 Elversberg|S|||2026-12-19||||- - 0 - -|
 Titular|9|53|48|51|19 62 0 94 39|SC Paderborn 07|S|||2026-12-19||||90 90 - 90 45|
-No juega|0|0|0|0|0 0 0 0 0|Newcastle United FC|H|||2026-12-19||||- - - - -|
+No juega|0|0|0|0|0 0 0 0 0|Newcastle United FC|H||12|2026-12-19||||- - - - -|
 No juega|0|0|0|39|0 0 0 0 0|1. FSV Mainz 05|H|||2026-12-19||||0 - - 0 -|
 Suplente|7|33|36|37|0 33 32 30 38|D. Alavés|S|||2026-12-20||||0 45 23 13 23|
 Titular|10|55|54|53|79 32 40 47 75|Olympique Lyonnais|S|||2026-12-13||||90 90 90 90 28|
@@ -355,14 +355,14 @@ Titular|9|50|48|45|30 51 54 39 78|Valencia CF|S|||2026-12-19||||90 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|S||14|2026-12-20||||- - - - -|
 No juega|2|23|33|36|0 23 0 0 0|VfB Stuttgart|H|||2026-12-20||||0 90 0 0 0|
 Suplente|6|31|36|55|0 0 34 0 29|RC Lens|S|||2026-12-12||||- 0 13 0 26|
-Titular|8|54|55|56|76 55 28 0 57|Manchester City FC|S|||2026-12-19||||90 90 90 0 90|
+Titular|8|54|55|56|76 55 28 0 57|Manchester City FC|S||56|2026-12-19||||90 90 90 0 90|
 Titular|10|48|47|47|62 46 48 42 43|Fulham FC|S||43|2026-12-19||||90 90 90 90 90|
 Regular|9|72|63|57|75 0 60 85 69|Bayer 04 Leverkusen|S|||2026-12-19||||84 0 45 34 88|
 Titular|10|52|53|52|31 66 67 64 31|Hull City AFC|H||49|2026-12-19||||90 90 90 90 90|
 No juega|0|0|25|42|0 0 0 0 0|RB Leipzig|S|||2026-12-19||||0 0 0 - -|
 Suplente|9|41|41|41|35 39 62 36 34|Leeds United FC|S||44|2026-12-19||||2 12 14 20 13|
 No juega|1|0|31|38|0 0 0 0 0|FC Schalke 04|H|||2026-12-20||||0 - - - -|
-Titular|9|40|43|40|49 25 34 37 54|AFC Bournemouth|S|||2026-12-19||||66 64 45 71 90|
+Titular|9|40|43|40|49 25 34 37 54|AFC Bournemouth|S||44|2026-12-19||||66 64 45 71 90|
 Titular|10|44|48|46|61 42 33 45 38|1. FC Köln|H|||2026-12-19||||31 76 23 90 77|
 Titular|10|58|50|50|39 53 83 75 41|Borussia Dortmund|S|||2026-12-19||||84 89 31 89 70|
 No juega|0|0|0|38|0 0 0 0 0|ESTAC Troyes|H|||2026-12-12||||0 - - - -|
@@ -416,7 +416,7 @@ Titular|9|53|49|49|56 50 82 43 32|Real Club Deportivo de La Coruña|O|||2026-12-
 Titular|10|53|54|55|43 70 30 43 78|Stade Brestois 29|H|||2026-12-12||||90 90 90 90 90|
 Suplente|5|41|43|50|45 36 0 0 0|FC Lorient|S|||2026-12-13||||27 17 - 0 0|
 No juega|3|39|37|35|0 0 0 0 39|1. FC Union Berlin|H|||2026-12-20||||0 0 - 0 12|
-Titular|8|61|58|48|42 90 50 64 58|Newcastle United FC|S|||2026-12-19||||90 90 90 90 90|
+Titular|8|61|58|48|42 90 50 64 58|Newcastle United FC|S||52|2026-12-19||||90 90 90 90 90|
 Regular|8|42|46|47|13 65 0 46 44|Athletic Club|H|||2026-12-21||||27 90 - 45 29|
 No juega|4|35|35|35|0 0 35 0 0|1. FSV Mainz 05|S|||2026-12-19||||0 0 1 0 0|
 Suplente|6|37|36|36|0 35 39 36 40|OGC Nice|S|||2026-12-12||||0 1 8 12 11|
@@ -456,7 +456,7 @@ Titular|7|80|74|69|84 63 0 0 92|FC Lorient|O|||2026-12-13||||90 90 - - 72|
 Lesionado|5|45|43|45|0 0 31 58 45|RC Strasbourg Alsace|S|||2026-12-12|Unknown|2026-11-29||- - 34 90 90|Regular
 No juega|6|40|44|44|40 0 0 0 0|FC Augsburg|H|||2026-12-19||||4 - - - -|
 Suplente|8|40|41|45|0 34 60 35 29|Arsenal FC|S||46|2026-12-20||||- 1 45 9 11|
-Suplente|5|42|50|50|0 40 34 60 33|Brentford FC|S|||2026-12-19||||0 3 5 2 3|
+Suplente|5|42|50|50|0 40 34 60 33|Brentford FC|S||51|2026-12-19||||0 3 5 2 3|
 Titular|10|58|54|50|57 53 84 39 58|Bayer 04 Leverkusen|S|||2026-12-19||||90 84 45 90 90|
 Regular|6|41|58|52|0 37 45 43 0|Athletic Club|H|||2026-12-21||||0 63 90 90 0|
 No juega|3|36|34|35|36 0 0 0 0|Stade Brestois 29|H|||2026-12-12||||6 0 0 0 0|
@@ -465,11 +465,11 @@ No juega|3|0|46|61|0 0 0 0 0|Real Racing Club de Santander|H|||2026-12-19||||- -
 No juega|0|0|0|0|0 0 0 0 0|Valencia CF|S|||2026-12-19||||- - - - -|
 Súper suplente|4|48|60|45|48 0 0 0 0|Athletic Club|S|||2026-12-21||||90 0 - - -|
 Regular|3|32|35|41|31 22 0 43 0|CA Osasuna|S|||2026-12-19||||45 90 0 90 0|
-Súper suplente|8|41|46|46|47 50 27 38 0|Brentford FC|H|||2026-12-19||||27 45 23 25 -|
+Súper suplente|8|41|46|46|47 50 27 38 0|Brentford FC|H||48|2026-12-19||||27 45 23 25 -|
 Titular|9|73|59|54|52 84 62 100 65|Paris FC|S|||2026-12-12||||90 90 90 90 90|
 Suplente|5|31|39|45|0 30 0 0 31|Stade Rennais F.C.|S|||2026-12-13||||0 4 0 0 8|
 Suplente|7|49|41|52|0 0 38 70 39|1. FC Union Berlin|S|||2026-12-20||||- - 11 76 61|
-Lesionado|10|52|46|43|45 75 34 48 59|Newcastle United FC|S|||2026-12-19|Ankle Injury|2026-12-20|2026-12-27|59 88 90 90 90|Regular
+Lesionado|10|52|46|43|45 75 34 48 59|Newcastle United FC|S||46|2026-12-19|Ankle Injury|2026-12-20|2026-12-27|59 88 90 90 90|Regular
 Titular|9|61|53|52|69 65 56 55 0|Manchester United FC|S||53|2026-12-20||||90 90 15 76 -|
 No juega|0|0|61|54|0 0 0 0 0|FC Augsburg|S|||2026-12-19||||- - - - -|
 Regular|10|57|49|47|36 65 41 82 62|RC Celta|S|||2026-12-20||||10 28 45 45 82|
@@ -614,7 +614,7 @@ Lesionado|8|43|53|49|0 0 38 42 49|Real Racing Club de Santander|S|||2026-12-19|H
 Titular|9|48|45|47|37 32 60 38 72|CA Osasuna|S|||2026-12-19||||83 73 73 86 86|
 Lesionado|0|0|0|36|0 0 0 0 0|D. Alavés|S|||2026-12-20|ACL Knee Injury|2026-09-08|2027-04-05|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Levante UD|O|||2026-12-20||||0 0 0 0 -|
-No juega|0|0|0|0|0 0 0 0 0|AFC Bournemouth|H|||2026-12-19||||- - - - -|
+No juega|0|0|0|0|0 0 0 0 0|AFC Bournemouth|H||10|2026-12-19||||- - - - -|
 No juega|1|0|31|30|0 0 0 0 0|Getafe CF|H|||2026-12-20||||0 0 0 - -|
 No juega|2|36|37|40|0 0 0 0 36|Eintracht Frankfurt|S|||2026-12-19||||0 - - - 26|
 Titular|6|58|52|56|58 91 73 45 22|RC Lens|H|||2026-12-12||||90 90 90 16 90|
@@ -649,7 +649,7 @@ Lesionado|8|68|61|56|0 0 85 60 60|AS Monaco|H|||2026-12-17|Calf Injury|2026-12-1
 Suplente|5|49|42|45|63 0 0 0 34|Brighton & Hove Albion FC|H||45|2026-12-20||||10 - 0 - 22|
 Súper suplente|10|41|41|40|65 37 39 32 31|FC Lorient|H|||2026-12-13||||16 1 28 62 66|
 Súper suplente|3|42|39|42|47 37 0 0 0|Levante UD|H|||2026-12-20||||75 25 0 0 0|
-Titular|10|53|52|52|36 35 68 92 35|Coventry City FC|S|||2026-12-19||||64 90 90 89 63|
+Lesionado|10|53|52|52|36 35 68 92 35|Coventry City FC|S|||2026-12-19|Shoulder Injury|2026-12-20|2026-12-28|64 90 90 89 63|Titular
 Titular|9|61|58|56|68 96 29 35 76|Leeds United FC|S||55|2026-12-19||||90 90 90 90 90|
 Suplente|4|54|45|42|0 78 30 0 0|FC Barcelona|S|||2026-12-19||||0 32 6 0 0|
 Titular|9|23|34|44|32 0 24 30 31|Málaga CF|S|||2026-12-20||||90 90 90 90 90|
@@ -695,7 +695,7 @@ Regular|8|52|48|53|35 61 40 49 77|Aston Villa FC|H||51|2026-12-21||||12 34 17 90
 No juega|0|0|35|47|0 0 0 0 0|Stade Brestois 29|S|||2026-12-12||||0 - 0 0 0|
 Titular|6|47|44|50|24 40 65 32 71|Manchester United FC|H||50|2026-12-20||||90 90 53 45 90|
 No juega|2|0|50|50|0 0 0 0 0|AJ Auxerre|S|||2026-12-11||||0 0 0 0 0|
-No juega|0|0|0|35|0 0 0 0 0|AFC Bournemouth|S|||2026-12-19||||- - - - -|
+No juega|0|0|0|35|0 0 0 0 0|AFC Bournemouth|S||33|2026-12-19||||- - - - -|
 Regular|10|43|43|49|44 49 41 38 44|Athletic Club|S|||2026-12-21||||53 27 90 45 61|
 Titular|9|52|59|50|69 55 50 45 41|Chelsea FC|H||54|2026-12-21||||62 90 90 76 90|
 Regular|8|38|43|40|0 0 34 39 42|Villarreal CF|S|||2026-12-19||||0 - 73 85 86|
@@ -707,10 +707,10 @@ Titular|9|39|41|43|78 23 39 34 19|AS Monaco|H|||2026-12-17||||90 56 90 45 90|
 Súper suplente|8|57|47|46|52 35 65 76 0|Chelsea FC|S||49|2026-12-21||||90 14 7 28 0|
 Regular|8|43|44|44|40 38 47 47 42|Rayo Vallecano|H|||2026-12-20||||24 8 85 86 10|
 No juega|4|30|34|36|30 0 0 0 0|Valencia CF|F|||2026-12-19||||15 - - - -|
-Titular|9|38|47|46|33 35 35 39 47|Everton FC|S|||2026-12-20||||90 90 90 90 90|
+Titular|9|38|47|46|33 35 35 39 47|Everton FC|S||46|2026-12-20||||90 90 90 90 90|
 No juega|0|0|0|49|0 0 0 0 0|Leeds United FC|S||40|2026-12-19||||0 0 0 0 0|
 Lesionado|1|0|43|48|0 0 0 0 0|Villarreal CF|S|||2026-12-19|Ankle Injury|2026-11-20|2027-02-22|- - - - -|No juega
-Titular|10|39|45|43|43 36 25 36 54|Everton FC|S|||2026-12-20||||84 90 90 90 90|
+Titular|10|39|45|43|43 36 25 36 54|Everton FC|S||43|2026-12-20||||84 90 90 90 90|
 Titular|10|58|54|56|60 47 40 85 59|ESTAC Troyes|S|||2026-12-12||||90 90 90 90 90|
 Súper suplente|7|38|44|41|38 0 37 37 38|Real Sociedad|S|||2026-12-19||||18 0 45 28 10|
 No juega|2|0|46|46|0 0 0 0 0|Real Club Deportivo de La Coruña|H|||2026-12-20||||- - - - -|
@@ -743,23 +743,23 @@ Titular|7|53|53|51|46 45 64 58 0|RC Strasbourg Alsace|S|||2026-12-12||||24 69 66
 Lesionado|5|0|47|45|0 0 0 0 0|Hull City AFC|H||43|2026-12-19|Hamstring|2026-11-23|2027-02-28|- - - - -|No juega
 No juega|0|0|0|35|0 0 0 0 0|Liverpool FC|S||31|2026-12-19||||0 0 - 0 0|
 Titular|10|48|50|51|37 43 57 46 55|LOSC Lille|S|||2026-12-13||||64 79 78 82 87|
-Regular|7|52|49|49|47 52 50 57 54|Everton FC|O|||2026-12-20||||45 63 90 90 89|
+Regular|7|52|49|49|47 52 50 57 54|Everton FC|O||48|2026-12-20||||45 63 90 90 89|
 Sancionado|9|43|45|47|29 46 32 25 83|Aston Villa FC|S||46|2026-12-21||||55 83 11 60 74|Regular
 No juega|1|31|31|48|0 31 0 0 0|Fulham FC|H||42|2026-12-19||||- 67 0 0 0|
-Titular|10|48|45|46|60 6 78 32 63|Manchester City FC|S|||2026-12-19||||90 90 90 24 90|
+Titular|10|48|45|46|60 6 78 32 63|Manchester City FC|S||48|2026-12-19||||90 90 90 24 90|
 No juega|2|0|49|45|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-19||||0 0 0 0 -|
 Regular|9|50|60|53|50 40 71 41 47|Hull City AFC|S||51|2026-12-19||||90 22 26 76 84|
-Lesionado|4|41|38|39|0 0 38 36 50|Newcastle United FC|S|||2026-12-19|Hamstring|2026-12-07|2027-01-04|- - 22 1 84|Suplente
+Lesionado|4|41|38|39|0 0 38 36 50|Newcastle United FC|S||42|2026-12-19|Hamstring|2026-12-07|2027-01-04|- - 22 1 84|Suplente
 Titular|8|54|49|49|79 43 44 70 34|Coventry City FC|S|||2026-12-19||||81 73 90 77 13|
 Sancionado|10|39|41|47|13 35 46 75 25|Fulham FC|S||43|2026-12-19||||45 90 90 90 30|Regular
 Lesionado|0|0|0|50|0 0 0 0 0|Crystal Palace FC|H||38|2026-12-20|ACL Knee Injury|2026-08-23|2027-05-31|- - - - -|No juega
 No juega|1|31|41|40|0 0 0 0 31|Coventry City FC|S|||2026-12-19||||- - 0 0 27|
 Titular|10|45|46|43|51 30 66 36 44|Ipswich Town FC|S||42|2026-12-20||||80 88 90 5 22|
 No juega|0|0|36|44|0 0 0 0 0|Ipswich Town FC|O||41|2026-12-20||||- - - - -|
-Titular|9|45|52|53|39 56 39 39 51|Brentford FC|S|||2026-12-19||||33 87 85 90 70|
+Titular|9|45|52|53|39 56 39 39 51|Brentford FC|S||53|2026-12-19||||33 87 85 90 70|
 Titular|9|40|43|44|68 40 5 53 34|Arsenal FC|S||46|2026-12-20||||90 19 66 29 90|
 Lesionado|0|0|41|46|0 0 0 0 0|Liverpool FC|S||45|2026-12-19|Heel Injury|2026-11-02|2026-12-31|- - - - -|No juega
-Lesionado|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|S||9|2026-12-20|Knee Injury|2026-12-08|2026-12-27|- - - - -|No juega
+No juega|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|S||9|2026-12-20||||- - - - -|
 Súper suplente|7|37|31|38|28 39 43 0 0|Real Racing Club de Santander|S|||2026-12-19||||45 90 9 0 0|
 Titular|9|45|48|50|44 41 68 33 38|Rayo Vallecano|S|||2026-12-20||||90 83 62 65 20|
 Lesionado|3|31|39|47|0 0 0 0 31|FC Barcelona|S|||2026-12-19|Muscle Injury|2026-12-03|2027-01-03|- - - - 10|No juega
@@ -785,12 +785,12 @@ Titular|5|60|56|57|51 97 0 35 56|Le Havre AC|S|||2026-12-12||||68 90 0 87 90|
 No juega|0|0|0|0|0 0 0 0 0|Leeds United FC|S||10|2026-12-19||||- - - - -|
 Titular|6|53|48|52|68 24 63 57 0|1. FSV Mainz 05|S|||2026-12-19||||90 90 90 90 0|
 No juega|0|0|0|0|0 0 0 0 0|Liverpool FC|S||9|2026-12-19||||- - - - -|
-Suplente|6|41|45|41|0 0 60 37 26|Crystal Palace FC|S||41|2026-12-20||||- 0 58 12 21|
+Lesionado|6|41|45|41|0 0 60 37 26|Crystal Palace FC|S||41|2026-12-20|Ankle Injury|2026-12-20|2026-12-31|- 0 58 12 21|Suplente
 Regular|10|46|45|51|42 53 41 60 33|Atlético de Madrid|H|||2026-12-20||||69 90 58 56 53|
 Regular|9|40|48|44|37 32 0 56 36|RCD Espanyol de Barcelona|H|||2026-12-19||||6 7 0 90 90|
 Regular|9|52|49|50|63 44 39 33 81|FC Augsburg|S|||2026-12-19||||86 45 19 57 73|
 Regular|8|46|51|48|37 0 0 36 65|CA Osasuna|S|||2026-12-19||||45 - - 86 76|
-No juega|0|0|0|33|0 0 0 0 0|AFC Bournemouth|S|||2026-12-19||||- - - - -|
+No juega|0|0|0|33|0 0 0 0 0|AFC Bournemouth|S||31|2026-12-19||||- - - - -|
 No juega|1|0|37|36|0 0 0 0 0|Bayer 04 Leverkusen|S|||2026-12-19||||- - - - -|
 Titular|6|47|43|47|34 32 33 100 36|RC Lens|S|||2026-12-12||||25 24 68 84 64|
 Titular|10|51|61|58|50 40 44 53 68|SV Werder Bremen|S|||2026-12-18||||90 90 90 90 90|
@@ -814,7 +814,7 @@ No juega|0|0|0|0|0 0 0 0 0|RC Lens|O|||2026-12-12||||- 0 - - 0|
 Titular|10|49|47|40|62 53 48 43 37|Rayo Vallecano|S|||2026-12-20||||90 21 90 90 29|
 Regular|10|40|40|41|36 34 54 42 33|Crystal Palace FC|S||40|2026-12-20||||45 4 76 21 86|
 Súper suplente|10|38|46|50|42 32 37 45 36|Real Club Deportivo de La Coruña|S|||2026-12-20||||27 23 14 20 66|
-Titular|8|55|47|47|54 60 38 35 85|Newcastle United FC|S|||2026-12-19||||90 90 90 90 90|
+Titular|8|55|47|47|54 60 38 35 85|Newcastle United FC|S||50|2026-12-19||||90 90 90 90 90|
 Titular|6|46|42|46|38 20 60 0 64|Hamburger SV|H|||2026-12-19||||90 90 11 - 90|
 Regular|9|47|39|47|48 36 39 0 64|Valencia CF|S|||2026-12-19||||57 15 84 0 90|
 Suplente|5|34|35|35|0 0 0 34 34|1. FC Köln|S|||2026-12-19||||0 0 0 12 5|
@@ -829,12 +829,12 @@ Titular|10|37|36|40|47 5 45 48 39|AJ Auxerre|H|||2026-12-11||||90 90 90 90 74|
 No juega|1|0|50|47|0 0 0 0 0|Stade Brestois 29|S|||2026-12-12||||- - - - -|
 No juega|2|45|63|48|45 0 0 0 0|Aston Villa FC|S||50|2026-12-21||||2 0 0 0 -|
 Suplente|4|45|40|42|44 45 0 0 0|AJ Auxerre|S|||2026-12-11||||32 18 0 0 0|
-Lesionado|3|47|45|44|0 47 0 0 0|Sunderland AFC|H|||2026-12-20|Thigh Injury|2026-12-20|2027-01-17|- 45 - - -|No juega
-Lesionado|10|51|45|49|53 60 39 38 63|Manchester United FC|S||48|2026-12-20|Ankle Injury|2026-12-21|2026-12-31|78 90 90 76 45|Regular
+Lesionado|3|47|45|44|0 47 0 0 0|Sunderland AFC|H|||2026-12-20|Thigh Injury|2026-12-20|2027-01-06|- 45 - - -|No juega
+Lesionado|10|51|45|49|53 60 39 38 63|Manchester United FC|S||48|2026-12-20|Ankle Injury|2026-12-21|2026-12-28|78 90 90 76 45|Regular
 Regular|8|54|53|50|60 82 36 0 37|Nottingham Forest FC|S||49|2026-12-20||||77 70 57 0 18|
 No juega|0|0|0|0|0 0 0 0 0|Arsenal FC|S||13|2026-12-20||||- - 0 - -|
 Titular|9|50|45|47|22 35 78 69 47|Fulham FC|S||44|2026-12-19||||90 77 31 90 75|
-Lesionado|5|48|43|46|0 0 0 58 38|Manchester City FC|S|||2026-12-19|Heel Injury|2026-12-06|2027-01-04|- - - 55 15|Suplente
+Lesionado|5|48|43|46|0 0 0 58 38|Manchester City FC|S||47|2026-12-19|Heel Injury|2026-12-06|2027-01-04|- - - 55 15|Suplente
 Titular|9|53|53|49|0 34 76 45 56|Nottingham Forest FC|S||49|2026-12-20||||- 90 90 90 90|
 No juega|0|0|0|0|0 0 0 0 0|Crystal Palace FC|H||8|2026-12-20||||0 0 - - -|
 Titular|10|55|50|49|72 72 46 18 64|Sevilla FC|F|||2026-12-19||||90 90 90 90 90|
@@ -842,14 +842,14 @@ No juega|5|0|44|43|0 0 0 0 0|Levante UD|S|||2026-12-20||||0 0 0 0 0|
 Lesionado|8|61|63|54|0 0 44 68 71|Atlético de Madrid|S|||2026-12-20|Heel Injury|2026-12-12|2027-01-03|- - 90 34 90|Regular
 No juega|1|34|33|48|34 0 0 0 0|Elche CF|H|||2026-12-20||||49 0 0 0 0|
 Regular|6|41|44|46|50 42 35 37 0|Rayo Vallecano|S|||2026-12-20||||89 90 5 4 -|
-No juega|0|0|0|36|0 0 0 0 0|Brentford FC|S|||2026-12-19||||0 0 0 0 0|
+No juega|0|0|0|36|0 0 0 0 0|Brentford FC|S||33|2026-12-19||||0 0 0 0 0|
 Titular|7|48|52|48|40 31 72 64 34|Real Club Deportivo de La Coruña|H|||2026-12-20||||76 90 90 90 90|
 Regular|6|62|53|49|42 45 100 0 0|Real Sociedad|S|||2026-12-19||||56 90 89 0 0|
 Titular|9|47|47|46|49 52 36 60 36|Villarreal CF|S|||2026-12-19||||90 90 2 90 39|
 Lesionado|0|0|0|47|0 0 0 0 0|Aston Villa FC|S||38|2026-12-21|ACL Knee Injury|2026-07-08|2027-05-31|- - - - -|No juega
 Titular|6|59|53|52|47 63 60 65 60|LOSC Lille|S|||2026-12-13||||78 85 85 90 77|
 Suplente|4|35|44|55|34 0 36 0 0|Real Madrid|S|||2026-12-20||||2 0 1 0 0|
-Lesionado|0|0|0|53|0 0 0 0 0|Tottenham Hotspur FC|H||40|2026-12-19|ACL Knee Injury|2026-04-26|2027-04-11|- - - - -|No juega
+Lesionado|0|0|0|53|0 0 0 0 0|Tottenham Hotspur FC|H||40|2026-12-19|ACL Knee Injury|2026-04-26|2027-10-11|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Nottingham Forest FC|S||10|2026-12-20||||0 0 0 0 0|
 Suplente|7|40|44|44|37 0 0 43 0|Aston Villa FC|S||44|2026-12-21||||2 0 0 12 0|
 Súper suplente|9|36|37|38|41 36 0 33 35|Elche CF|S|||2026-12-20||||25 17 0 5 45|
@@ -880,12 +880,12 @@ Regular|8|32|37|38|36 29 0 28 35|Málaga CF|S|||2026-12-20||||66 55 0 18 45|
 Lesionado|0|0|0|37|0 0 0 0 0|Chelsea FC|H||37|2026-12-21|Thigh Injury|2026-12-04|2027-01-31|- - - - -|No juega
 Suplente|5|64|46|46|0 0 0 65 64|Aston Villa FC|H||46|2026-12-21||||0 0 - 30 16|
 Titular|9|58|52|47|90 45 80 33 43|Brighton & Hove Albion FC|S||48|2026-12-20||||80 22 89 15 79|
-Lesionado|7|45|44|45|0 0 60 41 34|Fulham FC|S||43|2026-12-19|Muscle Injury|2026-12-07|2026-12-27|- - 30 19 30|Suplente
+Suplente|7|45|44|45|0 0 60 41 34|Fulham FC|S||43|2026-12-19||||- - 30 19 30|
 Súper suplente|10|46|45|51|39 40 69 34 49|Ipswich Town FC|H||48|2026-12-20||||28 17 26 32 74|
 No juega|0|0|0|41|0 0 0 0 0|Levante UD|H|||2026-12-20||||0 0 0 0 0|
-Regular|9|49|45|44|30 0 55 32 80|Newcastle United FC|S|||2026-12-19||||31 - 63 66 71|
+Regular|9|49|45|44|30 0 55 32 80|Newcastle United FC|S||45|2026-12-19||||31 - 63 66 71|
 No juega|5|32|37|40|0 0 0 32 0|SV 07 Elversberg|S|||2026-12-19||||0 - - 21 0|
-Titular|10|57|47|45|40 66 51 43 86|Brentford FC|S|||2026-12-19||||63 76 67 79 90|
+Titular|10|57|47|45|40 66 51 43 86|Brentford FC|S||47|2026-12-19||||63 76 67 79 90|
 Suplente|3|37|39|43|37 37 0 0 0|Real Betis|S|||2026-12-21||||29 11 0 0 0|
 No juega|0|0|57|54|0 0 0 0 0|Real Madrid|H|||2026-12-20||||0 0 0 0 0|
 Regular|8|38|49|47|0 44 45 9 55|Elche CF|S|||2026-12-20||||- 45 83 90 90|
@@ -895,10 +895,10 @@ Titular|6|43|51|48|25 31 0 52 65|1. FC Union Berlin|S|||2026-12-20||||45 90 0 90
 Suplente|4|46|32|42|50 42 0 0 0|Elche CF|S|||2026-12-20||||41 45 0 0 0|
 Titular|9|43|46|47|37 51 21 26 80|Elche CF|S|||2026-12-20||||90 90 90 85 81|
 Titular|8|60|60|53|78 100 6 92 26|Getafe CF|S|||2026-12-20||||90 90 90 90 90|
-Súper suplente|10|45|46|44|67 44 37 41 36|Everton FC|S|||2026-12-20||||45 27 4 23 17|
+Súper suplente|10|45|46|44|67 44 37 41 36|Everton FC|S||44|2026-12-20||||45 27 4 23 17|
 No juega|3|0|35|34|0 0 0 0 0|Eintracht Frankfurt|H|||2026-12-19||||0 0 - 0 -|
 Titular|9|35|43|49|47 41 39 31 16|Crystal Palace FC|S||45|2026-12-20||||90 90 14 88 90|
-Lesionado|8|49|50|55|50 32 40 71 54|AFC Bournemouth|S|||2026-12-19|Head Injury|2026-12-20|2026-12-27|57 90 16 63 68|Titular
+Titular|8|49|50|55|50 32 40 71 54|AFC Bournemouth|S||53|2026-12-19||||57 90 16 63 68|
 Regular|8|38|43|40|27 34 44 39 46|Borussia Dortmund|S|||2026-12-19||||75 8 60 21 20|
 No juega|0|0|0|0|0 0 0 0 0|Hamburger SV|S|||2026-12-19||||0 - - - -|
 No juega|6|27|42|49|0 0 27 0 0|FC Lorient|S|||2026-12-13||||- - 28 0 -|
@@ -912,14 +912,14 @@ Titular|9|31|47|47|39 25 36 25 0|RC Celta|S|||2026-12-20||||90 62 90 90 0|
 No juega|0|0|0|51|0 0 0 0 0|Valencia CF|S|||2026-12-19||||0 0 0 0 0|
 Titular|8|52|47|41|52 14 55 95 43|FC Augsburg|S|||2026-12-19||||78 70 90 90 73|
 Regular|10|40|43|44|34 43 51 36 37|Sunderland AFC|S|||2026-12-20||||90 77 78 27 16|
-Regular|6|48|44|42|40 68 43 0 40|Everton FC|S|||2026-12-20||||45 90 86 0 74|
+Regular|6|48|44|42|40 68 43 0 40|Everton FC|S||43|2026-12-20||||45 90 86 0 74|
 Titular|10|49|45|49|44 53 60 60 26|Borussia Mönchengladbach|S|||2026-12-20||||90 90 90 84 45|
 Titular|9|57|57|47|70 62 40 66 48|RC Lens|S|||2026-12-12||||90 90 22 28 64|
 Súper suplente|7|49|43|45|100 37 43 38 28|Nottingham Forest FC|S||43|2026-12-20||||90 28 33 8 6|
-Regular|10|40|42|40|31 60 40 33 35|Everton FC|S|||2026-12-20||||45 88 90 87 1|
+Regular|10|40|42|40|31 60 40 33 35|Everton FC|S||41|2026-12-20||||45 88 90 87 1|
 No juega|0|0|0|38|0 0 0 0 0|1. FSV Mainz 05|S|||2026-12-19||||- - - - -|
 Lesionado|0|0|0|48|0 0 0 0 0|Liverpool FC|H||38|2026-12-19|Calf Injury|2026-11-09|2027-01-03|- - - - -|No juega
-Lesionado|0|0|36|40|0 0 0 0 0|AFC Bournemouth|H|||2026-12-19|Hamstring|2026-10-23|2027-02-11|- - - - -|No juega
+Lesionado|0|0|36|40|0 0 0 0 0|AFC Bournemouth|H||42|2026-12-19|Hamstring|2026-10-23|2027-02-11|- - - - -|No juega
 Súper suplente|6|45|44|49|41 69 0 40 33|RC Lens|S|||2026-12-12||||65 66 0 6 5|
 Titular|10|63|49|54|62 92 68 60 31|D. Alavés|S|||2026-12-20||||68 90 90 90 76|
 Suplente|7|39|44|42|0 34 0 41 41|Valencia CF|H|||2026-12-19||||0 6 0 68 69|
@@ -937,36 +937,36 @@ No juega|0|0|36|42|0 0 0 0 0|RC Strasbourg Alsace|H|||2026-12-12||||- - - - -|
 Titular|10|43|38|44|34 32 54 56 38|Manchester United FC|S||48|2026-12-20||||90 90 90 90 90|
 Suplente|3|39|39|42|39 40 0 0 0|Real Sociedad|S|||2026-12-19||||45 26 - - -|
 Titular|10|42|50|53|21 10 88 57 32|Ipswich Town FC|S||50|2026-12-20||||90 90 90 90 90|
-Titular|10|51|54|54|41 33 98 40 44|Everton FC|H|||2026-12-20||||90 90 90 90 89|
-No juega|0|0|0|0|0 0 0 0 0|Manchester City FC|H|||2026-12-19||||- - 0 - -|
+Titular|10|51|54|54|41 33 98 40 44|Everton FC|H||51|2026-12-20||||90 90 90 90 89|
+No juega|0|0|0|0|0 0 0 0 0|Manchester City FC|H||12|2026-12-19||||- - 0 - -|
 No juega|0|0|0|0|0 0 0 0 0|SC Paderborn 07|S|||2026-12-19||||0 0 0 0 0|
 Titular|10|55|43|47|54 70 58 65 29|Coventry City FC|S|||2026-12-19||||90 90 90 90 90|
 Regular|7|55|52|47|34 42 0 68 77|Arsenal FC|H||48|2026-12-20||||15 8 0 90 90|
 Súper suplente|5|44|42|41|36 35 60 0 0|1. FC Union Berlin|S|||2026-12-20||||45 41 67 0 -|
-Lesionado|2|0|54|57|0 0 0 0 0|Sunderland AFC|S|||2026-12-20|Calf Injury|2026-11-09|2027-01-17|- - - - -|No juega
+Lesionado|2|0|54|57|0 0 0 0 0|Sunderland AFC|S|||2026-12-20|Calf Injury|2026-11-09|2027-01-06|- - - - -|No juega
 Regular|10|46|48|51|74 55 30 35 37|Leeds United FC|S||51|2026-12-19||||88 78 14 45 20|
-Titular|7|51|46|44|60 28 65 0 0|Brentford FC|S|||2026-12-19||||81 90 90 - -|
+Titular|7|51|46|44|60 28 65 0 0|Brentford FC|S||47|2026-12-19||||81 90 90 - -|
 No juega|3|33|38|52|0 0 33 0 0|Brighton & Hove Albion FC|H||50|2026-12-20||||0 - 90 - 0|
 Suplente|9|41|41|43|39 0 36 49 42|Arsenal FC|S||44|2026-12-20||||7 0 24 28 79|
 No juega|2|0|36|39|0 0 0 0 0|Hull City AFC|S||38|2026-12-19||||0 - - - -|
 No juega|0|0|0|0|0 0 0 0 0|Brighton & Hove Albion FC|H||12|2026-12-20||||- 0 - 0 -|
-Lesionado|7|21|33|38|0 0 0 26 37|Newcastle United FC|H|||2026-12-19|Hamstring|2026-12-19|2026-12-27|- - 23 90 6|Suplente
+Lesionado|7|21|33|38|0 0 0 26 37|Newcastle United FC|H||41|2026-12-19|Hamstring|2026-12-19|2026-12-27|- - 23 90 6|Suplente
 Lesionado|7|47|51|54|0 0 0 56 38|Ipswich Town FC|H||50|2026-12-20|Hamstring|2026-12-02|2026-12-27|- - - 85 68|Suplente
 No juega|0|0|0|42|0 0 0 0 0|Liverpool FC|H||37|2026-12-19||||- - 0 - -|
 Titular|10|32|46|46|25 26 37 52 18|Ipswich Town FC|S||45|2026-12-20||||90 90 88 85 90|
 No juega|0|0|35|38|0 0 0 0 0|Manchester United FC|H||42|2026-12-20||||- 0 0 - 0|
 Titular|10|41|47|48|45 34 40 48 41|Ipswich Town FC|S||46|2026-12-20||||90 45 90 90 90|
-Lesionado|7|58|49|46|28 70 62 70 60|Crystal Palace FC|S||45|2026-12-20|Hamstring|2026-12-21||89 90 32 78 69|Regular
+Lesionado|7|58|49|46|28 70 62 70 60|Crystal Palace FC|S||45|2026-12-20|Hamstring|2026-12-21|2027-01-17|89 90 32 78 69|Regular
 Titular|9|49|42|39|67 60 0 3 64|Nottingham Forest FC|E||40|2026-12-20||||68 84 - 60 84|
 No juega|0|0|0|39|0 0 0 0 0|Aston Villa FC|S||34|2026-12-21||||0 0 0 0 0|
 Lesionado|0|0|0|34|0 0 0 0 0|Brighton & Hove Albion FC|H||30|2026-12-20|Hamstring|2026-11-14|2027-01-03|- - - - -|No juega
-Suplente|4|37|36|42|42 38 0 32 34|Newcastle United FC|S|||2026-12-19||||14 29 - 1 6|
+Suplente|4|37|36|42|42 38 0 32 34|Newcastle United FC|S||42|2026-12-19||||14 29 - 1 6|
 Regular|9|36|46|49|31 38 37 46 29|Liverpool FC|S||48|2026-12-19||||77 80 25 64 90|
 Regular|9|50|50|55|53 70 42 43 43|Arsenal FC|S||53|2026-12-20||||83 89 45 81 61|
 Regular|7|41|58|56|17 0 25 80 0|Arsenal FC|S||57|2026-12-20||||90 0 45 90 0|
 Titular|9|69|66|63|83 0 39 52 100|Tottenham Hotspur FC|S||60|2026-12-19||||90 - 90 45 90|
 Titular|9|49|49|54|24 79 84 34 22|Hull City AFC|E||53|2026-12-19||||90 90 90 90 90|
-Titular|8|42|42|44|46 27 56 39 40|Newcastle United FC|H|||2026-12-19||||90 90 90 90 90|
+Titular|8|42|42|44|46 27 56 39 40|Newcastle United FC|H||45|2026-12-19||||90 90 90 90 90|
 ?
 Lesionado|7|43|49|45|0 0 60 28 41|Crystal Palace FC|S||44|2026-12-20|Ankle Injury|2026-12-17|2027-01-07|- 0 76 13 21|Suplente
 Titular|10|47|47|48|63 48 54 38 35|Coventry City FC|S|||2026-12-19||||26 73 90 90 64|
@@ -981,7 +981,7 @@ Regular|9|64|48|54|76 83 33 66 0|Crystal Palace FC|H||50|2026-12-20||||45 77 58 
 Súper suplente|6|41|37|43|47 0 34 0 42|CA Osasuna|S|||2026-12-19||||19 0 10 0 65|
 Regular|9|51|48|44|41 49 42 0 74|RC Strasbourg Alsace|S|||2026-12-12||||66 36 24 - 70|
 Titular|10|52|49|50|58 43 37 59 66|FC Lorient|S|||2026-12-13||||74 89 76 90 90|
-Regular|10|39|39|42|35 28 36 38 60|Brentford FC|S|||2026-12-19||||27 29 23 90 37|
+Regular|10|39|39|42|35 28 36 38 60|Brentford FC|S||44|2026-12-19||||27 29 23 90 37|
 No juega|6|26|35|38|0 0 0 0 26|1. FC Union Berlin|S|||2026-12-20||||- - - - 90|
 Regular|7|34|38|42|40 38 28 28 33|AJ Auxerre|S|||2026-12-11||||58 72 31 72 16|
 Regular|9|40|54|50|0 2 46 76 36|1. FSV Mainz 05|S|||2026-12-19||||- 90 90 90 68|
@@ -990,19 +990,19 @@ Súper suplente|9|52|44|43|39 38 62 60 63|Sevilla FC|H|||2026-12-19||||24 29 25 
 Regular|10|39|46|47|35 41 41 35 42|VfB Stuttgart|H|||2026-12-20||||1 19 45 68 90|
 Lesionado|2|0|35|38|0 0 0 0 0|Sevilla FC|S|||2026-12-19|Broken Leg|2026-11-17|2027-05-31|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Sevilla FC|S|||2026-12-19||||- - - - -|
-No juega|0|0|0|43|0 0 0 0 0|Newcastle United FC|H|||2026-12-19||||0 0 0 0 0|
+No juega|0|0|0|43|0 0 0 0 0|Newcastle United FC|H||38|2026-12-19||||0 0 0 0 0|
 Regular|8|47|42|45|36 65 36 0 49|Atlético de Madrid|S|||2026-12-20||||6 35 90 0 90|
 No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S|||2026-12-19||||- - - - -|
 Titular|10|42|37|38|41 30 59 34 43|Hull City AFC|H||38|2026-12-19||||83 21 71 14 90|
-Suplente|5|32|33|36|0 29 0 33 34|Everton FC|S|||2026-12-20||||0 27 0 8 1|
+Suplente|5|32|33|36|0 29 0 33 34|Everton FC|S||36|2026-12-20||||0 27 0 8 1|
 No juega|0|0|0|0|0 0 0 0 0|Ipswich Town FC|S||10|2026-12-20||||- - - - -|
 Titular|10|81|60|57|97 77 82 69 81|Brighton & Hove Albion FC|S||57|2026-12-20||||90 90 90 63 90|
 Suplente|2|35|27|42|34 36 0 0 0|Ipswich Town FC|H||38|2026-12-20||||10 2 0 0 -|
 No juega|0|0|44|48|0 0 0 0 0|RCD Espanyol de Barcelona|S|||2026-12-19||||0 0 0 0 0|
 Suplente|5|37|36|40|0 37 32 41 0|Arsenal FC|H||41|2026-12-20||||0 18 15 20 0|
 Suplente|9|40|50|47|35 37 43 36 52|Liverpool FC|S||48|2026-12-19||||2 27 65 7 63|
-No juega|2|38|49|50|0 0 0 38 0|Everton FC|S|||2026-12-20||||0 0 0 67 0|
-Titular|7|37|49|47|34 12 0 34 70|AFC Bournemouth|S|||2026-12-19||||90 90 0 90 90|
+No juega|2|38|49|50|0 0 0 38 0|Everton FC|S||48|2026-12-20||||0 0 0 67 0|
+Titular|7|37|49|47|34 12 0 34 70|AFC Bournemouth|S||48|2026-12-19||||90 90 0 90 90|
 Titular|9|58|53|52|58 0 49 67 59|Brighton & Hove Albion FC|S||53|2026-12-20||||87 0 80 90 68|
 Súper suplente|8|38|37|37|35 37 51 29 0|Chelsea FC|S||43|2026-12-21||||62 14 17 62 0|
 Suplente|3|58|59|57|0 43 0 72 0|Tottenham Hotspur FC|S||55|2026-12-19||||0 45 0 45 0|
@@ -1013,7 +1013,7 @@ No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|H||14|2026-12-20||||- - 0 - -|
 Suplente|4|34|35|42|0 0 0 34 34|TSG Hoffenheim|S|||2026-12-20||||0 0 0 1 7|
 No juega|0|0|0|36|0 0 0 0 0|Toulouse FC|S|||2026-12-11||||- - - - -|
 Titular|9|56|51|51|36 0 88 60 40|Sport-Club Freiburg|H|||2026-12-20||||25 - 72 87 83|
-Lesionado|0|0|0|35|0 0 0 0 0|Chelsea FC|O||33|2026-12-21|Unknown|2026-12-21|2026-12-28|- - 0 - -|No juega
+No juega|0|0|0|35|0 0 0 0 0|Chelsea FC|O||33|2026-12-21||||- - 0 - -|
 No juega|0|0|0|0|0 0 0 0 0|Sport-Club Freiburg|S|||2026-12-20||||- 0 - 0 -|
 Suplente|6|32|33|33|0 25 0 35 35|RCD Espanyol de Barcelona|S|||2026-12-19||||0 1 0 62 5|
 Súper suplente|7|49|57|51|51 0 0 0 47|RC Strasbourg Alsace|S|||2026-12-12||||45 - - - 90|
@@ -1026,7 +1026,7 @@ Suplente|5|37|41|47|0 0 33 0 42|SV Werder Bremen|S|||2026-12-18||||0 0 1 0 12|
 Titular|10|54|53|48|36 71 55 60 47|Borussia Mönchengladbach|S|||2026-12-20||||45 90 90 75 90|
 Súper suplente|6|35|36|40|38 32 33 37 0|Málaga CF|S|||2026-12-20||||24 11 70 66 0|
 Suplente|2|35|36|40|0 0 32 38 0|VfB Stuttgart|S|||2026-12-20||||0 - 20 6 -|
-Súper suplente|10|36|42|41|35 37 35 34 38|Everton FC|S|||2026-12-20||||90 27 4 3 16|
+Súper suplente|10|36|42|41|35 37 35 34 38|Everton FC|S||42|2026-12-20||||90 27 4 3 16|
 Lesionado|0|0|38|45|0 0 0 0 0|TSG Hoffenheim|S|||2026-12-20|Leg Injury|2026-10-29|2027-02-14|- - - - -|No juega
 Suplente|6|33|41|39|0 0 0 31 36|SV 07 Elversberg|S|||2026-12-19||||- - - 30 74|
 Titular|9|56|47|44|68 33 52 63 65|LOSC Lille|S|||2026-12-13||||78 5 90 19 89|
@@ -1043,26 +1043,26 @@ No juega|0|0|46|39|0 0 0 0 0|Olympique de Marseille|S|||2026-12-13||||- 0 - - 0|
 Titular|10|51|53|51|56 38 53 59 51|Le Mans FC|S|||2026-12-12||||90 89 90 90 90|
 Regular|9|46|46|46|0 30 40 34 81|Eintracht Frankfurt|S|||2026-12-19||||- 90 90 90 90|
 Lesionado|2|0|25|35|0 0 0 0 0|Sunderland AFC|S|||2026-12-20|Illness|2026-11-27|2026-12-31|- - - - -|No juega
-No juega|1|41|53|41|0 0 41 0 0|Manchester City FC|S|||2026-12-19||||0 0 24 - -|
+No juega|1|41|53|41|0 0 41 0 0|Manchester City FC|S||47|2026-12-19||||0 0 24 - -|
 No juega|0|0|0|0|0 0 0 0 0|Stade Brestois 29|S|||2026-12-12||||- 0 - 0 -|
-Titular|9|40|49|54|31 40 45 45 42|Brentford FC|H|||2026-12-19||||90 90 80 90 90|
+Titular|9|40|49|54|31 40 45 45 42|Brentford FC|H||53|2026-12-19||||90 90 80 90 90|
 No juega|2|33|34|38|0 0 0 33 0|Paris FC|S|||2026-12-12||||0 - 0 14 0|
 Titular|8|51|50|51|50 67 54 48 36|ESTAC Troyes|H|||2026-12-12||||80 83 66 78 72|
 Titular|10|53|47|45|28 60 86 22 70|OGC Nice|S|||2026-12-12||||71 90 74 90 90|
 Suplente|8|46|45|43|39 38 69 42 42|RC Strasbourg Alsace|H|||2026-12-12||||3 21 11 24 28|
 Titular|10|79|58|57|50 82 99 73 92|Stade Rennais F.C.|S|||2026-12-13||||90 86 89 90 82|
-No juega|0|0|0|0|0 0 0 0 0|Brentford FC|H|||2026-12-19||||- - - 0 0|
+No juega|0|0|0|0|0 0 0 0 0|Brentford FC|H||13|2026-12-19||||- - - 0 0|
 Lesionado|6|40|38|39|0 0 39 47 35|Leeds United FC|S||41|2026-12-19|Broken Foot|2026-12-11|2027-03-14|- - 44 12 20|Suplente
 Suplente|7|35|44|44|0 0 0 37 33|Tottenham Hotspur FC|S||43|2026-12-19||||0 0 0 45 19|
 No juega|1|0|39|45|0 0 0 0 0|Arsenal FC|H||46|2026-12-20||||- - 0 - -|
-Lesionado|0|0|35|42|0 0 0 0 0|Fulham FC|S||40|2026-12-19|Hip Injury|2026-10-16|2026-12-27|- - - - -|No juega
+No juega|0|0|35|42|0 0 0 0 0|Fulham FC|S||40|2026-12-19||||- - - - -|
 Suplente|7|32|43|42|0 26 0 40 29|Chelsea FC|S||46|2026-12-21||||0 24 0 62 85|
-No juega|3|47|47|45|0 0 47 0 0|AFC Bournemouth|S|||2026-12-19||||0 0 90 0 0|
-Lesionado|0|0|0|0|0 0 0 0 0|Nottingham Forest FC|H||9|2026-12-20|Knee Injury|2026-01-28|2026-12-28|- - - - -|No juega
+No juega|3|47|47|45|0 0 47 0 0|AFC Bournemouth|S||48|2026-12-19||||0 0 90 0 0|
+Lesionado|0|0|0|0|0 0 0 0 0|Nottingham Forest FC|H||9|2026-12-20|Knee Injury|2026-01-28|2027-01-06|- - - - -|No juega
 Titular|8|43|49|43|31 33 41 88 24|Sunderland AFC|S|||2026-12-20||||90 90 90 90 90|
-Lesionado|6|37|52|46|0 29 35 43 42|Ipswich Town FC|S||45|2026-12-20|Illness|2026-12-21|2026-12-27|0 45 75 86 90|Regular
-No juega|6|34|40|38|34 0 0 0 0|AFC Bournemouth|H|||2026-12-19||||24 0 - 0 0|
-Lesionado|0|0|0|52|0 0 0 0 0|Manchester United FC|S||42|2026-12-20|Leg Injury|2026-09-17|2027-01-03|- - - - -|No juega
+Regular|6|37|52|46|0 29 35 43 42|Ipswich Town FC|S||45|2026-12-20||||0 45 75 86 90|
+No juega|6|34|40|38|34 0 0 0 0|AFC Bournemouth|H||42|2026-12-19||||24 0 - 0 0|
+Lesionado|0|0|0|52|0 0 0 0 0|Manchester United FC|S||42|2026-12-20|Leg Injury|2026-09-17|2027-01-25|- - - - -|No juega
 Titular|10|49|46|52|55 57 47 41 46|Crystal Palace FC|S||47|2026-12-20||||90 90 32 90 90|
 Regular|6|51|47|47|43 77 37 60 36|SC Paderborn 07|S|||2026-12-19||||62 45 69 31 33|
 No juega|1|41|37|37|41 0 0 0 0|FC Schalke 04|S|||2026-12-20||||14 - - - -|
@@ -1081,7 +1081,7 @@ Titular|9|47|46|52|39 76 62 9 0|Real Club Deportivo de La Coruña|S|||2026-12-20
 Titular|6|57|55|53|57 57 0 41 75|Real Madrid|S|||2026-12-20||||90 90 0 90 90|
 Titular|10|78|56|53|95 57 77 86 76|Villarreal CF|S|||2026-12-19||||90 75 27 85 74|
 Suplente|5|33|41|47|0 0 34 0 33|Real Club Deportivo de La Coruña|H|||2026-12-20||||0 0 1 0 45|
-Titular|8|50|49|53|18 47 49 35 100|Brentford FC|S|||2026-12-19||||90 90 90 90 90|
+Titular|8|50|49|53|18 47 49 35 100|Brentford FC|S||55|2026-12-19||||90 90 90 90 90|
 Lesionado|6|40|52|48|0 0 44 0 37|Elche CF|H|||2026-12-20|Hamstring|2026-12-10|2027-01-04|- - 31 - 44|Suplente
 No juega|0|0|70|49|0 0 0 0 0|1. FC Union Berlin|S|||2026-12-20||||- - - - -|
 No juega|0|0|0|46|0 0 0 0 0|Hull City AFC|H||36|2026-12-19||||0 0 0 - -|
@@ -1092,14 +1092,14 @@ Titular|10|69|60|54|81 56 63 89 58|FC Lorient|S|||2026-12-13||||90 90 90 90 90|
 Suplente|6|43|39|39|38 0 36 39 61|SV Werder Bremen|H|||2026-12-18||||22 0 2 45 12|
 Suplente|7|51|46|50|0 76 41 35 0|Arsenal FC|H||50|2026-12-20||||0 71 24 61 0|
 Regular|8|57|56|51|0 0 41 51 79|OGC Nice|S|||2026-12-12||||- - 74 62 71|
-Súper suplente|5|41|40|46|34 35 43 56 35|Manchester City FC|H|||2026-12-19||||12 45 24 66 28|
+Súper suplente|5|41|40|46|34 35 43 56 35|Manchester City FC|H||46|2026-12-19||||12 45 24 66 28|
 Titular|10|38|44|44|25 32 31 70 34|Coventry City FC|S|||2026-12-19||||90 73 79 90 26|
 Titular|10|37|38|50|34 27 24 48 51|Ipswich Town FC|S||48|2026-12-20||||90 90 90 90 90|
 No juega|0|0|0|49|0 0 0 0 0|Hull City AFC|H||41|2026-12-19||||0 0 0 0 0|
-Lesionado|0|0|59|54|0 0 0 0 0|Brentford FC|S|||2026-12-19|Ankle Injury|2026-12-09|2027-12-06|- - 0 0 0|No juega
+Lesionado|0|0|59|54|0 0 0 0 0|Brentford FC|S||58|2026-12-19|Ankle Injury|2026-12-09|2027-01-06|- - 0 0 0|No juega
 Lesionado|8|67|54|49|0 60 0 68 72|Hull City AFC|S||47|2026-12-19|Thigh Injury|2026-12-15|2027-01-17|- 56 - 90 84|Regular
-Regular|9|42|48|49|38 30 0 50 50|AFC Bournemouth|S|||2026-12-19||||25 82 0 63 79|
-Regular|4|57|43|50|69 50 0 52 0|Manchester City FC|S|||2026-12-19||||83 90 0 90 0|
+Regular|9|42|48|49|38 30 0 50 50|AFC Bournemouth|S||50|2026-12-19||||25 82 0 63 79|
+Regular|4|57|43|50|69 50 0 52 0|Manchester City FC|S||50|2026-12-19||||83 90 0 90 0|
 Sancionado|10|51|54|55|38 40 70 59 46|Fulham FC|S||51|2026-12-19||||90 67 90 90 79|Regular
 No juega|1|0|34|56|0 0 0 0 0|Crystal Palace FC|S||49|2026-12-20||||0 - - 0 -|
 No juega|0|0|0|0|0 0 0 0 0|RB Leipzig|S|||2026-12-19||||- - - - -|
@@ -1107,7 +1107,7 @@ No juega|0|0|0|0|0 0 0 0 0|SV 07 Elversberg|S|||2026-12-19||||- - - - -|
 No juega|2|0|34|34|0 0 0 0 0|AJ Auxerre|S|||2026-12-11||||- - - - -|
 Regular|7|43|49|46|0 0 50 41 39|LOSC Lille|S|||2026-12-13||||- 0 78 62 77|
 No juega|0|0|0|0|0 0 0 0 0|Manchester United FC|S||10|2026-12-20||||- - - - -|
-Titular|8|56|47|48|91 49 44 45 49|Newcastle United FC|S|||2026-12-19||||90 88 80 65 84|
+Titular|8|56|47|48|91 49 44 45 49|Newcastle United FC|S||48|2026-12-19||||90 88 80 65 84|
 Titular|10|59|55|53|61 35 82 68 51|Stade Brestois 29|H|||2026-12-12||||84 75 90 90 90|
 Titular|7|35|36|39|33 39 33 35 37|Hamburger SV|S|||2026-12-19||||65 25 74 76 72|
 Lesionado|8|43|57|48|0 0 51 43 37|VfB Stuttgart|S|||2026-12-20|Foot Injury|2026-12-10|2027-01-20|- - 90 90 67|Regular
@@ -1115,7 +1115,7 @@ Lesionado|0|0|0|0|0 0 0 0 0|1. FC Köln|S|||2026-12-19|Knee Injury|2025-10-26|20
 Titular|10|58|61|58|40 40 72 71 64|Olympique de Marseille|S|||2026-12-13||||90 90 90 90 90|
 Regular|9|50|55|57|0 46 45 53 55|AS Monaco|S|||2026-12-17||||0 90 26 90 90|
 Lesionado|1|0|45|47|0 0 0 0 0|Atlético de Madrid|S|||2026-12-20|Knee Injury|2026-11-14|2027-01-18|- - - - -|No juega
-Titular|9|37|39|51|44 40 31 37 33|AFC Bournemouth|S|||2026-12-19||||90 90 45 90 90|
+Titular|9|37|39|51|44 40 31 37 33|AFC Bournemouth|S||50|2026-12-19||||90 90 45 90 90|
 Regular|6|29|33|38|0 11 35 38 32|Manchester United FC|S||41|2026-12-20||||0 63 90 45 9|
 Regular|9|35|40|45|38 34 28 36 38|Brighton & Hove Albion FC|S||45|2026-12-20||||74 33 73 90 11|
 Lesionado|7|31|40|41|0 0 0 31 32|AJ Auxerre|H|||2026-12-11|Knee Injury|2026-11-27|2027-01-15|- - - 14 25|Suplente
@@ -1123,8 +1123,8 @@ Súper suplente|9|49|45|52|35 38 0 85 40|SC Paderborn 07|S|||2026-12-19||||28 45
 |0|0|0|0||SV Werder Bremen II|S||||||||
 No juega|2|31|49|45|0 0 0 31 0|Paris Saint-Germain|S|||2026-12-12||||0 0 0 15 0|
 Titular|6|40|40|40|66 26 65 0 42|FC Schalke 04|S|||2026-12-20||||90 90 90 70 9|
-Lesionado|2|36|43|42|0 36 0 0 0|Tottenham Hotspur FC|S||43|2026-12-19|Calf Injury|2026-12-15|2027-01-18|- 45 0 0 -|No juega
-No juega|0|0|38|55|0 0 0 0 0|Manchester City FC|S|||2026-12-19||||- - 0 - -|
+Lesionado|2|36|43|42|0 36 0 0 0|Tottenham Hotspur FC|S||43|2026-12-19|Calf Injury|2026-12-15|2027-02-07|- 45 0 0 -|No juega
+No juega|0|0|38|55|0 0 0 0 0|Manchester City FC|S||53|2026-12-19||||- - 0 - -|
 Lesionado|8|67|54|56|0 0 47 80 74|Eintracht Frankfurt|S|||2026-12-19|Calf Injury|2026-12-06|2027-01-10|- - 33 90 90|Regular
 Titular|10|54|58|53|33 46 92 85 16|SC Paderborn 07|S|||2026-12-19||||90 90 90 90 90|
 Suplente|7|47|47|45|32 0 0 0 62|Borussia Dortmund|S|||2026-12-19||||15 0 - - 39|
@@ -1160,7 +1160,7 @@ Titular|9|36|36|38|43 41 25 32 40|Sport-Club Freiburg|F|||2026-12-20||||65 67 81
 No juega|2|0|45|40|0 0 0 0 0|FC Schalke 04|H|||2026-12-20||||- - - - -|
 No juega|0|0|0|43|0 0 0 0 0|1. FC Köln|S|||2026-12-19||||- - - - -|
 Titular|9|37|40|42|27 36 0 39 47|Eintracht Frankfurt|S|||2026-12-19||||71 16 - 78 90|
-Titular|9|46|50|47|67 17 0 42 59|AFC Bournemouth|S|||2026-12-19||||90 90 0 63 90|
+Titular|9|46|50|47|67 17 0 42 59|AFC Bournemouth|S||48|2026-12-19||||90 90 0 63 90|
 Lesionado|2|36|43|48|0 0 0 32 40|ESTAC Troyes|S|||2026-12-12|Thigh Injury|2026-11-21||- - - 45 17|Suplente
 Regular|2|46|46|46|54 38 0 0 0|Borussia Dortmund|S|||2026-12-19||||90 90 0 0 -|
 Titular|9|51|49|52|39 59 0 59 49|Valencia CF|S|||2026-12-19||||75 90 - 68 83|
@@ -1183,7 +1183,7 @@ Titular|9|52|47|49|58 74 46 24 58|FC Schalke 04|S|||2026-12-20||||90 90 90 90 90
 Titular|10|43|45|42|33 41 69 35 37|RC Strasbourg Alsace|S|||2026-12-12||||90 69 66 30 62|
 Suplente|3|29|32|34|0 0 24 0 34|Sunderland AFC|S|||2026-12-20||||0 0 90 0 1|
 Suplente|10|33|36|36|34 34 36 30 30|RC Strasbourg Alsace|S|||2026-12-12||||6 21 24 60 28|
-Lesionado|5|41|40|46|0 0 0 42 39|Ipswich Town FC|S||44|2026-12-20|Illness|2026-12-20|2026-12-27|- 0 0 58 16|Suplente
+Suplente|5|41|40|46|0 0 0 42 39|Ipswich Town FC|S||44|2026-12-20||||- 0 0 58 16|
 Súper suplente|8|35|39|41|36 0 33 35 35|Hull City AFC|H||39|2026-12-19||||16 0 64 14 6|
 Regular|5|45|40|42|0 0 35 56 44|FC Lorient|S|||2026-12-13||||0 0 90 90 18|
 Titular|6|44|44|45|43 35 36 33 71|TSG Hoffenheim|S|||2026-12-20||||78 26 26 67 61|
@@ -1215,7 +1215,7 @@ Titular|10|57|50|49|4 38 68 77 100|Stade Brestois 29|H|||2026-12-12||||90 81 90 
 No juega|3|36|36|39|36 0 0 0 0|Crystal Palace FC|S||38|2026-12-20||||10 - - - -|
 ?
 Titular|9|46|50|52|32 0 75 41 38|Real Sociedad|H|||2026-12-19||||90 0 90 90 31|
-Titular|10|47|39|49|30 33 62 45 67|Manchester City FC|H|||2026-12-19||||90 90 90 90 90|
+Titular|10|47|39|49|30 33 62 45 67|Manchester City FC|H||49|2026-12-19||||90 90 90 90 90|
 Titular|10|50|50|46|48 77 43 38 46|1. FC Köln|H|||2026-12-19||||90 63 90 25 13|
 Suplente|4|38|37|34|36 32 45 0 0|FC Schalke 04|H|||2026-12-20||||20 14 9 0 0|
 No juega|0|0|0|0|0 0 0 0 0|FC Schalke 04|S|||2026-12-20||||- - - - -|
@@ -1230,15 +1230,15 @@ No juega|0|0|30|42|0 0 0 0 0|Eintracht Frankfurt|S|||2026-12-19||||- - - - -|
 Titular|9|55|45|45|58 64 52 54 49|1. FC Köln|S|||2026-12-19||||90 90 83 90 77|
 Regular|9|47|44|41|0 35 71 37 45|Borussia Mönchengladbach|H|||2026-12-20||||0 63 80 89 74|
 Titular|6|50|41|40|34 0 49 73 43|FC Augsburg|S|||2026-12-19||||86 0 90 90 90|
-Lesionado|0|0|54|58|0 0 0 0 0|Arsenal FC|S||56|2026-12-20|Thigh Injury|2026-10-22|2026-12-28|- - - - -|No juega
+Lesionado|0|0|54|58|0 0 0 0 0|Arsenal FC|S||56|2026-12-20|Thigh Injury|2026-10-22|2027-01-03|- - - - -|No juega
 Lesionado|0|0|0|36|0 0 0 0 0|Hull City AFC|H||28|2026-12-19|ACL Knee Injury|2026-04-26|2027-02-21|- - - - -|No juega
-No juega|3|0|41|40|0 0 0 0 0|Newcastle United FC|H|||2026-12-19||||0 0 0 0 0|
+No juega|3|0|41|40|0 0 0 0 0|Newcastle United FC|H||44|2026-12-19||||0 0 0 0 0|
 No juega|1|0|45|40|0 0 0 0 0|Aston Villa FC|S||43|2026-12-21||||- - 0 - -|
 No juega|0|0|0|50|0 0 0 0 0|Sunderland AFC|H|||2026-12-20||||0 0 - 0 0|
-Regular|6|32|37|46|0 0 30 27 39|Everton FC|S|||2026-12-20||||0 0 90 23 90|
-Lesionado|1|0|34|47|0 0 0 0 0|Nottingham Forest FC|S||43|2026-12-20|Hamstring|2026-10-23|2026-12-28|- - - - -|No juega
+Regular|6|32|37|46|0 0 30 27 39|Everton FC|S||43|2026-12-20||||0 0 90 23 90|
+No juega|1|0|34|47|0 0 0 0 0|Nottingham Forest FC|S||43|2026-12-20||||- - - - -|
 Suplente|7|38|41|39|36 45 34 0 0|Manchester United FC|S||42|2026-12-20||||12 18 3 0 -|
-Regular|9|32|39|42|0 35 38 32 24|Newcastle United FC|S|||2026-12-19||||0 14 80 66 67|
+Regular|9|32|39|42|0 35 38 32 24|Newcastle United FC|S||43|2026-12-19||||0 14 80 66 67|
 Sancionado|6|53|57|55|33 88 63 45 35|VfB Stuttgart|S|||2026-12-20||||89 90 90 90 33|Titular
 No juega|4|0|40|38|0 0 0 0 0|Le Mans FC|S|||2026-12-12||||- - - - -|
 Súper suplente|6|41|44|42|38 44 0 48 35|Tottenham Hotspur FC|H||43|2026-12-19||||19 19 - 73 1|
@@ -1283,9 +1283,9 @@ No juega|0|0|0|42|0 0 0 0 0|Toulouse FC|H|||2026-12-11||||0 0 0 0 -|
 Titular|9|69|54|53|57 64 95 96 35|Villarreal CF|S|||2026-12-19||||90 15 90 90 90|
 Titular|10|48|46|45|53 57 42 41 47|Leeds United FC|S||47|2026-12-19||||62 80 76 45 70|
 Lesionado|2|0|47|44|0 0 0 0 0|Chelsea FC|S||50|2026-12-21|Back Injury|2026-10-27|2026-12-31|- - - - -|No juega
-Regular|10|44|46|57|30 74 43 41 32|Brentford FC|S|||2026-12-19||||63 90 67 65 90|
+Regular|10|44|46|57|30 74 43 41 32|Brentford FC|S||55|2026-12-19||||63 90 67 65 90|
 No juega|0|0|0|53|0 0 0 0 0|Aston Villa FC|S||41|2026-12-21||||0 - - 0 -|
-Lesionado|0|0|0|36|0 0 0 0 0|Sunderland AFC|S|||2026-12-20|Knee Injury|2026-09-09|2026-12-31|- - - - -|No juega
+No juega|0|0|0|36|0 0 0 0 0|Sunderland AFC|S|||2026-12-20||||- - - - -|
 Lesionado|9|41|41|41|0 42 57 37 27|Hull City AFC|S||40|2026-12-19|Calf Injury|2026-12-15|2026-12-27|- 68 89 45 13|Regular
 Lesionado|0|0|0|41|0 0 0 0 0|Liverpool FC|S||37|2026-12-19|ACL Knee Injury|2026-02-20|2027-01-03|- - - - -|No juega
 No juega|4|19|55|51|0 0 0 0 19|Chelsea FC|S||56|2026-12-21||||0 0 0 0 56|
@@ -1311,7 +1311,7 @@ Titular|10|56|50|49|60 51 87 28 56|Eintracht Frankfurt|S|||2026-12-19||||74 74 8
 No juega|0|0|0|0|0 0 0 0 0|SC Paderborn 07|S|||2026-12-19||||- - - - -|
 Regular|7|44|44|49|51 67 35 36 32|Stade Brestois 29|S|||2026-12-12||||74 67 27 18 23|
 Titular|10|35|50|50|36 11 37 48 42|FC Augsburg|S|||2026-12-19||||90 45 71 75 90|
-Regular|10|57|59|55|48 71 51 41 72|Manchester City FC|H|||2026-12-19||||78 45 90 55 62|
+Regular|10|57|59|55|48 71 51 41 72|Manchester City FC|H||55|2026-12-19||||78 45 90 55 62|
 No juega|2|35|53|50|0 0 35 0 0|Leeds United FC|S||53|2026-12-19||||0 0 1 0 0|
 Lesionado|9|43|54|54|0 39 40 47 45|1. FSV Mainz 05|H|||2026-12-19|Eye Injury|2026-12-14|2027-01-09|- 81 89 90 90|Regular
 Suplente|6|40|37|40|0 33 51 0 36|Chelsea FC|O||45|2026-12-21||||0 76 73 0 5|
@@ -1321,9 +1321,9 @@ Titular|10|52|55|49|72 35 45 75 31|Málaga CF|S|||2026-12-20||||90 72 90 90 90|
 Regular|8|49|50|56|0 19 60 64 55|Málaga CF|H|||2026-12-20||||- 90 80 90 45|
 Titular|10|37|35|36|50 18 30 51 35|Hamburger SV|S|||2026-12-19||||90 90 90 90 90|
 No juega|3|37|35|36|0 0 37 0 0|Aston Villa FC|S||38|2026-12-21||||- - 17 - 0|
-No juega|0|0|0|53|0 0 0 0 0|AFC Bournemouth|H|||2026-12-19||||- - - - -|
+No juega|0|0|0|53|0 0 0 0 0|AFC Bournemouth|H||44|2026-12-19||||- - - - -|
 Titular|9|47|48|46|74 45 35 39 44|AS Monaco|S|||2026-12-17||||90 90 90 90 90|
-Regular|8|52|50|47|47 42 69 39 63|AFC Bournemouth|S|||2026-12-19||||65 18 90 14 68|
+Regular|8|52|50|47|47 42 69 39 63|AFC Bournemouth|S||49|2026-12-19||||65 18 90 14 68|
 Suplente|2|51|51|48|0 64 38 0 0|Ipswich Town FC|S||47|2026-12-20||||0 45 2 - -|
 Regular|10|41|53|50|35 38 45 38 50|Arsenal FC|S||50|2026-12-20||||75 72 75 70 79|
 Regular|9|32|38|40|0 25 16 27 60|Ipswich Town FC|S||40|2026-12-20||||0 45 75 71 74|
@@ -1333,7 +1333,7 @@ Titular|10|67|48|50|75 60 56 83 60|Sunderland AFC|H|||2026-12-20||||90 90 81 90 
 Titular|7|35|45|44|31 48 27 0 0|RC Celta|S|||2026-12-20||||90 90 90 0 -|
 Titular|7|36|50|47|27 40 49 42 22|TSG Hoffenheim|H|||2026-12-20||||72 64 73 23 45|
 Titular|8|49|50|47|35 65 64 39 43|Borussia Dortmund|S|||2026-12-19||||84 82 30 69 51|
-Regular|9|53|50|45|69 85 38 37 37|Newcastle United FC|S|||2026-12-19||||83 90 10 24 19|
+Regular|9|53|50|45|69 85 38 37 37|Newcastle United FC|S||47|2026-12-19||||83 90 10 24 19|
 No juega|0|0|0|0|0 0 0 0 0|Borussia Mönchengladbach|H|||2026-12-20||||- - - - -|
 Suplente|7|58|46|43|0 0 33 84 0|Bayer 04 Leverkusen|S|||2026-12-19||||0 0 16 9 0|
 Súper suplente|5|59|50|52|41 100 36 0 0|Sport-Club Freiburg|S|||2026-12-20||||25 90 8 0 0|
@@ -1362,7 +1362,7 @@ Lesionado|5|27|51|47|0 27 0 0 0|FC Augsburg|H|||2026-12-19|Unknown|2026-12-17|20
 Regular|7|47|41|42|42 71 28 0 0|VfB Stuttgart|S|||2026-12-20||||90 90 31 - 0|
 Titular|10|45|49|48|46 43 40 60 37|SV 07 Elversberg|S|||2026-12-19||||90 90 90 90 90|
 Regular|10|40|42|45|36 31 35 64 35|D. Alavés|H|||2026-12-20||||7 45 70 77 14|
-Lesionado|8|46|45|44|0 40 49 40 55|Aston Villa FC|S||44|2026-12-21|Hamstring|2026-12-14|2027-01-03|- 57 90 90 90|Regular
+Lesionado|8|46|45|44|0 40 49 40 55|Aston Villa FC|S||44|2026-12-21|Hamstring|2026-12-14|2026-12-31|- 57 90 90 90|Regular
 Lesionado|8|38|44|46|35 50 31 37 0|Paris FC|S|||2026-12-12|Shoulder Injury|2026-12-13||56 74 45 24 -|Regular
 Lesionado|2|0|54|53|0 0 0 0 0|Olympique de Marseille|H|||2026-12-13|Knee Injury|2026-11-02||- - - - -|No juega
 Lesionado|9|54|59|51|0 32 87 58 38|SC Paderborn 07|H|||2026-12-19|Head Injury|2026-12-13|2027-01-10|- 67 90 90 90|Regular
@@ -1374,18 +1374,18 @@ Titular|10|31|37|40|28 8 43 39 35|1. FC Union Berlin|S|||2026-12-20||||79 79 79 
 No juega|0|0|0|0|0 0 0 0 0|Ipswich Town FC|S||10|2026-12-20||||- - - - -|
 No juega|0|0|38|50|0 0 0 0 0|Coventry City FC|H|||2026-12-19||||0 0 0 0 0|
 No juega|0|0|0|34|0 0 0 0 0|Fulham FC|H||29|2026-12-19||||- - - - -|
-Regular|8|42|43|50|32 0 29 44 62|Manchester City FC|H|||2026-12-19||||7 0 66 90 90|
-Suplente|9|39|47|44|0 36 49 36 37|AFC Bournemouth|S|||2026-12-19||||0 26 90 27 22|
-No juega|4|0|38|44|0 0 0 0 0|Newcastle United FC|S|||2026-12-19||||- 0 - - -|
-Lesionado|6|34|34|47|0 0 0 0 34|Crystal Palace FC|S||43|2026-12-20|Knee Injury|2026-12-03|2026-12-28|- - - - 50|No juega
+Regular|8|42|43|50|32 0 29 44 62|Manchester City FC|H||51|2026-12-19||||7 0 66 90 90|
+Suplente|9|39|47|44|0 36 49 36 37|AFC Bournemouth|S||46|2026-12-19||||0 26 90 27 22|
+No juega|4|0|38|44|0 0 0 0 0|Newcastle United FC|S||44|2026-12-19||||- 0 - - -|
+Lesionado|6|34|34|47|0 0 0 0 34|Crystal Palace FC|S||43|2026-12-20|Knee Injury|2026-12-03|2026-12-31|- - - - 50|No juega
 No juega|0|0|35|40|0 0 0 0 0|Aston Villa FC|S||41|2026-12-21||||- - - - -|
-No juega|0|0|0|0|0 0 0 0 0|Brentford FC|S|||2026-12-19||||- - - - -|
-Regular|8|46|40|39|37 0 0 79 22|Everton FC|S|||2026-12-20||||45 0 0 82 90|
+No juega|0|0|0|0|0 0 0 0 0|Brentford FC|S||13|2026-12-19||||- - - - -|
+Regular|8|46|40|39|37 0 0 79 22|Everton FC|S||40|2026-12-20||||45 0 0 82 90|
 Regular|7|30|39|50|0 29 34 0 27|Coventry City FC|S|||2026-12-19||||0 65 45 0 90|
 Suplente|3|34|35|52|0 36 33 0 0|Hull City AFC|S||45|2026-12-19||||0 12 26 0 0|
 Regular|9|59|46|44|39 45 100 52 0|Manchester United FC|S||46|2026-12-20||||45 90 87 90 0|
 No juega|2|0|40|50|0 0 0 0 0|Chelsea FC|S||51|2026-12-21||||0 0 0 0 0|
-Lesionado|2|0|48|51|0 0 0 0 0|Brentford FC|O|||2026-12-19|Knee Injury|2026-11-15|2027-01-03|- - - - -|No juega
+Lesionado|2|0|48|51|0 0 0 0 0|Brentford FC|O||54|2026-12-19|Knee Injury|2026-11-15|2027-01-03|- - - - -|No juega
 Súper suplente|10|34|38|39|34 37 34 36 27|Coventry City FC|S|||2026-12-19||||26 17 11 1 63|
 No juega|0|0|0|0|0 0 0 0 0|Sunderland Under 21|S|||2026-08-30||||- - - - -|
 Regular|7|47|45|46|28 48 52 78 28|Manchester United FC|S||47|2026-12-20||||66 72 90 90 15|
@@ -1393,12 +1393,12 @@ Titular|10|46|44|42|42 60 30 34 65|Crystal Palace FC|S||43|2026-12-20||||90 90 9
 Titular|9|67|51|43|49 94 53 80 60|Chelsea FC|S||50|2026-12-21||||90 90 90 28 85|
 Regular|9|53|50|49|0 28 39 50 93|SV Werder Bremen|S|||2026-12-18||||- 74 90 90 90|
 Súper suplente|2|67|51|49|60 74 0 0 0|Manchester United FC|O||49|2026-12-20||||90 45 - - -|
-Lesionado|9|54|43|44|0 63 34 60 60|Sunderland AFC|H|||2026-12-20|Hamstring|2026-12-14|2026-12-27|- 45 66 81 90|Regular
-No juega|0|0|0|48|0 0 0 0 0|Manchester City FC|S|||2026-12-19||||0 0 0 0 0|
+Regular|9|54|43|44|0 63 34 60 60|Sunderland AFC|H|||2026-12-20||||- 45 66 81 90|
+No juega|0|0|0|48|0 0 0 0 0|Manchester City FC|S||41|2026-12-19||||0 0 0 0 0|
 Titular|10|54|56|55|35 83 48 59 45|Aston Villa FC|H||53|2026-12-21||||88 90 73 78 90|
 Lesionado|0|0|9|30|0 0 0 0 0|OGC Nice|S|||2026-12-12|Leg Injury|2026-08-26||- - - - -|No juega
 Regular|10|44|42|44|41 36 37 60 45|Tottenham Hotspur FC|S||43|2026-12-19||||19 10 1 84 71|
-No juega|0|0|0|0|0 0 0 0 0|Liverpool FC|S||9|2026-12-19||||- - - - -|
+Lesionado|0|0|0|0|0 0 0 0 0|Liverpool FC|S||9|2026-12-19|Hamstring|2026-12-23|2026-12-31|- - - - -|No juega
 No juega|0|0|0|0|0 0 0 0 0|Hull City AFC|S||6|2026-12-19||||- - - - -|
 Suplente|4|44|48|49|0 0 50 0 38|Liverpool FC|S||48|2026-12-19||||0 0 85 0 63|
 No juega|0|0|0|0|0 0 0 0 0|SC Paderborn 07|S|||2026-12-19||||0 - 0 - -|
@@ -1409,8 +1409,8 @@ No juega|0|0|0|0|0 0 0 0 0|OGC Nice|S|||2026-12-12||||- - - - -|
 Lesionado|5|48|41|41|0 0 50 45 50|Manchester United FC|S||44|2026-12-20|Knock|2026-12-09|2026-12-28|- - 90 86 81|Regular
 Regular|10|61|56|50|74 70 41 73 44|Aston Villa FC|S||51|2026-12-21||||73 15 11 45 45|
 No juega|3|0|35|42|0 0 0 0 0|Real Racing Club de Santander|S|||2026-12-19||||0 0 0 0 0|
-No juega|0|0|0|36|0 0 0 0 0|Everton FC|S|||2026-12-20||||0 0 0 - 0|
-Regular|8|39|44|45|34 53 34 37 0|Newcastle United FC|S|||2026-12-19||||76 90 10 25 0|
+No juega|0|0|0|36|0 0 0 0 0|Everton FC|S||31|2026-12-20||||0 0 0 - 0|
+Regular|8|39|44|45|34 53 34 37 0|Newcastle United FC|S||46|2026-12-19||||76 90 10 25 0|
 No juega|1|0|33|42|0 0 0 0 0|Brighton & Hove Albion FC|S||42|2026-12-20||||- 0 - 0 -|
 Titular|7|57|52|42|69 0 41 40 76|RB Leipzig|S|||2026-12-19||||90 0 3 90 85|
 No juega|0|0|0|41|0 0 0 0 0|Sunderland AFC|S|||2026-12-20||||- - - - -|
@@ -1419,15 +1419,15 @@ Titular|10|72|62|56|41 61 91 83 83|LOSC Lille|O|||2026-12-13||||89 90 90 90 90|
 Titular|10|51|54|52|46 83 51 38 39|Aston Villa FC|S||51|2026-12-21||||88 90 90 60 74|
 Titular|7|63|61|51|65 0 67 49 72|Brighton & Hove Albion FC|S||54|2026-12-20||||90 - 90 27 90|
 ?
-Lesionado|8|39|38|40|0 34 47 39 38|Sunderland AFC|S|||2026-12-20|Hamstring|2026-12-14|2027-01-17|- 40 78 63 74|Regular
+Lesionado|8|39|38|40|0 34 47 39 38|Sunderland AFC|S|||2026-12-20|Hamstring|2026-12-14|2027-01-06|- 40 78 63 74|Regular
 No juega|0|0|0|64|0 0 0 0 0|Hull City AFC|S||50|2026-12-19||||- - - - -|
-No juega|0|0|0|41|0 0 0 0 0|Brentford FC|S|||2026-12-19||||0 0 0 0 0|
+No juega|0|0|0|41|0 0 0 0 0|Brentford FC|S||36|2026-12-19||||0 0 0 0 0|
 Lesionado|0|0|0|50|0 0 0 0 0|Liverpool FC|S||40|2026-12-19|Achilles Tendon Rupture|2026-04-15|2027-01-31|- - - - -|No juega
 Titular|8|37|39|42|40 21 51 51 25|Chelsea FC|S||47|2026-12-21||||80 90 90 84 90|
 No juega|0|0|0|39|0 0 0 0 0|Aston Villa FC|S||33|2026-12-21||||- - 0 - -|
 Regular|6|48|44|43|41 48 0 52 53|Aston Villa FC|S||44|2026-12-21||||78 33 0 45 90|
 Titular|10|52|42|40|40 45 40 36 98|Leeds United FC|S||43|2026-12-19||||90 90 64 45 70|
-Titular|8|64|48|41|43 76 50 0 86|Leeds United FC|S||46|2026-12-19||||62 90 90 - 83|
+Lesionado|8|64|48|41|43 76 50 0 86|Leeds United FC|S||46|2026-12-19|Groin Injury|2026-12-20|2026-12-27|62 90 90 - 83|Titular
 Titular|9|49|45|45|38 40 42 91 37|Getafe CF|H|||2026-12-20||||66 81 80 90 6|
 Titular|9|48|46|44|40 0 53 20 78|Le Havre AC|S|||2026-12-12||||22 - 86 90 84|
 No juega|0|0|0|37|0 0 0 0 0|Hull City AFC|S||29|2026-12-19||||- - - - -|
@@ -1443,9 +1443,9 @@ Lesionado|0|0|45|44|0 0 0 0 0|OGC Nice|S|||2026-12-12|ACL Knee Injury|2026-08-10
 No juega|1|55|49|57|0 55 0 0 0|Olympique Lyonnais|S|||2026-12-13||||0 90 0 0 0|
 Titular|4|61|52|41|45 60 82 54 0|Stade Brestois 29|S|||2026-12-12||||74 90 90 63 0|
 Suplente|6|41|49|49|0 37 0 0 44|Manchester United FC|H||49|2026-12-20||||0 3 0 0 61|
-Suplente|9|46|51|45|32 36 82 46 36|AFC Bournemouth|S|||2026-12-19||||9 18 90 19 22|
-Suplente|9|37|37|42|31 36 48 35 35|Brentford FC|S|||2026-12-19||||27 14 23 11 3|
-Súper suplente|7|37|40|42|26 0 43 42 0|AFC Bournemouth|S|||2026-12-19||||33 0 74 27 0|
+Suplente|9|46|51|45|32 36 82 46 36|AFC Bournemouth|S||48|2026-12-19||||9 18 90 19 22|
+Suplente|9|37|37|42|31 36 48 35 35|Brentford FC|S||46|2026-12-19||||27 14 23 11 3|
+Súper suplente|7|37|40|42|26 0 43 42 0|AFC Bournemouth|S||43|2026-12-19||||33 0 74 27 0|
 Titular|8|57|51|46|63 33 52 62 77|VfB Stuttgart|S|||2026-12-20||||70 20 90 90 90|
 Titular|5|48|46|48|41 30 76 45 0|Nottingham Forest FC|S||47|2026-12-20||||90 90 90 90 0|
 Titular|7|21|36|41|0 39 46 0 0|1. FC Union Berlin|S|||2026-12-20||||90 49 90 - 90|
@@ -1456,17 +1456,17 @@ Lesionado|0|0|0|0|0 0 0 0 0|Crystal Palace FC|S||7|2026-12-20|Unknown|2026-12-16
 Titular|10|47|43|49|75 54 36 46 24|Getafe CF|H|||2026-12-20||||90 90 90 90 90|
 No juega|1|0|72|72|0 0 0 0 0|Brighton & Hove Albion FC|S||71|2026-12-20||||0 0 0 0 0|
 Sancionado|10|43|44|44|27 26 45 80 38|Chelsea FC|S||49|2026-12-21||||90 90 90 90 34|Titular
-Lesionado|5|43|35|49|0 0 0 0 43|Manchester United FC|S||48|2026-12-20|Unknown|2026-12-07|2026-12-28|- - - - 75|No juega
+Lesionado|5|43|35|49|0 0 0 0 43|Manchester United FC|S||48|2026-12-20|Knock|2026-12-07|2026-12-28|- - - - 75|No juega
 Titular|10|51|49|49|38 59 53 55 51|Fulham FC|S||46|2026-12-19||||90 90 90 90 90|
-No juega|0|0|0|0|0 0 0 0 0|Everton FC|H|||2026-12-20||||- - 0 0 0|
-Regular|9|51|45|47|37 0 49 69 48|Newcastle United FC|H|||2026-12-19||||7 - 80 89 90|
+No juega|0|0|0|0|0 0 0 0 0|Everton FC|H||9|2026-12-20||||- - 0 0 0|
+Regular|9|51|45|47|37 0 49 69 48|Newcastle United FC|H||48|2026-12-19||||7 - 80 89 90|
 No juega|0|0|0|0|0 0 0 0 0|Walsall FC|S|||2026-05-24||||- - - - -|
 No juega|2|0|44|52|0 0 0 0 0|Liverpool FC|S||52|2026-12-19||||0 0 0 0 0|
-Lesionado|0|0|0|44|0 0 0 0 0|Coventry City FC|S|||2026-12-19|Ankle Injury|2026-09-10|2027-01-17|- - - - -|No juega
-Titular|10|55|54|52|87 68 28 37 55|Newcastle United FC|O|||2026-12-19||||90 90 90 89 90|
+Lesionado|0|0|0|44|0 0 0 0 0|Coventry City FC|S|||2026-12-19|Ankle Injury|2026-09-10|2027-01-03|- - - - -|No juega
+Titular|10|55|54|52|87 68 28 37 55|Newcastle United FC|O||54|2026-12-19||||90 90 90 89 90|
 Suplente|6|44|44|45|44 45 0 0 0|Tottenham Hotspur FC|S||44|2026-12-19||||71 18 - - -|
 Suplente|8|46|41|50|0 0 45 54 38|Coventry City FC|S|||2026-12-19||||0 0 62 85 27|
-Lesionado|0|0|34|35|0 0 0 0 0|Brentford FC|S|||2026-12-19|Hip Injury|2026-10-27|2027-01-03|- - - - -|No juega
+Lesionado|0|0|34|35|0 0 0 0 0|Brentford FC|S||41|2026-12-19|Hip Injury|2026-10-27|2027-01-03|- - - - -|No juega
 Titular|10|44|46|47|55 46 43 34 40|Crystal Palace FC|F||45|2026-12-20||||90 90 32 90 90|
 Regular|10|51|45|44|47 52 45 73 38|Real Racing Club de Santander|S|||2026-12-19||||90 90 31 29 4|
 No juega|0|0|33|33|0 0 0 0 0|Angers SCO|S|||2026-12-12||||- - - - -|
@@ -1481,33 +1481,33 @@ Titular|9|46|48|49|51 45 55 0 33|Aston Villa FC|S||48|2026-12-21||||90 90 90 0 4
 Suplente|7|38|38|44|39 0 36 0 0|Ipswich Town FC|S||42|2026-12-20||||62 0 26 0 0|
 Regular|9|43|45|47|35 60 37 37 46|Valencia CF|S|||2026-12-19||||57 75 8 58 90|
 Suplente|5|40|40|43|0 36 44 0 0|Sunderland AFC|H|||2026-12-20||||0 50 90 0 0|
-Súper suplente|5|62|41|43|62 85 40 0 0|Newcastle United FC|S|||2026-12-19||||77 76 10 - -|
+Súper suplente|5|62|41|43|62 85 40 0 0|Newcastle United FC|S||44|2026-12-19||||77 76 10 - -|
 Lesionado|6|37|41|47|0 0 0 0 37|Villarreal CF|S|||2026-12-19|Knee Injury|2026-11-30|2027-01-04|- - - - 51|No juega
 No juega|0|0|0|0|0 0 0 0 0|Chelsea FC|S||12|2026-12-21||||- - - - -|
 Titular|10|44|45|44|37 44 58 44 38|Levante UD|S|||2026-12-20||||15 18 73 90 90|
 Regular|9|60|50|47|96 68 33 0 45|Real Betis|S|||2026-12-21||||90 30 45 0 27|
-Lesionado|0|0|0|43|0 0 0 0 0|Sunderland AFC|O|||2026-12-20|Ankle Injury|2026-12-14|2026-12-31|- - - - -|No juega
+Lesionado|0|0|0|43|0 0 0 0 0|Sunderland AFC|O|||2026-12-20|Ankle Injury|2026-12-14|2027-01-17|- - - - -|No juega
 Lesionado|6|35|40|35|0 0 26 34 47|Málaga CF|S|||2026-12-20|Broken Nose|2026-12-16|2027-01-04|- - 34 45 90|Suplente
-No juega|3|26|43|48|0 0 26 0 0|AFC Bournemouth|H|||2026-12-19||||0 0 90 0 0|
+No juega|3|26|43|48|0 0 26 0 0|AFC Bournemouth|H||48|2026-12-19||||0 0 90 0 0|
 Regular|9|53|49|48|69 36 76 44 40|Aston Villa FC|S||48|2026-12-21||||90 15 90 90 90|
 Regular|3|43|43|52|0 41 44 0 44|Arsenal FC|S||51|2026-12-20||||0 90 45 0 90|
 Lesionado|1|64|52|43|0 0 64 0 0|Crystal Palace FC|S||43|2026-12-20|Hamstring|2026-12-17|2027-01-07|- - 90 - 0|No juega
-Lesionado|0|0|37|50|0 0 0 0 0|Crystal Palace FC|H||46|2026-12-20|Groin Injury|2026-10-24|2026-12-31|- - - - -|No juega
+Lesionado|0|0|37|50|0 0 0 0 0|Crystal Palace FC|H||46|2026-12-20|Groin Injury|2026-10-24|2026-12-28|- - - - -|No juega
 Suplente|6|34|44|38|31 35 0 0 37|Liverpool FC|S||40|2026-12-19||||12 10 0 - 5|
 No juega|0|0|39|51|0 0 0 0 0|Ipswich Town FC|S||49|2026-12-20||||0 0 0 0 0|
 No juega|1|0|40|40|0 0 0 0 0|Brighton & Hove Albion FC|S||42|2026-12-20||||- 0 0 0 -|
-Súper suplente|9|34|35|37|13 0 28 66 28|Manchester City FC|S|||2026-12-19||||12 0 40 77 8|
+Súper suplente|9|34|35|37|13 0 28 66 28|Manchester City FC|S||41|2026-12-19||||12 0 40 77 8|
 Regular|7|36|35|40|49 44 31 22 0|Crystal Palace FC|H||38|2026-12-20||||90 72 14 90 0|
 Titular|9|61|51|46|75 60 70 31 69|Leeds United FC|S||49|2026-12-19||||89 90 90 90 77|
-Titular|10|67|59|52|100 34 55 86 60|Newcastle United FC|S|||2026-12-19||||90 76 90 90 90|
+Titular|10|67|59|52|100 34 55 86 60|Newcastle United FC|S||53|2026-12-19||||90 76 90 90 90|
 Regular|4|47|43|49|0 54 44 0 42|Tottenham Hotspur FC|S||45|2026-12-19||||0 90 90 0 90|
 Regular|8|48|46|43|43 48 42 72 35|Nottingham Forest FC|S||43|2026-12-20||||12 62 57 82 1|
-Suplente|6|31|40|43|0 0 30 0 32|AFC Bournemouth|H|||2026-12-19||||- - 74 0 11|
+Suplente|6|31|40|43|0 0 30 0 32|AFC Bournemouth|H||45|2026-12-19||||- - 74 0 11|
 Suplente|9|39|39|38|0 39 42 37 37|Fulham FC|S||38|2026-12-19||||0 52 59 26 15|
 Titular|5|44|35|49|27 65 39 0 0|Ipswich Town FC|S||44|2026-12-20||||90 90 90 0 0|
 No juega|5|38|39|46|38 0 0 0 0|Hull City AFC|S||42|2026-12-19||||7 0 - - -|
 Lesionado|0|0|0|59|0 0 0 0 0|Hull City AFC|S||44|2026-12-19|Ankle Injury|2026-09-15|2027-01-17|- - - - -|No juega
-Lesionado|1|0|49|43|0 0 0 0 0|Tottenham Hotspur FC|S||44|2026-12-19|Hamstring|2026-11-22|2027-02-01|- - - - -|No juega
+Lesionado|1|0|49|43|0 0 0 0 0|Tottenham Hotspur FC|S||44|2026-12-19|Hamstring|2026-11-22|2026-12-30|- - - - -|No juega
 Sancionado|10|46|41|46|69 40 41 32 47|D. Alavés|S|||2026-12-20||||90 45 67 64 67|Titular
 No juega|2|36|33|37|0 0 36 0 0|Rayo Vallecano|H|||2026-12-20||||0 0 17 0 0|
 Titular|9|58|50|45|61 37 81 67 45|Rayo Vallecano|H|||2026-12-20||||78 28 73 90 90|
@@ -1517,14 +1517,14 @@ Titular|10|62|54|50|70 28 64 49 100|CA Osasuna|S|||2026-12-19||||90 45 90 90 90|
 Regular|4|81|60|56|0 62 100 0 0|Real Betis|S|||2026-12-21||||0 90 90 0 0|
 Súper suplente|1|25|25|36|25 0 0 0 0|Eintracht Frankfurt|S|||2026-12-19||||90 0 0 0 0|
 Lesionado|0|0|0|0|0 0 0 0 0|Fulham FC|S||5|2026-12-19|Achilles Tendon Rupture|2026-11-13|2027-05-31|- - - - -|No juega
-Lesionado|0|0|0|43|0 0 0 0 0|Coventry City FC|S|||2026-12-19|Thigh Injury|2026-07-17|2026-12-28|- - - - -|No juega
-Sancionado|9|60|52|57|71 54 60 66 50|Everton FC|S|||2026-12-20||||90 90 90 90 90|Titular
+Lesionado|0|0|0|43|0 0 0 0 0|Coventry City FC|S|||2026-12-19|Thigh Injury|2026-07-17|2026-12-31|- - - - -|No juega
+Sancionado|9|60|52|57|71 54 60 66 50|Everton FC|S||53|2026-12-20||||90 90 90 90 90|Titular
 Regular|10|51|42|41|47 100 34 26 49|Olympique Lyonnais|S|||2026-12-13||||19 82 2 17 90|
 Titular|9|53|51|52|51 62 0 33 67|Bayer 04 Leverkusen|S|||2026-12-19||||89 90 0 81 90|
-Titular|10|42|46|45|25 34 60 60 29|Everton FC|S|||2026-12-20||||90 63 90 82 89|
+Titular|10|42|46|45|25 34 60 60 29|Everton FC|S||45|2026-12-20||||90 63 90 82 89|
 Súper suplente|9|44|41|44|47 49 45 35 43|Fulham FC|S||42|2026-12-19||||45 23 31 6 11|
 Lesionado|9|41|49|51|0 36 35 37 56|SV Werder Bremen|S|||2026-12-18|Head Injury|2026-12-14||- 31 89 86 90|Regular
-Regular|9|39|50|46|38 43 43 36 37|Manchester City FC|S|||2026-12-19||||7 82 90 35 90|
+Regular|9|39|50|46|38 43 43 36 37|Manchester City FC|S||48|2026-12-19||||7 82 90 35 90|
 Lesionado|1|0|32|46|0 0 0 0 0|Ipswich Town FC|H||42|2026-12-20|Knee Injury|2026-12-04|2026-12-27|- - - - 0|No juega
 Titular|4|43|43|43|60 53 30 29 0|Stade Rennais F.C.|S|||2026-12-13||||90 90 90 90 0|
 Titular|10|32|40|48|27 3 30 72 28|Coventry City FC|S|||2026-12-19||||90 90 62 90 90|
@@ -1619,7 +1619,7 @@ Sunderland Under 21|
 Cádiz CF|03/01,L,Albacete Balompié,Segunda División,2027-01-03T15:15Z;10/01,V,CD Castellón,Segunda División,2027-01-10T00:00Z;17/01,L,RCD Mallorca,Segunda División,2027-01-17T00:00Z;24/01,L,CD Eldense,Segunda División,2027-01-24T00:00Z;31/01,V,Real Oviedo,Segunda División,2027-01-31T00:00Z
 Walsall FC|
 SV Werder Bremen II|`;/*FX-END*/
-/*UPD-START*/const UPDATED="2026-12-25T23:20:44.250Z";/*UPD-END*/
+/*UPD-START*/const UPDATED="2026-12-26T04:56:02.246Z";/*UPD-END*/
 const PNAME={POR:'Portero',DEF:'Defensa',MED:'Medio',DEL:'Delantero'};
 const LGN={LL:'LaLiga',PL:'Premier',BL:'Bundesliga',L1:'Ligue 1'};
 const EDC={S:'Estándar',H:'Shiny',O:'Holo',F:'Shiny Four Suits',E:'Holo Eclipse',L:'Legendary'};
